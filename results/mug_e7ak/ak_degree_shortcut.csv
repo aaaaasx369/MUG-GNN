@@ -1,0 +1,5 @@
+feature,cases,gold_at_max_rate,gold_at_min_rate,constant_rate
+ancestor_count,135,0.0,1.0,0.0
+descendant_count,135,0.8444444444444444,0.0,0.0
+in_degree,135,0.0,1.0,0.0
+total_degree,135,0.0,1.0,0.0

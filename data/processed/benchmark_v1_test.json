@@ -1,0 +1,3251 @@
+[
+  {
+    "graph_id": "graph_0055",
+    "target": "v7",
+    "claims": [
+      {
+        "id": "v0",
+        "text": "Source statement 0: The company may report revenue growth.",
+        "time": 1,
+        "transformation": "ROOT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v1",
+        "text": "Source statement 1: The company may report revenue growth.",
+        "time": 2,
+        "transformation": "ROOT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v2",
+        "text": "Claim 2: The company guarantees revenue growth.",
+        "time": 3,
+        "transformation": "UNSUPPORTED_MODALITY_SHIFT",
+        "local_mutation": 1,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v3",
+        "text": "Claim 3: The company may report revenue growth.",
+        "time": 4,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v4",
+        "text": "Claim 4: The company may report revenue growth.",
+        "time": 5,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v5",
+        "text": "Claim 5: The company may report revenue growth.",
+        "time": 6,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v6",
+        "text": "Claim 6: The company may report revenue growth.",
+        "time": 7,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v7",
+        "text": "Claim 7: The company guarantees revenue growth.",
+        "time": 8,
+        "transformation": "UNSUPPORTED_MODALITY_SHIFT",
+        "local_mutation": 1,
+        "inherited_unsupported": 1
+      }
+    ],
+    "true_edges": [
+      [
+        "v0",
+        "v2"
+      ],
+      [
+        "v0",
+        "v4"
+      ],
+      [
+        "v1",
+        "v2"
+      ],
+      [
+        "v1",
+        "v3"
+      ],
+      [
+        "v1",
+        "v4"
+      ],
+      [
+        "v2",
+        "v3"
+      ],
+      [
+        "v2",
+        "v5"
+      ],
+      [
+        "v2",
+        "v6"
+      ],
+      [
+        "v3",
+        "v4"
+      ],
+      [
+        "v3",
+        "v5"
+      ],
+      [
+        "v4",
+        "v7"
+      ]
+    ],
+    "observed_edges": [
+      [
+        "v0",
+        "v2"
+      ],
+      [
+        "v0",
+        "v4"
+      ],
+      [
+        "v1",
+        "v3"
+      ],
+      [
+        "v2",
+        "v3"
+      ],
+      [
+        "v2",
+        "v5"
+      ],
+      [
+        "v2",
+        "v6"
+      ],
+      [
+        "v3",
+        "v4"
+      ],
+      [
+        "v3",
+        "v5"
+      ],
+      [
+        "v4",
+        "v7"
+      ]
+    ],
+    "first_mutation_ground_truth": [
+      "v2",
+      "v7"
+    ],
+    "generation_config": {
+      "missing_edge_rate": 0.3
+    }
+  },
+  {
+    "graph_id": "graph_0064",
+    "target": "v12",
+    "claims": [
+      {
+        "id": "v0",
+        "text": "Source statement 0: The company may report revenue growth.",
+        "time": 1,
+        "transformation": "ROOT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v1",
+        "text": "Source statement 1: The company may report revenue growth.",
+        "time": 2,
+        "transformation": "ROOT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v2",
+        "text": "Claim 2: The company may report revenue growth.",
+        "time": 3,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v3",
+        "text": "Claim 3: The company may report revenue growth.",
+        "time": 4,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v4",
+        "text": "Claim 4: The company may report revenue growth.",
+        "time": 5,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v5",
+        "text": "Claim 5: The company may report revenue growth.",
+        "time": 6,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v6",
+        "text": "Claim 6: The company guarantees revenue growth.",
+        "time": 7,
+        "transformation": "UNSUPPORTED_MODALITY_SHIFT",
+        "local_mutation": 1,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v7",
+        "text": "Claim 7: The company may report revenue growth.",
+        "time": 8,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v8",
+        "text": "Claim 8: The company guarantees revenue growth.",
+        "time": 9,
+        "transformation": "UNSUPPORTED_MODALITY_SHIFT",
+        "local_mutation": 1,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v9",
+        "text": "Claim 9: The company guarantees revenue growth.",
+        "time": 10,
+        "transformation": "UNSUPPORTED_MODALITY_SHIFT",
+        "local_mutation": 1,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v10",
+        "text": "Claim 10: The company may report revenue growth.",
+        "time": 11,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v11",
+        "text": "Claim 11: The company may report revenue growth.",
+        "time": 12,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v12",
+        "text": "Claim 12: The company may report revenue growth.",
+        "time": 13,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      }
+    ],
+    "true_edges": [
+      [
+        "v0",
+        "v2"
+      ],
+      [
+        "v0",
+        "v4"
+      ],
+      [
+        "v0",
+        "v6"
+      ],
+      [
+        "v0",
+        "v10"
+      ],
+      [
+        "v1",
+        "v2"
+      ],
+      [
+        "v1",
+        "v3"
+      ],
+      [
+        "v1",
+        "v5"
+      ],
+      [
+        "v2",
+        "v3"
+      ],
+      [
+        "v2",
+        "v7"
+      ],
+      [
+        "v2",
+        "v8"
+      ],
+      [
+        "v2",
+        "v9"
+      ],
+      [
+        "v2",
+        "v11"
+      ],
+      [
+        "v4",
+        "v6"
+      ],
+      [
+        "v4",
+        "v7"
+      ],
+      [
+        "v5",
+        "v10"
+      ],
+      [
+        "v5",
+        "v12"
+      ],
+      [
+        "v8",
+        "v10"
+      ],
+      [
+        "v8",
+        "v12"
+      ]
+    ],
+    "observed_edges": [
+      [
+        "v0",
+        "v2"
+      ],
+      [
+        "v0",
+        "v6"
+      ],
+      [
+        "v0",
+        "v10"
+      ],
+      [
+        "v1",
+        "v2"
+      ],
+      [
+        "v1",
+        "v3"
+      ],
+      [
+        "v2",
+        "v3"
+      ],
+      [
+        "v2",
+        "v8"
+      ],
+      [
+        "v2",
+        "v9"
+      ],
+      [
+        "v4",
+        "v6"
+      ],
+      [
+        "v4",
+        "v7"
+      ],
+      [
+        "v5",
+        "v10"
+      ],
+      [
+        "v5",
+        "v12"
+      ],
+      [
+        "v8",
+        "v10"
+      ],
+      [
+        "v8",
+        "v12"
+      ]
+    ],
+    "first_mutation_ground_truth": [
+      "v8"
+    ],
+    "generation_config": {
+      "missing_edge_rate": 0.3
+    }
+  },
+  {
+    "graph_id": "graph_0090",
+    "target": "v9",
+    "claims": [
+      {
+        "id": "v0",
+        "text": "Source statement 0: The company may report revenue growth.",
+        "time": 1,
+        "transformation": "ROOT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v1",
+        "text": "Source statement 1: The company may report revenue growth.",
+        "time": 2,
+        "transformation": "ROOT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v2",
+        "text": "Claim 2: The company may report revenue growth.",
+        "time": 3,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v3",
+        "text": "Claim 3: The company may report revenue growth.",
+        "time": 4,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v4",
+        "text": "Claim 4: The company may report revenue growth.",
+        "time": 5,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v5",
+        "text": "Claim 5: The company may report revenue growth.",
+        "time": 6,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v6",
+        "text": "Claim 6: The company guarantees revenue growth.",
+        "time": 7,
+        "transformation": "UNSUPPORTED_MODALITY_SHIFT",
+        "local_mutation": 1,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v7",
+        "text": "Claim 7: The company may report revenue growth.",
+        "time": 8,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v8",
+        "text": "Claim 8: The company may report revenue growth.",
+        "time": 9,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v9",
+        "text": "Claim 9: The company may report revenue growth.",
+        "time": 10,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      }
+    ],
+    "true_edges": [
+      [
+        "v0",
+        "v5"
+      ],
+      [
+        "v1",
+        "v2"
+      ],
+      [
+        "v1",
+        "v3"
+      ],
+      [
+        "v1",
+        "v6"
+      ],
+      [
+        "v1",
+        "v8"
+      ],
+      [
+        "v1",
+        "v9"
+      ],
+      [
+        "v2",
+        "v5"
+      ],
+      [
+        "v2",
+        "v7"
+      ],
+      [
+        "v3",
+        "v4"
+      ],
+      [
+        "v3",
+        "v6"
+      ],
+      [
+        "v3",
+        "v8"
+      ],
+      [
+        "v3",
+        "v9"
+      ],
+      [
+        "v4",
+        "v5"
+      ],
+      [
+        "v4",
+        "v8"
+      ],
+      [
+        "v6",
+        "v7"
+      ]
+    ],
+    "observed_edges": [
+      [
+        "v1",
+        "v2"
+      ],
+      [
+        "v1",
+        "v6"
+      ],
+      [
+        "v1",
+        "v8"
+      ],
+      [
+        "v1",
+        "v9"
+      ],
+      [
+        "v2",
+        "v5"
+      ],
+      [
+        "v2",
+        "v7"
+      ],
+      [
+        "v3",
+        "v6"
+      ]
+    ],
+    "first_mutation_ground_truth": [],
+    "generation_config": {
+      "missing_edge_rate": 0.3
+    }
+  },
+  {
+    "graph_id": "graph_0095",
+    "target": "v13",
+    "claims": [
+      {
+        "id": "v0",
+        "text": "Source statement 0: The company may report revenue growth.",
+        "time": 1,
+        "transformation": "ROOT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v1",
+        "text": "Source statement 1: The company may report revenue growth.",
+        "time": 2,
+        "transformation": "ROOT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v2",
+        "text": "Claim 2: The company may report revenue growth.",
+        "time": 3,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v3",
+        "text": "Claim 3: The company guarantees revenue growth.",
+        "time": 4,
+        "transformation": "UNSUPPORTED_MODALITY_SHIFT",
+        "local_mutation": 1,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v4",
+        "text": "Claim 4: The company may report revenue growth.",
+        "time": 5,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v5",
+        "text": "Claim 5: The company guarantees revenue growth.",
+        "time": 6,
+        "transformation": "UNSUPPORTED_MODALITY_SHIFT",
+        "local_mutation": 1,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v6",
+        "text": "Claim 6: The company may report revenue growth.",
+        "time": 7,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v7",
+        "text": "Claim 7: The company may report revenue growth.",
+        "time": 8,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v8",
+        "text": "Claim 8: The company may report revenue growth.",
+        "time": 9,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v9",
+        "text": "Claim 9: The company may report revenue growth.",
+        "time": 10,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v10",
+        "text": "Claim 10: The company may report revenue growth.",
+        "time": 11,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v11",
+        "text": "Claim 11: The company guarantees revenue growth.",
+        "time": 12,
+        "transformation": "UNSUPPORTED_MODALITY_SHIFT",
+        "local_mutation": 1,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v12",
+        "text": "Claim 12: The company may report revenue growth.",
+        "time": 13,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v13",
+        "text": "Claim 13: The company guarantees revenue growth.",
+        "time": 14,
+        "transformation": "UNSUPPORTED_MODALITY_SHIFT",
+        "local_mutation": 1,
+        "inherited_unsupported": 1
+      }
+    ],
+    "true_edges": [
+      [
+        "v0",
+        "v2"
+      ],
+      [
+        "v0",
+        "v4"
+      ],
+      [
+        "v0",
+        "v5"
+      ],
+      [
+        "v0",
+        "v8"
+      ],
+      [
+        "v0",
+        "v9"
+      ],
+      [
+        "v0",
+        "v12"
+      ],
+      [
+        "v1",
+        "v3"
+      ],
+      [
+        "v1",
+        "v4"
+      ],
+      [
+        "v1",
+        "v8"
+      ],
+      [
+        "v2",
+        "v3"
+      ],
+      [
+        "v2",
+        "v4"
+      ],
+      [
+        "v2",
+        "v7"
+      ],
+      [
+        "v3",
+        "v8"
+      ],
+      [
+        "v3",
+        "v11"
+      ],
+      [
+        "v4",
+        "v5"
+      ],
+      [
+        "v4",
+        "v10"
+      ],
+      [
+        "v5",
+        "v6"
+      ],
+      [
+        "v5",
+        "v9"
+      ],
+      [
+        "v6",
+        "v11"
+      ],
+      [
+        "v7",
+        "v13"
+      ],
+      [
+        "v11",
+        "v13"
+      ]
+    ],
+    "observed_edges": [
+      [
+        "v0",
+        "v2"
+      ],
+      [
+        "v0",
+        "v5"
+      ],
+      [
+        "v0",
+        "v8"
+      ],
+      [
+        "v0",
+        "v9"
+      ],
+      [
+        "v0",
+        "v12"
+      ],
+      [
+        "v1",
+        "v3"
+      ],
+      [
+        "v1",
+        "v4"
+      ],
+      [
+        "v1",
+        "v8"
+      ],
+      [
+        "v2",
+        "v4"
+      ],
+      [
+        "v2",
+        "v7"
+      ],
+      [
+        "v4",
+        "v5"
+      ],
+      [
+        "v4",
+        "v10"
+      ],
+      [
+        "v5",
+        "v6"
+      ],
+      [
+        "v5",
+        "v9"
+      ],
+      [
+        "v6",
+        "v11"
+      ],
+      [
+        "v7",
+        "v13"
+      ],
+      [
+        "v11",
+        "v13"
+      ]
+    ],
+    "first_mutation_ground_truth": [
+      "v13",
+      "v3",
+      "v5"
+    ],
+    "generation_config": {
+      "missing_edge_rate": 0.3
+    }
+  },
+  {
+    "graph_id": "graph_0033",
+    "target": "v7",
+    "claims": [
+      {
+        "id": "v0",
+        "text": "Source statement 0: The company may report revenue growth.",
+        "time": 1,
+        "transformation": "ROOT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v1",
+        "text": "Source statement 1: The company may report revenue growth.",
+        "time": 2,
+        "transformation": "ROOT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v2",
+        "text": "Claim 2: The company may report revenue growth.",
+        "time": 3,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v3",
+        "text": "Claim 3: The company may report revenue growth.",
+        "time": 4,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v4",
+        "text": "Claim 4: The company may report revenue growth.",
+        "time": 5,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v5",
+        "text": "Claim 5: The company may report revenue growth.",
+        "time": 6,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v6",
+        "text": "Claim 6: The company may report revenue growth.",
+        "time": 7,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v7",
+        "text": "Claim 7: The company may report revenue growth.",
+        "time": 8,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      }
+    ],
+    "true_edges": [
+      [
+        "v0",
+        "v2"
+      ],
+      [
+        "v0",
+        "v3"
+      ],
+      [
+        "v0",
+        "v4"
+      ],
+      [
+        "v1",
+        "v2"
+      ],
+      [
+        "v1",
+        "v3"
+      ],
+      [
+        "v1",
+        "v7"
+      ],
+      [
+        "v2",
+        "v5"
+      ],
+      [
+        "v4",
+        "v6"
+      ],
+      [
+        "v5",
+        "v7"
+      ]
+    ],
+    "observed_edges": [
+      [
+        "v0",
+        "v2"
+      ],
+      [
+        "v0",
+        "v3"
+      ],
+      [
+        "v1",
+        "v2"
+      ],
+      [
+        "v1",
+        "v3"
+      ],
+      [
+        "v1",
+        "v7"
+      ],
+      [
+        "v2",
+        "v5"
+      ]
+    ],
+    "first_mutation_ground_truth": [],
+    "generation_config": {
+      "missing_edge_rate": 0.3
+    }
+  },
+  {
+    "graph_id": "graph_0051",
+    "target": "v9",
+    "claims": [
+      {
+        "id": "v0",
+        "text": "Source statement 0: The company may report revenue growth.",
+        "time": 1,
+        "transformation": "ROOT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v1",
+        "text": "Source statement 1: The company may report revenue growth.",
+        "time": 2,
+        "transformation": "ROOT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v2",
+        "text": "Claim 2: The company may report revenue growth.",
+        "time": 3,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v3",
+        "text": "Claim 3: The company may report revenue growth.",
+        "time": 4,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v4",
+        "text": "Claim 4: The company may report revenue growth.",
+        "time": 5,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v5",
+        "text": "Claim 5: The company guarantees revenue growth.",
+        "time": 6,
+        "transformation": "UNSUPPORTED_MODALITY_SHIFT",
+        "local_mutation": 1,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v6",
+        "text": "Claim 6: The company guarantees revenue growth.",
+        "time": 7,
+        "transformation": "UNSUPPORTED_MODALITY_SHIFT",
+        "local_mutation": 1,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v7",
+        "text": "Claim 7: The company may report revenue growth.",
+        "time": 8,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v8",
+        "text": "Claim 8: The company may report revenue growth.",
+        "time": 9,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v9",
+        "text": "Claim 9: The company may report revenue growth.",
+        "time": 10,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      }
+    ],
+    "true_edges": [
+      [
+        "v0",
+        "v2"
+      ],
+      [
+        "v0",
+        "v3"
+      ],
+      [
+        "v1",
+        "v2"
+      ],
+      [
+        "v1",
+        "v9"
+      ],
+      [
+        "v2",
+        "v3"
+      ],
+      [
+        "v3",
+        "v4"
+      ],
+      [
+        "v3",
+        "v6"
+      ],
+      [
+        "v4",
+        "v5"
+      ],
+      [
+        "v4",
+        "v6"
+      ],
+      [
+        "v4",
+        "v8"
+      ],
+      [
+        "v5",
+        "v6"
+      ],
+      [
+        "v5",
+        "v7"
+      ],
+      [
+        "v8",
+        "v9"
+      ]
+    ],
+    "observed_edges": [
+      [
+        "v0",
+        "v2"
+      ],
+      [
+        "v0",
+        "v3"
+      ],
+      [
+        "v1",
+        "v2"
+      ],
+      [
+        "v2",
+        "v3"
+      ],
+      [
+        "v3",
+        "v4"
+      ],
+      [
+        "v4",
+        "v5"
+      ],
+      [
+        "v4",
+        "v6"
+      ],
+      [
+        "v4",
+        "v8"
+      ],
+      [
+        "v5",
+        "v6"
+      ],
+      [
+        "v5",
+        "v7"
+      ],
+      [
+        "v8",
+        "v9"
+      ]
+    ],
+    "first_mutation_ground_truth": [],
+    "generation_config": {
+      "missing_edge_rate": 0.3
+    }
+  },
+  {
+    "graph_id": "graph_0070",
+    "target": "v12",
+    "claims": [
+      {
+        "id": "v0",
+        "text": "Source statement 0: The company may report revenue growth.",
+        "time": 1,
+        "transformation": "ROOT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v1",
+        "text": "Source statement 1: The company may report revenue growth.",
+        "time": 2,
+        "transformation": "ROOT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v2",
+        "text": "Claim 2: The company may report revenue growth.",
+        "time": 3,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v3",
+        "text": "Claim 3: The company may report revenue growth.",
+        "time": 4,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v4",
+        "text": "Claim 4: The company may report revenue growth.",
+        "time": 5,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v5",
+        "text": "Claim 5: The company may report revenue growth.",
+        "time": 6,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v6",
+        "text": "Claim 6: The company may report revenue growth.",
+        "time": 7,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v7",
+        "text": "Claim 7: The company may report revenue growth.",
+        "time": 8,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v8",
+        "text": "Claim 8: The company may report revenue growth.",
+        "time": 9,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v9",
+        "text": "Claim 9: The company guarantees revenue growth.",
+        "time": 10,
+        "transformation": "UNSUPPORTED_MODALITY_SHIFT",
+        "local_mutation": 1,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v10",
+        "text": "Claim 10: The company may report revenue growth.",
+        "time": 11,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v11",
+        "text": "Claim 11: The company may report revenue growth.",
+        "time": 12,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v12",
+        "text": "Claim 12: The company guarantees revenue growth.",
+        "time": 13,
+        "transformation": "UNSUPPORTED_MODALITY_SHIFT",
+        "local_mutation": 1,
+        "inherited_unsupported": 1
+      }
+    ],
+    "true_edges": [
+      [
+        "v0",
+        "v3"
+      ],
+      [
+        "v0",
+        "v7"
+      ],
+      [
+        "v1",
+        "v2"
+      ],
+      [
+        "v1",
+        "v3"
+      ],
+      [
+        "v2",
+        "v3"
+      ],
+      [
+        "v2",
+        "v4"
+      ],
+      [
+        "v2",
+        "v6"
+      ],
+      [
+        "v2",
+        "v8"
+      ],
+      [
+        "v3",
+        "v4"
+      ],
+      [
+        "v3",
+        "v10"
+      ],
+      [
+        "v3",
+        "v11"
+      ],
+      [
+        "v4",
+        "v5"
+      ],
+      [
+        "v4",
+        "v6"
+      ],
+      [
+        "v4",
+        "v9"
+      ],
+      [
+        "v4",
+        "v10"
+      ],
+      [
+        "v5",
+        "v6"
+      ],
+      [
+        "v5",
+        "v8"
+      ],
+      [
+        "v5",
+        "v12"
+      ],
+      [
+        "v6",
+        "v12"
+      ],
+      [
+        "v8",
+        "v9"
+      ],
+      [
+        "v9",
+        "v12"
+      ]
+    ],
+    "observed_edges": [
+      [
+        "v0",
+        "v3"
+      ],
+      [
+        "v1",
+        "v2"
+      ],
+      [
+        "v1",
+        "v3"
+      ],
+      [
+        "v2",
+        "v3"
+      ],
+      [
+        "v2",
+        "v4"
+      ],
+      [
+        "v2",
+        "v6"
+      ],
+      [
+        "v2",
+        "v8"
+      ],
+      [
+        "v3",
+        "v4"
+      ],
+      [
+        "v3",
+        "v10"
+      ],
+      [
+        "v4",
+        "v10"
+      ],
+      [
+        "v5",
+        "v6"
+      ],
+      [
+        "v5",
+        "v12"
+      ],
+      [
+        "v6",
+        "v12"
+      ],
+      [
+        "v9",
+        "v12"
+      ]
+    ],
+    "first_mutation_ground_truth": [
+      "v12",
+      "v9"
+    ],
+    "generation_config": {
+      "missing_edge_rate": 0.3
+    }
+  },
+  {
+    "graph_id": "graph_0006",
+    "target": "v13",
+    "claims": [
+      {
+        "id": "v0",
+        "text": "Source statement 0: The company may report revenue growth.",
+        "time": 1,
+        "transformation": "ROOT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v1",
+        "text": "Source statement 1: The company may report revenue growth.",
+        "time": 2,
+        "transformation": "ROOT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v2",
+        "text": "Claim 2: The company may report revenue growth.",
+        "time": 3,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v3",
+        "text": "Claim 3: The company guarantees revenue growth.",
+        "time": 4,
+        "transformation": "UNSUPPORTED_MODALITY_SHIFT",
+        "local_mutation": 1,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v4",
+        "text": "Claim 4: The company may report revenue growth.",
+        "time": 5,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v5",
+        "text": "Claim 5: The company may report revenue growth.",
+        "time": 6,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v6",
+        "text": "Claim 6: The company may report revenue growth.",
+        "time": 7,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v7",
+        "text": "Claim 7: The company guarantees revenue growth.",
+        "time": 8,
+        "transformation": "UNSUPPORTED_MODALITY_SHIFT",
+        "local_mutation": 1,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v8",
+        "text": "Claim 8: The company may report revenue growth.",
+        "time": 9,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v9",
+        "text": "Claim 9: The company may report revenue growth.",
+        "time": 10,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v10",
+        "text": "Claim 10: The company may report revenue growth.",
+        "time": 11,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v11",
+        "text": "Claim 11: The company may report revenue growth.",
+        "time": 12,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v12",
+        "text": "Claim 12: The company may report revenue growth.",
+        "time": 13,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v13",
+        "text": "Claim 13: The company may report revenue growth.",
+        "time": 14,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      }
+    ],
+    "true_edges": [
+      [
+        "v0",
+        "v2"
+      ],
+      [
+        "v0",
+        "v3"
+      ],
+      [
+        "v0",
+        "v5"
+      ],
+      [
+        "v0",
+        "v6"
+      ],
+      [
+        "v0",
+        "v11"
+      ],
+      [
+        "v1",
+        "v2"
+      ],
+      [
+        "v1",
+        "v5"
+      ],
+      [
+        "v1",
+        "v6"
+      ],
+      [
+        "v1",
+        "v10"
+      ],
+      [
+        "v2",
+        "v4"
+      ],
+      [
+        "v2",
+        "v7"
+      ],
+      [
+        "v3",
+        "v4"
+      ],
+      [
+        "v3",
+        "v5"
+      ],
+      [
+        "v3",
+        "v6"
+      ],
+      [
+        "v3",
+        "v9"
+      ],
+      [
+        "v3",
+        "v12"
+      ],
+      [
+        "v4",
+        "v9"
+      ],
+      [
+        "v6",
+        "v8"
+      ],
+      [
+        "v7",
+        "v8"
+      ],
+      [
+        "v7",
+        "v12"
+      ],
+      [
+        "v11",
+        "v12"
+      ],
+      [
+        "v12",
+        "v13"
+      ]
+    ],
+    "observed_edges": [
+      [
+        "v0",
+        "v3"
+      ],
+      [
+        "v0",
+        "v6"
+      ],
+      [
+        "v0",
+        "v11"
+      ],
+      [
+        "v1",
+        "v5"
+      ],
+      [
+        "v1",
+        "v6"
+      ],
+      [
+        "v1",
+        "v10"
+      ],
+      [
+        "v2",
+        "v4"
+      ],
+      [
+        "v2",
+        "v7"
+      ],
+      [
+        "v3",
+        "v5"
+      ],
+      [
+        "v3",
+        "v12"
+      ],
+      [
+        "v4",
+        "v9"
+      ],
+      [
+        "v6",
+        "v8"
+      ],
+      [
+        "v7",
+        "v8"
+      ],
+      [
+        "v7",
+        "v12"
+      ],
+      [
+        "v11",
+        "v12"
+      ]
+    ],
+    "first_mutation_ground_truth": [
+      "v3",
+      "v7"
+    ],
+    "generation_config": {
+      "missing_edge_rate": 0.3
+    }
+  },
+  {
+    "graph_id": "graph_0073",
+    "target": "v8",
+    "claims": [
+      {
+        "id": "v0",
+        "text": "Source statement 0: The company may report revenue growth.",
+        "time": 1,
+        "transformation": "ROOT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v1",
+        "text": "Source statement 1: The company may report revenue growth.",
+        "time": 2,
+        "transformation": "ROOT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v2",
+        "text": "Claim 2: The company may report revenue growth.",
+        "time": 3,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v3",
+        "text": "Claim 3: The company may report revenue growth.",
+        "time": 4,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v4",
+        "text": "Claim 4: The company may report revenue growth.",
+        "time": 5,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v5",
+        "text": "Claim 5: The company may report revenue growth.",
+        "time": 6,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v6",
+        "text": "Claim 6: The company may report revenue growth.",
+        "time": 7,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v7",
+        "text": "Claim 7: The company may report revenue growth.",
+        "time": 8,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v8",
+        "text": "Claim 8: The company may report revenue growth.",
+        "time": 9,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      }
+    ],
+    "true_edges": [
+      [
+        "v0",
+        "v2"
+      ],
+      [
+        "v0",
+        "v6"
+      ],
+      [
+        "v0",
+        "v7"
+      ],
+      [
+        "v1",
+        "v5"
+      ],
+      [
+        "v1",
+        "v8"
+      ],
+      [
+        "v2",
+        "v3"
+      ],
+      [
+        "v2",
+        "v4"
+      ],
+      [
+        "v2",
+        "v7"
+      ],
+      [
+        "v3",
+        "v5"
+      ],
+      [
+        "v4",
+        "v6"
+      ]
+    ],
+    "observed_edges": [
+      [
+        "v0",
+        "v6"
+      ],
+      [
+        "v0",
+        "v7"
+      ],
+      [
+        "v1",
+        "v5"
+      ],
+      [
+        "v1",
+        "v8"
+      ],
+      [
+        "v4",
+        "v6"
+      ]
+    ],
+    "first_mutation_ground_truth": [],
+    "generation_config": {
+      "missing_edge_rate": 0.3
+    }
+  },
+  {
+    "graph_id": "graph_0060",
+    "target": "v12",
+    "claims": [
+      {
+        "id": "v0",
+        "text": "Source statement 0: The company may report revenue growth.",
+        "time": 1,
+        "transformation": "ROOT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v1",
+        "text": "Source statement 1: The company may report revenue growth.",
+        "time": 2,
+        "transformation": "ROOT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v2",
+        "text": "Claim 2: The company guarantees revenue growth.",
+        "time": 3,
+        "transformation": "UNSUPPORTED_MODALITY_SHIFT",
+        "local_mutation": 1,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v3",
+        "text": "Claim 3: The company may report revenue growth.",
+        "time": 4,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v4",
+        "text": "Claim 4: The company guarantees revenue growth.",
+        "time": 5,
+        "transformation": "UNSUPPORTED_MODALITY_SHIFT",
+        "local_mutation": 1,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v5",
+        "text": "Claim 5: The company may report revenue growth.",
+        "time": 6,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v6",
+        "text": "Claim 6: The company may report revenue growth.",
+        "time": 7,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v7",
+        "text": "Claim 7: The company may report revenue growth.",
+        "time": 8,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v8",
+        "text": "Claim 8: The company guarantees revenue growth.",
+        "time": 9,
+        "transformation": "UNSUPPORTED_MODALITY_SHIFT",
+        "local_mutation": 1,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v9",
+        "text": "Claim 9: The company may report revenue growth.",
+        "time": 10,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v10",
+        "text": "Claim 10: The company may report revenue growth.",
+        "time": 11,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v11",
+        "text": "Claim 11: The company may report revenue growth.",
+        "time": 12,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v12",
+        "text": "Claim 12: The company may report revenue growth.",
+        "time": 13,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      }
+    ],
+    "true_edges": [
+      [
+        "v0",
+        "v2"
+      ],
+      [
+        "v0",
+        "v3"
+      ],
+      [
+        "v0",
+        "v4"
+      ],
+      [
+        "v0",
+        "v5"
+      ],
+      [
+        "v1",
+        "v5"
+      ],
+      [
+        "v2",
+        "v3"
+      ],
+      [
+        "v2",
+        "v6"
+      ],
+      [
+        "v3",
+        "v5"
+      ],
+      [
+        "v3",
+        "v7"
+      ],
+      [
+        "v3",
+        "v8"
+      ],
+      [
+        "v3",
+        "v10"
+      ],
+      [
+        "v3",
+        "v12"
+      ],
+      [
+        "v4",
+        "v9"
+      ],
+      [
+        "v5",
+        "v6"
+      ],
+      [
+        "v7",
+        "v10"
+      ],
+      [
+        "v7",
+        "v11"
+      ],
+      [
+        "v8",
+        "v12"
+      ],
+      [
+        "v11",
+        "v12"
+      ]
+    ],
+    "observed_edges": [
+      [
+        "v0",
+        "v2"
+      ],
+      [
+        "v0",
+        "v4"
+      ],
+      [
+        "v0",
+        "v5"
+      ],
+      [
+        "v1",
+        "v5"
+      ],
+      [
+        "v2",
+        "v3"
+      ],
+      [
+        "v3",
+        "v10"
+      ],
+      [
+        "v3",
+        "v12"
+      ],
+      [
+        "v4",
+        "v9"
+      ],
+      [
+        "v5",
+        "v6"
+      ],
+      [
+        "v7",
+        "v10"
+      ],
+      [
+        "v7",
+        "v11"
+      ],
+      [
+        "v8",
+        "v12"
+      ],
+      [
+        "v11",
+        "v12"
+      ]
+    ],
+    "first_mutation_ground_truth": [
+      "v2",
+      "v8"
+    ],
+    "generation_config": {
+      "missing_edge_rate": 0.3
+    }
+  },
+  {
+    "graph_id": "graph_0010",
+    "target": "v13",
+    "claims": [
+      {
+        "id": "v0",
+        "text": "Source statement 0: The company may report revenue growth.",
+        "time": 1,
+        "transformation": "ROOT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v1",
+        "text": "Source statement 1: The company may report revenue growth.",
+        "time": 2,
+        "transformation": "ROOT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v2",
+        "text": "Claim 2: The company may report revenue growth.",
+        "time": 3,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v3",
+        "text": "Claim 3: The company may report revenue growth.",
+        "time": 4,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v4",
+        "text": "Claim 4: The company guarantees revenue growth.",
+        "time": 5,
+        "transformation": "UNSUPPORTED_MODALITY_SHIFT",
+        "local_mutation": 1,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v5",
+        "text": "Claim 5: The company guarantees revenue growth.",
+        "time": 6,
+        "transformation": "UNSUPPORTED_MODALITY_SHIFT",
+        "local_mutation": 1,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v6",
+        "text": "Claim 6: The company guarantees revenue growth.",
+        "time": 7,
+        "transformation": "UNSUPPORTED_MODALITY_SHIFT",
+        "local_mutation": 1,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v7",
+        "text": "Claim 7: The company guarantees revenue growth.",
+        "time": 8,
+        "transformation": "UNSUPPORTED_MODALITY_SHIFT",
+        "local_mutation": 1,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v8",
+        "text": "Claim 8: The company may report revenue growth.",
+        "time": 9,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v9",
+        "text": "Claim 9: The company may report revenue growth.",
+        "time": 10,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v10",
+        "text": "Claim 10: The company guarantees revenue growth.",
+        "time": 11,
+        "transformation": "UNSUPPORTED_MODALITY_SHIFT",
+        "local_mutation": 1,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v11",
+        "text": "Claim 11: The company may report revenue growth.",
+        "time": 12,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v12",
+        "text": "Claim 12: The company may report revenue growth.",
+        "time": 13,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v13",
+        "text": "Claim 13: The company guarantees revenue growth.",
+        "time": 14,
+        "transformation": "UNSUPPORTED_MODALITY_SHIFT",
+        "local_mutation": 1,
+        "inherited_unsupported": 1
+      }
+    ],
+    "true_edges": [
+      [
+        "v0",
+        "v2"
+      ],
+      [
+        "v0",
+        "v3"
+      ],
+      [
+        "v0",
+        "v4"
+      ],
+      [
+        "v0",
+        "v10"
+      ],
+      [
+        "v0",
+        "v11"
+      ],
+      [
+        "v0",
+        "v13"
+      ],
+      [
+        "v1",
+        "v4"
+      ],
+      [
+        "v1",
+        "v7"
+      ],
+      [
+        "v1",
+        "v12"
+      ],
+      [
+        "v2",
+        "v3"
+      ],
+      [
+        "v2",
+        "v6"
+      ],
+      [
+        "v2",
+        "v9"
+      ],
+      [
+        "v3",
+        "v4"
+      ],
+      [
+        "v3",
+        "v5"
+      ],
+      [
+        "v4",
+        "v9"
+      ],
+      [
+        "v5",
+        "v8"
+      ],
+      [
+        "v5",
+        "v11"
+      ],
+      [
+        "v6",
+        "v8"
+      ],
+      [
+        "v6",
+        "v9"
+      ],
+      [
+        "v7",
+        "v10"
+      ],
+      [
+        "v10",
+        "v13"
+      ]
+    ],
+    "observed_edges": [
+      [
+        "v0",
+        "v2"
+      ],
+      [
+        "v0",
+        "v3"
+      ],
+      [
+        "v0",
+        "v10"
+      ],
+      [
+        "v0",
+        "v11"
+      ],
+      [
+        "v1",
+        "v7"
+      ],
+      [
+        "v1",
+        "v12"
+      ],
+      [
+        "v2",
+        "v3"
+      ],
+      [
+        "v2",
+        "v6"
+      ],
+      [
+        "v2",
+        "v9"
+      ],
+      [
+        "v3",
+        "v5"
+      ],
+      [
+        "v4",
+        "v9"
+      ],
+      [
+        "v5",
+        "v11"
+      ],
+      [
+        "v6",
+        "v8"
+      ],
+      [
+        "v6",
+        "v9"
+      ],
+      [
+        "v10",
+        "v13"
+      ]
+    ],
+    "first_mutation_ground_truth": [
+      "v10",
+      "v13",
+      "v7"
+    ],
+    "generation_config": {
+      "missing_edge_rate": 0.3
+    }
+  },
+  {
+    "graph_id": "graph_0043",
+    "target": "v9",
+    "claims": [
+      {
+        "id": "v0",
+        "text": "Source statement 0: The company may report revenue growth.",
+        "time": 1,
+        "transformation": "ROOT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v1",
+        "text": "Source statement 1: The company may report revenue growth.",
+        "time": 2,
+        "transformation": "ROOT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v2",
+        "text": "Claim 2: The company may report revenue growth.",
+        "time": 3,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v3",
+        "text": "Claim 3: The company may report revenue growth.",
+        "time": 4,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v4",
+        "text": "Claim 4: The company may report revenue growth.",
+        "time": 5,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v5",
+        "text": "Claim 5: The company guarantees revenue growth.",
+        "time": 6,
+        "transformation": "UNSUPPORTED_MODALITY_SHIFT",
+        "local_mutation": 1,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v6",
+        "text": "Claim 6: The company guarantees revenue growth.",
+        "time": 7,
+        "transformation": "UNSUPPORTED_MODALITY_SHIFT",
+        "local_mutation": 1,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v7",
+        "text": "Claim 7: The company may report revenue growth.",
+        "time": 8,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v8",
+        "text": "Claim 8: The company may report revenue growth.",
+        "time": 9,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v9",
+        "text": "Claim 9: The company may report revenue growth.",
+        "time": 10,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      }
+    ],
+    "true_edges": [
+      [
+        "v0",
+        "v3"
+      ],
+      [
+        "v0",
+        "v4"
+      ],
+      [
+        "v1",
+        "v2"
+      ],
+      [
+        "v1",
+        "v4"
+      ],
+      [
+        "v1",
+        "v6"
+      ],
+      [
+        "v1",
+        "v7"
+      ],
+      [
+        "v1",
+        "v8"
+      ],
+      [
+        "v2",
+        "v3"
+      ],
+      [
+        "v2",
+        "v7"
+      ],
+      [
+        "v3",
+        "v5"
+      ],
+      [
+        "v4",
+        "v5"
+      ],
+      [
+        "v5",
+        "v6"
+      ],
+      [
+        "v6",
+        "v9"
+      ]
+    ],
+    "observed_edges": [
+      [
+        "v0",
+        "v3"
+      ],
+      [
+        "v1",
+        "v4"
+      ],
+      [
+        "v1",
+        "v6"
+      ],
+      [
+        "v1",
+        "v7"
+      ],
+      [
+        "v1",
+        "v8"
+      ],
+      [
+        "v2",
+        "v7"
+      ],
+      [
+        "v4",
+        "v5"
+      ],
+      [
+        "v5",
+        "v6"
+      ],
+      [
+        "v6",
+        "v9"
+      ]
+    ],
+    "first_mutation_ground_truth": [
+      "v5",
+      "v6"
+    ],
+    "generation_config": {
+      "missing_edge_rate": 0.3
+    }
+  },
+  {
+    "graph_id": "graph_0016",
+    "target": "v8",
+    "claims": [
+      {
+        "id": "v0",
+        "text": "Source statement 0: The company may report revenue growth.",
+        "time": 1,
+        "transformation": "ROOT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v1",
+        "text": "Source statement 1: The company may report revenue growth.",
+        "time": 2,
+        "transformation": "ROOT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v2",
+        "text": "Claim 2: The company may report revenue growth.",
+        "time": 3,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v3",
+        "text": "Claim 3: The company may report revenue growth.",
+        "time": 4,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v4",
+        "text": "Claim 4: The company guarantees revenue growth.",
+        "time": 5,
+        "transformation": "UNSUPPORTED_MODALITY_SHIFT",
+        "local_mutation": 1,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v5",
+        "text": "Claim 5: The company may report revenue growth.",
+        "time": 6,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v6",
+        "text": "Claim 6: The company may report revenue growth.",
+        "time": 7,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v7",
+        "text": "Claim 7: The company guarantees revenue growth.",
+        "time": 8,
+        "transformation": "UNSUPPORTED_MODALITY_SHIFT",
+        "local_mutation": 1,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v8",
+        "text": "Claim 8: The company may report revenue growth.",
+        "time": 9,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      }
+    ],
+    "true_edges": [
+      [
+        "v0",
+        "v2"
+      ],
+      [
+        "v0",
+        "v4"
+      ],
+      [
+        "v1",
+        "v2"
+      ],
+      [
+        "v2",
+        "v3"
+      ],
+      [
+        "v2",
+        "v5"
+      ],
+      [
+        "v3",
+        "v6"
+      ],
+      [
+        "v3",
+        "v7"
+      ],
+      [
+        "v4",
+        "v6"
+      ],
+      [
+        "v4",
+        "v7"
+      ],
+      [
+        "v6",
+        "v7"
+      ],
+      [
+        "v6",
+        "v8"
+      ]
+    ],
+    "observed_edges": [
+      [
+        "v0",
+        "v4"
+      ],
+      [
+        "v1",
+        "v2"
+      ],
+      [
+        "v2",
+        "v3"
+      ],
+      [
+        "v2",
+        "v5"
+      ],
+      [
+        "v3",
+        "v6"
+      ],
+      [
+        "v3",
+        "v7"
+      ],
+      [
+        "v4",
+        "v6"
+      ],
+      [
+        "v4",
+        "v7"
+      ],
+      [
+        "v6",
+        "v8"
+      ]
+    ],
+    "first_mutation_ground_truth": [
+      "v4"
+    ],
+    "generation_config": {
+      "missing_edge_rate": 0.3
+    }
+  },
+  {
+    "graph_id": "graph_0018",
+    "target": "v10",
+    "claims": [
+      {
+        "id": "v0",
+        "text": "Source statement 0: The company may report revenue growth.",
+        "time": 1,
+        "transformation": "ROOT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v1",
+        "text": "Source statement 1: The company may report revenue growth.",
+        "time": 2,
+        "transformation": "ROOT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v2",
+        "text": "Claim 2: The company may report revenue growth.",
+        "time": 3,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v3",
+        "text": "Claim 3: The company may report revenue growth.",
+        "time": 4,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v4",
+        "text": "Claim 4: The company may report revenue growth.",
+        "time": 5,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v5",
+        "text": "Claim 5: The company may report revenue growth.",
+        "time": 6,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v6",
+        "text": "Claim 6: The company guarantees revenue growth.",
+        "time": 7,
+        "transformation": "UNSUPPORTED_MODALITY_SHIFT",
+        "local_mutation": 1,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v7",
+        "text": "Claim 7: The company may report revenue growth.",
+        "time": 8,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v8",
+        "text": "Claim 8: The company may report revenue growth.",
+        "time": 9,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v9",
+        "text": "Claim 9: The company may report revenue growth.",
+        "time": 10,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v10",
+        "text": "Claim 10: The company may report revenue growth.",
+        "time": 11,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      }
+    ],
+    "true_edges": [
+      [
+        "v0",
+        "v2"
+      ],
+      [
+        "v0",
+        "v3"
+      ],
+      [
+        "v1",
+        "v3"
+      ],
+      [
+        "v1",
+        "v8"
+      ],
+      [
+        "v2",
+        "v3"
+      ],
+      [
+        "v2",
+        "v4"
+      ],
+      [
+        "v2",
+        "v5"
+      ],
+      [
+        "v2",
+        "v6"
+      ],
+      [
+        "v3",
+        "v5"
+      ],
+      [
+        "v3",
+        "v7"
+      ],
+      [
+        "v3",
+        "v8"
+      ],
+      [
+        "v4",
+        "v5"
+      ],
+      [
+        "v4",
+        "v9"
+      ],
+      [
+        "v6",
+        "v10"
+      ],
+      [
+        "v7",
+        "v8"
+      ],
+      [
+        "v8",
+        "v9"
+      ]
+    ],
+    "observed_edges": [
+      [
+        "v0",
+        "v2"
+      ],
+      [
+        "v0",
+        "v3"
+      ],
+      [
+        "v1",
+        "v3"
+      ],
+      [
+        "v1",
+        "v8"
+      ],
+      [
+        "v2",
+        "v3"
+      ],
+      [
+        "v2",
+        "v4"
+      ],
+      [
+        "v2",
+        "v5"
+      ],
+      [
+        "v2",
+        "v6"
+      ],
+      [
+        "v3",
+        "v5"
+      ],
+      [
+        "v3",
+        "v7"
+      ],
+      [
+        "v3",
+        "v8"
+      ],
+      [
+        "v4",
+        "v5"
+      ],
+      [
+        "v4",
+        "v9"
+      ],
+      [
+        "v6",
+        "v10"
+      ],
+      [
+        "v7",
+        "v8"
+      ],
+      [
+        "v8",
+        "v9"
+      ]
+    ],
+    "first_mutation_ground_truth": [
+      "v6"
+    ],
+    "generation_config": {
+      "missing_edge_rate": 0.3
+    }
+  },
+  {
+    "graph_id": "graph_0050",
+    "target": "v12",
+    "claims": [
+      {
+        "id": "v0",
+        "text": "Source statement 0: The company may report revenue growth.",
+        "time": 1,
+        "transformation": "ROOT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v1",
+        "text": "Source statement 1: The company may report revenue growth.",
+        "time": 2,
+        "transformation": "ROOT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v2",
+        "text": "Claim 2: The company may report revenue growth.",
+        "time": 3,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v3",
+        "text": "Claim 3: The company may report revenue growth.",
+        "time": 4,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v4",
+        "text": "Claim 4: The company may report revenue growth.",
+        "time": 5,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v5",
+        "text": "Claim 5: The company may report revenue growth.",
+        "time": 6,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v6",
+        "text": "Claim 6: The company guarantees revenue growth.",
+        "time": 7,
+        "transformation": "UNSUPPORTED_MODALITY_SHIFT",
+        "local_mutation": 1,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v7",
+        "text": "Claim 7: The company may report revenue growth.",
+        "time": 8,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v8",
+        "text": "Claim 8: The company may report revenue growth.",
+        "time": 9,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v9",
+        "text": "Claim 9: The company may report revenue growth.",
+        "time": 10,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v10",
+        "text": "Claim 10: The company may report revenue growth.",
+        "time": 11,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v11",
+        "text": "Claim 11: The company guarantees revenue growth.",
+        "time": 12,
+        "transformation": "UNSUPPORTED_MODALITY_SHIFT",
+        "local_mutation": 1,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v12",
+        "text": "Claim 12: The company may report revenue growth.",
+        "time": 13,
+        "transformation": "SUPPORTED_RESTATEMENT",
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      }
+    ],
+    "true_edges": [
+      [
+        "v0",
+        "v2"
+      ],
+      [
+        "v0",
+        "v3"
+      ],
+      [
+        "v0",
+        "v6"
+      ],
+      [
+        "v1",
+        "v3"
+      ],
+      [
+        "v1",
+        "v4"
+      ],
+      [
+        "v1",
+        "v5"
+      ],
+      [
+        "v1",
+        "v9"
+      ],
+      [
+        "v2",
+        "v5"
+      ],
+      [
+        "v3",
+        "v7"
+      ],
+      [
+        "v3",
+        "v8"
+      ],
+      [
+        "v3",
+        "v12"
+      ],
+      [
+        "v4",
+        "v6"
+      ],
+      [
+        "v5",
+        "v7"
+      ],
+      [
+        "v5",
+        "v8"
+      ],
+      [
+        "v6",
+        "v7"
+      ],
+      [
+        "v6",
+        "v8"
+      ],
+      [
+        "v7",
+        "v12"
+      ],
+      [
+        "v8",
+        "v10"
+      ],
+      [
+        "v8",
+        "v11"
+      ],
+      [
+        "v9",
+        "v11"
+      ]
+    ],
+    "observed_edges": [
+      [
+        "v0",
+        "v2"
+      ],
+      [
+        "v0",
+        "v3"
+      ],
+      [
+        "v0",
+        "v6"
+      ],
+      [
+        "v1",
+        "v3"
+      ],
+      [
+        "v1",
+        "v4"
+      ],
+      [
+        "v1",
+        "v5"
+      ],
+      [
+        "v2",
+        "v5"
+      ],
+      [
+        "v3",
+        "v7"
+      ],
+      [
+        "v4",
+        "v6"
+      ],
+      [
+        "v5",
+        "v8"
+      ],
+      [
+        "v6",
+        "v8"
+      ],
+      [
+        "v7",
+        "v12"
+      ],
+      [
+        "v8",
+        "v10"
+      ],
+      [
+        "v8",
+        "v11"
+      ],
+      [
+        "v9",
+        "v11"
+      ]
+    ],
+    "first_mutation_ground_truth": [
+      "v6"
+    ],
+    "generation_config": {
+      "missing_edge_rate": 0.3
+    }
+  }
+]

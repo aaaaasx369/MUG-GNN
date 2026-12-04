@@ -1,0 +1,30 @@
+{
+  "case_id": "P001_RAHIM_REDCAR",
+  "scope": "WIKIPEDIA_REVISION_LINEAGE",
+  "chain_id": "dev::5ebbf32ac9e77c0009294e95",
+  "revision_count": 5,
+  "observed_parent_edges": 4,
+  "api_verified_parent_edges": 4,
+  "birth_year_sequence": [
+    "1988",
+    "1988",
+    "1988",
+    "1973 | 1988",
+    "1988"
+  ],
+  "observed_birth_year_changes": 2,
+  "all_claim_states_extracted": false,
+  "revision_metadata_complete": true,
+  "external_source_leads": 3,
+  "historically_verified_sources": 0,
+  "verified_unsupported_revision_gold": 0,
+  "verified_first_unsupported_origin_gold": 0,
+  "verified_cross_source_propagation_edges": 0,
+  "api_metadata_error": "",
+  "limitations": [
+    "Source support is not yet temporally adjudicated.",
+    "The first observed chain change may not be the global first occurrence.",
+    "Revision-parent edges are not proof of cross-source claim propagation.",
+    "No Gold is assigned automatically."
+  ]
+}

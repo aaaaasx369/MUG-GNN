@@ -1,0 +1,4 @@
+split,graphs,unique_texts,unique_templates,facts
+train,383,167,167,527
+val,62,36,36,101
+test,55,36,36,103

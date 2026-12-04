@@ -1,0 +1,95 @@
+{
+  "claim": {
+    "exists": true,
+    "rows": 12924,
+    "columns": [
+      "id",
+      "keywords",
+      "cluster_keywords",
+      "cluster",
+      "date",
+      "language",
+      "embedding",
+      "label",
+      "reviewers",
+      "small_train_mask",
+      "small_val_mask",
+      "small_test_mask",
+      "medium_train_mask",
+      "medium_val_mask",
+      "medium_test_mask",
+      "large_train_mask",
+      "large_val_mask",
+      "large_test_mask"
+    ],
+    "text_columns": [],
+    "time_columns": [
+      "date"
+    ],
+    "id_columns": [
+      "id"
+    ]
+  },
+  "tweet": {
+    "exists": true,
+    "rows": 21565018,
+    "columns": [
+      "tweet_id",
+      "relevance"
+    ],
+    "text_columns": [],
+    "time_columns": [],
+    "id_columns": [
+      "tweet_id"
+    ]
+  },
+  "reply": {
+    "exists": true,
+    "rows": 894955,
+    "columns": [
+      "tweet_id",
+      "relevance"
+    ],
+    "text_columns": [],
+    "time_columns": [],
+    "id_columns": [
+      "tweet_id"
+    ]
+  },
+  "tweet_discusses_claim": {
+    "exists": true,
+    "rows": 42913,
+    "columns": [
+      "src",
+      "tgt",
+      "relevance"
+    ],
+    "text_columns": [],
+    "time_columns": [],
+    "id_columns": []
+  },
+  "reply_reply_to_tweet": {
+    "exists": true,
+    "rows": 414834,
+    "columns": [
+      "src",
+      "tgt",
+      "relevance"
+    ],
+    "text_columns": [],
+    "time_columns": [],
+    "id_columns": []
+  },
+  "reply_quote_of_tweet": {
+    "exists": true,
+    "rows": 480354,
+    "columns": [
+      "src",
+      "tgt",
+      "relevance"
+    ],
+    "text_columns": [],
+    "time_columns": [],
+    "id_columns": []
+  }
+}

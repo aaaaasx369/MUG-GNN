@@ -1,0 +1,4 @@
+drop_rate,observed_graph_incremental_signal,soft_edge_incremental_signal,interpretation
+0.25,False,False,NOT_ESTABLISHED
+0.5,False,False,NOT_ESTABLISHED
+0.75,False,False,NOT_ESTABLISHED

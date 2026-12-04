@@ -1,0 +1,646 @@
+================================================================================
+EXAMPLE 1
+Split: dev
+Case: 5ea2d97bc9e77c0009cda066
+Page: Noumï¿½a
+Revision ID: 12914521
+Claim: The location is on a peninsula to the south west of Grand Terre .
+
+Evidence A [SUPPORTS]:
+It is situated on a peninsula in the south western area of New Caledonia 's main island , Grand Terre , and is home to the majority of the island 's European , Indonesian , Tahitian and Vietnamese population , as well as many native Kanaks that work in the South Pacific 's most industrialised cities .
+
+Evidence B [REFUTES]:
+It is situated on a peninsula in the south of New Caledonia 's main island , Grand Terre , and is home to the majority of the island 's European , Indonesian , Tahitian and Vietnamese population , as well as many native Kanaks that work in one of the South Pacific 's most industrialised cities .
+
+LEXICAL CHANGES:
+  [delete] 'western area' -> ''
+  [insert] '' -> 'one of'
+
+Temporal direction: UNKNOWN
+Provenance edge: NOT VERIFIED
+First unsupported origin: UNKNOWN
+
+================================================================================
+EXAMPLE 2
+Split: dev
+Case: 5ea2d97bc9e77c0009cda066
+Page: Noumï¿½a
+Revision ID: 12914521
+Claim: The location is on a peninsula to the south of Grand Terre .
+
+Evidence A [REFUTES]:
+It is situated on a peninsula in the south western area of New Caledonia 's main island , Grand Terre , and is home to the majority of the island 's European , Indonesian , Tahitian and Vietnamese population , as well as many native Kanaks that work in the South Pacific 's most industrialised cities .
+
+Evidence B [SUPPORTS]:
+It is situated on a peninsula in the south of New Caledonia 's main island , Grand Terre , and is home to the majority of the island 's European , Indonesian , Tahitian and Vietnamese population , as well as many native Kanaks that work in one of the South Pacific 's most industrialised cities .
+
+LEXICAL CHANGES:
+  [delete] 'western area' -> ''
+  [insert] '' -> 'one of'
+
+Temporal direction: UNKNOWN
+Provenance edge: NOT VERIFIED
+First unsupported origin: UNKNOWN
+
+================================================================================
+EXAMPLE 3
+Split: dev
+Case: 5ea2d97bc9e77c0009cda067
+Page: Chris Leslie
+Revision ID: 13417798
+Claim: He represented the Labour Party for the period 1997-2005 .
+
+Evidence A [NOT ENOUGH INFO]:
+He is member of Parliament for Shipley for the Labour Party .
+
+Evidence B [SUPPORTS]:
+He was member of Parliament for Shipley for the Labour Partyfrom 1997-2005 .
+
+LEXICAL CHANGES:
+  [replace] 'is' -> 'was'
+  [replace] 'Party' -> 'Partyfrom 1997 - 2005'
+
+Temporal direction: UNKNOWN
+Provenance edge: NOT VERIFIED
+First unsupported origin: UNKNOWN
+
+================================================================================
+EXAMPLE 4
+Split: dev
+Case: 5ea2d97bc9e77c0009cda068
+Page: Richard Moll
+Revision ID: 13932415
+Claim: Moll is a voice-over in the Spider-Man series .
+
+Evidence A [NOT ENOUGH INFO]:
+Moll also voiced Bruce Wayne 's disturbed friend and former Gotham district attorney Harvey Dent/Two-Face in Batman : The Animated Series .
+
+Evidence B [SUPPORTS]:
+Moll also voiced Bruce Wayne 's disturbed friend and former Gotham district attorney Harvey Dent/Two-Face in Batman : The Animated Series and the Scorpian in Spider-Man : The Animated Series .
+
+LEXICAL CHANGES:
+  [insert] '' -> 'and the Scorpian in Spider - Man : The Animated Series'
+
+Temporal direction: UNKNOWN
+Provenance edge: NOT VERIFIED
+First unsupported origin: UNKNOWN
+
+================================================================================
+EXAMPLE 5
+Split: dev
+Case: 5ea2d97bc9e77c0009cda069
+Page: General Electric Company
+Revision ID: 14121992
+Claim: GEC and Siemens took over Plessey .
+
+Evidence A [SUPPORTS]:
+1989 - GEC and Siemens takeover Plessey with GEC acquiring Plessey 's avionics and naval systems units . *
+
+Evidence B [REFUTES]:
+1989 - GEC and Siemens AG takeover Plessey with GEC acquiring Plessey 's avionics and naval systems units . *
+
+LEXICAL CHANGES:
+  [insert] '' -> 'AG'
+
+Temporal direction: UNKNOWN
+Provenance edge: NOT VERIFIED
+First unsupported origin: UNKNOWN
+
+================================================================================
+EXAMPLE 6
+Split: dev
+Case: 5ea2d97bc9e77c0009cda069
+Page: General Electric Company
+Revision ID: 14121992
+Claim: GEC and Siemens AG took over Plessey .
+
+Evidence A [REFUTES]:
+1989 - GEC and Siemens takeover Plessey with GEC acquiring Plessey 's avionics and naval systems units . *
+
+Evidence B [SUPPORTS]:
+1989 - GEC and Siemens AG takeover Plessey with GEC acquiring Plessey 's avionics and naval systems units . *
+
+LEXICAL CHANGES:
+  [insert] '' -> 'AG'
+
+Temporal direction: UNKNOWN
+Provenance edge: NOT VERIFIED
+First unsupported origin: UNKNOWN
+
+================================================================================
+EXAMPLE 7
+Split: dev
+Case: 5ea2d97bc9e77c0009cda070
+Page: Lara Spencer
+Revision ID: 17481844
+Claim: Lara Spencer hosts a news program .
+
+Evidence A [NOT ENOUGH INFO]:
+Lara Spencer is the host of the television program Antiques Roadshow on PBS .
+
+Evidence B [SUPPORTS]:
+Lara Spencer is the host of the television program Antiques Roadshow on PBS , as well as the New York City-based host of The Insider syndicated TV newsmagazine .
+
+LEXICAL CHANGES:
+  [insert] '' -> ', as well as the New York City - based host of The Insider syndicated TV newsmagazine'
+
+Temporal direction: UNKNOWN
+Provenance edge: NOT VERIFIED
+First unsupported origin: UNKNOWN
+
+================================================================================
+EXAMPLE 8
+Split: dev
+Case: 5ea2d97bc9e77c0009cda072
+Page: Kim Darby
+Revision ID: 17735735
+Claim: The movie `` Halloween : The Curse of Michael Myers '' was made in 1986 .
+
+Evidence A [SUPPORTS]:
+Her first film she starred in was the 1963 film Bye Bye Birdie , her other well known film rolls are True Grit ( 1969 ) , Better Off Dead ( 1985 ) , and Halloween : The Curse of Michael Myers ( 1986 ) .
+
+Evidence B [REFUTES]:
+Her first film she starred in was the 1963 film Bye Bye Birdie , her other well known film rolls are True Grit ( 1969 ) , Better Off Dead ( 1985 ) , and Halloween : The Curse of Michael Myers ( 1995 ) .
+
+LEXICAL CHANGES:
+  [replace] '1986' -> '1995'
+
+Temporal direction: UNKNOWN
+Provenance edge: NOT VERIFIED
+First unsupported origin: UNKNOWN
+
+================================================================================
+EXAMPLE 9
+Split: dev
+Case: 5ea2d97bc9e77c0009cda072
+Page: Kim Darby
+Revision ID: 17735735
+Claim: The movie `` Halloween : The Curse of Michael Myers '' was made in 1995 .
+
+Evidence A [REFUTES]:
+Her first film she starred in was the 1963 film Bye Bye Birdie , her other well known film rolls are True Grit ( 1969 ) , Better Off Dead ( 1985 ) , and Halloween : The Curse of Michael Myers ( 1986 ) .
+
+Evidence B [SUPPORTS]:
+Her first film she starred in was the 1963 film Bye Bye Birdie , her other well known film rolls are True Grit ( 1969 ) , Better Off Dead ( 1985 ) , and Halloween : The Curse of Michael Myers ( 1995 ) .
+
+LEXICAL CHANGES:
+  [replace] '1986' -> '1995'
+
+Temporal direction: UNKNOWN
+Provenance edge: NOT VERIFIED
+First unsupported origin: UNKNOWN
+
+================================================================================
+EXAMPLE 10
+Split: dev
+Case: 5ea2d97bc9e77c0009cda07c
+Page: Noumï¿½a
+Revision ID: 22038887
+Claim: Noumea had a population of 76,293 in 1996 .
+
+Evidence A [NOT ENOUGH INFO]:
+Image courtesy of NASA.Noumï¿½a , or Noumea , is the capital city of New Caledonia .
+
+Evidence B [SUPPORTS]:
+Image courtesy of NASA.Noumï¿½a , or Noumea , population 76,293 ( 1996 ) , is the capital city of New Caledonia .
+
+LEXICAL CHANGES:
+  [insert] '' -> 'population 76 , 293 ( 1996 ) ,'
+
+Temporal direction: UNKNOWN
+Provenance edge: NOT VERIFIED
+First unsupported origin: UNKNOWN
+
+================================================================================
+EXAMPLE 11
+Split: dev
+Case: 5ea2d97bc9e77c0009cda081
+Page: House of Normandy
+Revision ID: 24403015
+Claim: There were five monarchs during the Norman dynasty .
+
+Evidence A [SUPPORTS]:
+The Norman dynasty is a series of five monarchs of who ruled England from x until xxx .
+
+Evidence B [NOT ENOUGH INFO]:
+The Norman dynasty is a series of monarchs of who ruled England from x until xxx .
+
+LEXICAL CHANGES:
+  [delete] 'five' -> ''
+
+Temporal direction: UNKNOWN
+Provenance edge: NOT VERIFIED
+First unsupported origin: UNKNOWN
+
+================================================================================
+EXAMPLE 12
+Split: dev
+Case: 5ea2d97bc9e77c0009cda08a
+Page: United States Capitol Police
+Revision ID: 33873940
+Claim: The United States Capitol Police ( USCP ) protects legislative members in the United States government .
+
+Evidence A [SUPPORTS]:
+The United States Capitol Police ( USCP ) is a security police force charged with protecting the Legislative Branch of the United States government .
+
+Evidence B [REFUTES]:
+The United States Capitol Police ( USCP ) is a security police force charged with protecting the United States Congress .
+
+LEXICAL CHANGES:
+  [delete] 'Legislative Branch of the' -> ''
+  [replace] 'government' -> 'Congress'
+
+Temporal direction: UNKNOWN
+Provenance edge: NOT VERIFIED
+First unsupported origin: UNKNOWN
+
+================================================================================
+EXAMPLE 13
+Split: dev
+Case: 5ea2d97bc9e77c0009cda08a
+Page: United States Capitol Police
+Revision ID: 33873940
+Claim: The United States Capitol Police ( USCP ) protects all members in the United States Congress..
+
+Evidence A [REFUTES]:
+The United States Capitol Police ( USCP ) is a security police force charged with protecting the Legislative Branch of the United States government .
+
+Evidence B [SUPPORTS]:
+The United States Capitol Police ( USCP ) is a security police force charged with protecting the United States Congress .
+
+LEXICAL CHANGES:
+  [delete] 'Legislative Branch of the' -> ''
+  [replace] 'government' -> 'Congress'
+
+Temporal direction: UNKNOWN
+Provenance edge: NOT VERIFIED
+First unsupported origin: UNKNOWN
+
+================================================================================
+EXAMPLE 14
+Split: dev
+Case: 5ea2d97bc9e77c0009cda09e
+Page: Dana Reeve
+Revision ID: 46610399
+Claim: Dana Reeve 's exposure to asbestos dust is unknown .
+
+Evidence A [SUPPORTS]:
+Her exposure to other known lung carcinogens such as radon or asbestos dust is not known .
+
+Evidence B [NOT ENOUGH INFO]:
+She was exposed to second-hand smoke throughout her career as an entertainer in music clubs .
+
+LEXICAL CHANGES:
+  [replace] 'Her exposure' -> 'She was exposed'
+  [replace] 'other known lung carcinogens such' -> 'second - hand smoke throughout her career'
+  [replace] 'radon or asbestos dust is not known' -> 'an entertainer in music clubs'
+
+Temporal direction: UNKNOWN
+Provenance edge: NOT VERIFIED
+First unsupported origin: UNKNOWN
+
+================================================================================
+EXAMPLE 15
+Split: dev
+Case: 5ea2d97bc9e77c0009cda09e
+Page: Dana Reeve
+Revision ID: 46610399
+Claim: Dana Reeve was exposed to second-hand smoke .
+
+Evidence A [NOT ENOUGH INFO]:
+Her exposure to other known lung carcinogens such as radon or asbestos dust is not known .
+
+Evidence B [SUPPORTS]:
+She was exposed to second-hand smoke throughout her career as an entertainer in music clubs .
+
+LEXICAL CHANGES:
+  [replace] 'Her exposure' -> 'She was exposed'
+  [replace] 'other known lung carcinogens such' -> 'second - hand smoke throughout her career'
+  [replace] 'radon or asbestos dust is not known' -> 'an entertainer in music clubs'
+
+Temporal direction: UNKNOWN
+Provenance edge: NOT VERIFIED
+First unsupported origin: UNKNOWN
+
+================================================================================
+EXAMPLE 16
+Split: dev
+Case: 5ea2d97bc9e77c0009cda0a0
+Page: Delta-v
+Revision ID: 46928912
+Claim: The game Delta-V was published before 1990 .
+
+Evidence A [SUPPORTS]:
+Delta-V is a trenchrunner game published by Bethesda Softworks in the 1980's
+
+Evidence B [NOT ENOUGH INFO]:
+Delta-V is a high speed , sci-fi flying game published by Bethesda Softworks in 1994.
+
+LEXICAL CHANGES:
+  [replace] 'trenchrunner' -> 'high speed , sci - fi flying'
+  [replace] "the 1980 ' s" -> '1994 .'
+
+Temporal direction: UNKNOWN
+Provenance edge: NOT VERIFIED
+First unsupported origin: UNKNOWN
+
+================================================================================
+EXAMPLE 17
+Split: dev
+Case: 5ea2d97bc9e77c0009cda0a0
+Page: Delta-v
+Revision ID: 46928912
+Claim: The game Delta-V was published after 1990 .
+
+Evidence A [REFUTES]:
+Delta-V is a trenchrunner game published by Bethesda Softworks in the 1980's
+
+Evidence B [SUPPORTS]:
+Delta-V is a high speed , sci-fi flying game published by Bethesda Softworks in 1994.
+
+LEXICAL CHANGES:
+  [replace] 'trenchrunner' -> 'high speed , sci - fi flying'
+  [replace] "the 1980 ' s" -> '1994 .'
+
+Temporal direction: UNKNOWN
+Provenance edge: NOT VERIFIED
+First unsupported origin: UNKNOWN
+
+================================================================================
+EXAMPLE 18
+Split: dev
+Case: 5ea2d97bc9e77c0009cda0b5
+Page: GE Aviation
+Revision ID: 58394997
+Claim: General Electric has aviation and transport divisions .
+
+Evidence A [SUPPORTS]:
+GE Aviation is part of GE Transportation , itself a major part of the conglomerate General Electric , one of the world 's largest corporations .
+
+Evidence B [REFUTES]:
+GE Aviation is part of GE Infrastructure , itself a major part of the conglomerate General Electric , one of the world 's largest corporations .
+
+LEXICAL CHANGES:
+  [replace] 'Transportation' -> 'Infrastructure'
+
+Temporal direction: UNKNOWN
+Provenance edge: NOT VERIFIED
+First unsupported origin: UNKNOWN
+
+================================================================================
+EXAMPLE 19
+Split: dev
+Case: 5ea2d97bc9e77c0009cda0b5
+Page: GE Aviation
+Revision ID: 58394997
+Claim: General Electric has aviation and infrastructure divisions
+
+Evidence A [REFUTES]:
+GE Aviation is part of GE Transportation , itself a major part of the conglomerate General Electric , one of the world 's largest corporations .
+
+Evidence B [SUPPORTS]:
+GE Aviation is part of GE Infrastructure , itself a major part of the conglomerate General Electric , one of the world 's largest corporations .
+
+LEXICAL CHANGES:
+  [replace] 'Transportation' -> 'Infrastructure'
+
+Temporal direction: UNKNOWN
+Provenance edge: NOT VERIFIED
+First unsupported origin: UNKNOWN
+
+================================================================================
+EXAMPLE 20
+Split: dev
+Case: 5ea2d97bc9e77c0009cda0c8
+Page: Mark Donohue
+Revision ID: 71815498
+Claim: Donohue returned from retirement and became the 1974 IROC champion .
+
+Evidence A [SUPPORTS]:
+After winning the 1973 Race of Champions he announced his retirement , only to be lured back to full-time driving when Penske formed a Formula One team to compete in the final two events of the 1974 F1 World Championship and the entire 1975 season with the new Penske PC1.Donohue was the 1974 IROC champion .
+
+Evidence B [NOT ENOUGH INFO]:
+Donohue was the 1974 IROC champion .
+
+LEXICAL CHANGES:
+  [delete] 'After winning the 1973 Race of Champions he announced his retirement , only to be lured back to full - time driving when Penske formed a Formula One team to compete in the final two events of the 1974 F1 World Championship and the entire 1975 season with the new Penske PC1 .' -> ''
+
+Temporal direction: UNKNOWN
+Provenance edge: NOT VERIFIED
+First unsupported origin: UNKNOWN
+
+================================================================================
+EXAMPLE 21
+Split: dev
+Case: 5ea2d97bc9e77c0009cda0e5
+Page: Meshell Ndegeocello
+Revision ID: 99490708
+Claim: Ndegeocello wanted to be part of the hard rock band Living Colour .
+
+Evidence A [REFUTES]:
+Ndegeocello unsuccessfully tried out for the bassist position vacated in 1992 by Muzz Skillings of the heavy metal band Living Colour.
+
+Evidence B [SUPPORTS]:
+Ndegeocello unsuccessfully tried out for the bassist position vacated in 1992 by Muzz Skillings of the hard rock band Living Colour.
+
+LEXICAL CHANGES:
+  [replace] 'heavy metal' -> 'hard rock'
+
+Temporal direction: UNKNOWN
+Provenance edge: NOT VERIFIED
+First unsupported origin: UNKNOWN
+
+================================================================================
+EXAMPLE 22
+Split: dev
+Case: 5ea2d97bc9e77c0009cda0e5
+Page: Meshell Ndegeocello
+Revision ID: 99490708
+Claim: Ndegeocello wanted to be part of the heavy metal band Living Colour .
+
+Evidence A [SUPPORTS]:
+Ndegeocello unsuccessfully tried out for the bassist position vacated in 1992 by Muzz Skillings of the heavy metal band Living Colour.
+
+Evidence B [REFUTES]:
+Ndegeocello unsuccessfully tried out for the bassist position vacated in 1992 by Muzz Skillings of the hard rock band Living Colour.
+
+LEXICAL CHANGES:
+  [replace] 'heavy metal' -> 'hard rock'
+
+Temporal direction: UNKNOWN
+Provenance edge: NOT VERIFIED
+First unsupported origin: UNKNOWN
+
+================================================================================
+EXAMPLE 23
+Split: dev
+Case: 5ea2d97bc9e77c0009cda0f6
+Page: Churchill Downs
+Revision ID: 110187130
+Claim: The event is open until early July .
+
+Evidence A [NOT ENOUGH INFO]:
+The spring meet starts one week before the Derby and continues until July .
+
+Evidence B [SUPPORTS]:
+The spring meet starts one week before the Derby and continues until early July .
+
+LEXICAL CHANGES:
+  [insert] '' -> 'early'
+
+Temporal direction: UNKNOWN
+Provenance edge: NOT VERIFIED
+First unsupported origin: UNKNOWN
+
+================================================================================
+EXAMPLE 24
+Split: dev
+Case: 5ea2d97bc9e77c0009cda0f7
+Page: Bohemian
+Revision ID: 110745485
+Claim: The 2010 winter olympics was held in Mattawa .
+
+Evidence A [SUPPORTS]:
+Bohemian is now the official sponsor of many athletic events such as the 2008 world cup of food and the 2010 winter olympics in Mattawa , Ontario.
+
+Evidence B [REFUTES]:
+Bohemian is now the official sponsor of many athletic events such as the 2008 world cup of food and the 2010 winter olympics in Vancouver , British Columbia.
+
+LEXICAL CHANGES:
+  [replace] 'Mattawa' -> 'Vancouver'
+  [replace] 'Ontario' -> 'British Columbia'
+
+Temporal direction: UNKNOWN
+Provenance edge: NOT VERIFIED
+First unsupported origin: UNKNOWN
+
+================================================================================
+EXAMPLE 25
+Split: dev
+Case: 5ea2d97bc9e77c0009cda0f7
+Page: Bohemian
+Revision ID: 110745485
+Claim: The 2010 winter olympics held in Vancouver .
+
+Evidence A [REFUTES]:
+Bohemian is now the official sponsor of many athletic events such as the 2008 world cup of food and the 2010 winter olympics in Mattawa , Ontario.
+
+Evidence B [SUPPORTS]:
+Bohemian is now the official sponsor of many athletic events such as the 2008 world cup of food and the 2010 winter olympics in Vancouver , British Columbia.
+
+LEXICAL CHANGES:
+  [replace] 'Mattawa' -> 'Vancouver'
+  [replace] 'Ontario' -> 'British Columbia'
+
+Temporal direction: UNKNOWN
+Provenance edge: NOT VERIFIED
+First unsupported origin: UNKNOWN
+
+================================================================================
+EXAMPLE 26
+Split: dev
+Case: 5ea2d97bc9e77c0009cda10d
+Page: Moloko
+Revision ID: 122571183
+Claim: In 2003 , they ended their relationship .
+
+Evidence A [SUPPORTS]:
+Murphy and Brydon ended their relationship in 2003 .
+
+Evidence B [REFUTES]:
+Murphy and Brydon ended their relationship in 2001 .
+
+LEXICAL CHANGES:
+  [replace] '2003' -> '2001'
+
+Temporal direction: UNKNOWN
+Provenance edge: NOT VERIFIED
+First unsupported origin: UNKNOWN
+
+================================================================================
+EXAMPLE 27
+Split: dev
+Case: 5ea2d97bc9e77c0009cda10d
+Page: Moloko
+Revision ID: 122571183
+Claim: In 2001 , they ended their relationship
+
+Evidence A [REFUTES]:
+Murphy and Brydon ended their relationship in 2003 .
+
+Evidence B [SUPPORTS]:
+Murphy and Brydon ended their relationship in 2001 .
+
+LEXICAL CHANGES:
+  [replace] '2003' -> '2001'
+
+Temporal direction: UNKNOWN
+Provenance edge: NOT VERIFIED
+First unsupported origin: UNKNOWN
+
+================================================================================
+EXAMPLE 28
+Split: dev
+Case: 5ea2d97bc9e77c0009cda11f
+Page: Cynthia Rhodes
+Revision ID: 130768961
+Claim: Rhodes married Marx after the first week of January 1989 .
+
+Evidence A [NOT ENOUGH INFO]:
+In January 1989 , Rhodes married singer/songwriter Richard Marx .
+
+Evidence B [SUPPORTS]:
+At January 8th 1989 , Rhodes married singer/songwriter Richard Marx .
+
+LEXICAL CHANGES:
+  [replace] 'In' -> 'At'
+  [insert] '' -> '8th'
+
+Temporal direction: UNKNOWN
+Provenance edge: NOT VERIFIED
+First unsupported origin: UNKNOWN
+
+================================================================================
+EXAMPLE 29
+Split: dev
+Case: 5ea2d97bc9e77c0009cda122
+Page: Moloko
+Revision ID: 131503311
+Claim: Moloko 's name originates from slang language used in a book .
+
+Evidence A [NOT ENOUGH INFO]:
+`` The band 's name originates from the novel A Clockwork Orange by Anthony Burgess , in which it means either `` '' milk '' '' ( the name of a milk drink Alex and his 'droogs ' consume ) , and the Russian word for milk ( ? ? ? ? ? ? ) ) or `` '' method of narcotic ingestion '' '' . ( ``
+
+Evidence B [SUPPORTS]:
+`` The band 's name originates from the Nadsat slang in the novel A Clockwork Orange by Anthony Burgess , in which it means `` '' milk '' '' ( from the Russian word for milk , ? ? ? ? ? ? ) , actually the name of a milk drink Alex and his 'droogs ' consume mixed with narcotics . ( ``
+
+LEXICAL CHANGES:
+  [insert] '' -> 'the Nadsat slang in'
+  [delete] 'either' -> ''
+  [insert] '' -> 'from the Russian word for milk , ? ? ? ? ? ? ) , actually'
+  [replace] ") , and the Russian word for milk ( ? ? ? ? ? ? ) ) or ` ` ' ' method of narcotic ingestion ' ' ' '" -> 'mixed with narcotics'
+
+Temporal direction: UNKNOWN
+Provenance edge: NOT VERIFIED
+First unsupported origin: UNKNOWN
+
+================================================================================
+EXAMPLE 30
+Split: dev
+Case: 5ea2d97bc9e77c0009cda135
+Page: Meshell Ndegeocello
+Revision ID: 141300314
+Claim: Ndegeocello is only attracted to own gender .
+
+Evidence A [SUPPORTS]:
+Ndegeocello is gay , and was a former long time lover of writer Rebecca Walker , but the relationship ended in 2003 .
+
+Evidence B [REFUTES]:
+Ndegeocello is bisexual , and was a former long time lover of writer Rebecca Walker , but the relationship ended in 2003 .
+
+LEXICAL CHANGES:
+  [replace] 'gay' -> 'bisexual'
+
+Temporal direction: UNKNOWN
+Provenance edge: NOT VERIFIED
+First unsupported origin: UNKNOWN

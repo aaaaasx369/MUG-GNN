@@ -1,0 +1,21 @@
+{
+  "seed": 1109,
+  "silent_rate": 0.3,
+  "target_risk": 0.1,
+  "world_temperature": 0.5,
+  "origin_answer_threshold": 0.50500001,
+  "edge_thresholds": {
+    "observed_only": 0.49999999999999994,
+    "evidence_only": 0.6,
+    "combined": 0.6
+  },
+  "model_input_excludes": [
+    "true_edges",
+    "gold",
+    "condition",
+    "possible_edge_sets"
+  ],
+  "synthetic_noisy_witnesses": true,
+  "real_world_validation": false,
+  "posterior_type": "approximate_edge_factorization"
+}

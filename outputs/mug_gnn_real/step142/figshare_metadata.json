@@ -1,0 +1,201 @@
+{
+  "files": [
+    {
+      "id": 16188500,
+      "name": "rumoureval2019.tar.bz2",
+      "size": 16512097,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/16188500",
+      "supplied_md5": "85b37dc70106c2b9f584e63164fcbb92",
+      "computed_md5": "85b37dc70106c2b9f584e63164fcbb92",
+      "mimetype": "application/x-bzip2"
+    }
+  ],
+  "folder_structure": {},
+  "authors": [
+    {
+      "id": 473206,
+      "full_name": "Leon Derczynski",
+      "first_name": "Leon",
+      "last_name": "Derczynski",
+      "is_active": true,
+      "url_name": "Leon_Derczynski",
+      "orcid_id": ""
+    },
+    {
+      "id": 2752810,
+      "full_name": "Genevieve Gorrell",
+      "first_name": "Genevieve",
+      "last_name": "Gorrell",
+      "is_active": false,
+      "url_name": "Genevieve_Gorrell",
+      "orcid_id": ""
+    },
+    {
+      "id": 1376367,
+      "full_name": "Arkaitz Zubiaga",
+      "first_name": "Arkaitz",
+      "last_name": "Zubiaga",
+      "is_active": true,
+      "url_name": "Arkaitz_Zubiaga",
+      "orcid_id": "0000-0003-4583-3623"
+    },
+    {
+      "id": 2752816,
+      "full_name": "Ahmet Aker",
+      "first_name": "Ahmet",
+      "last_name": "Aker",
+      "is_active": false,
+      "url_name": "Ahmet_Aker",
+      "orcid_id": ""
+    },
+    {
+      "id": 2752771,
+      "full_name": "Kalina Bontcheva",
+      "first_name": "Kalina",
+      "last_name": "Bontcheva",
+      "is_active": true,
+      "url_name": "Kalina_Bontcheva",
+      "orcid_id": ""
+    },
+    {
+      "id": 1388784,
+      "full_name": "Maria Liakata",
+      "first_name": "Maria",
+      "last_name": "Liakata",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": ""
+    },
+    {
+      "id": 5315873,
+      "full_name": "Elena Kochkina",
+      "first_name": "Elena",
+      "last_name": "Kochkina",
+      "is_active": true,
+      "url_name": "Elena_Kochkina",
+      "orcid_id": "0000-0003-0691-3647"
+    }
+  ],
+  "custom_fields": [],
+  "figshare_url": "https://figshare.com/articles/dataset/RumourEval_2019_data/8845580",
+  "download_disabled": false,
+  "description": "Manual stance and veracity judgments over a large set of English social media conversations. Judgments are expertsourced and crowdsourced with extensive quality control as detailed in the referenced paper. Conversations are around a central claim; claims are grouped into news themes, each theme centering on a current event. Social media platforms include Twitter and Reddit. This is the dataset for the SemEval-2019 task, RumourEval.",
+  "funding": "SoBigData Research Infrastructure",
+  "funding_list": [
+    {
+      "id": 3129155,
+      "title": "SoBigData Research Infrastructure",
+      "grant_code": "654024",
+      "funder_name": "European Commission",
+      "is_user_defined": 0,
+      "url": "https://app.dimensions.ai/details/grant/grant.4273829"
+    },
+    {
+      "id": 14950184,
+      "title": "EP/N510129/1",
+      "grant_code": "",
+      "funder_name": null,
+      "is_user_defined": 1
+    },
+    {
+      "id": 14950187,
+      "title": "EP/L016400/1",
+      "grant_code": "",
+      "funder_name": null,
+      "is_user_defined": 1
+    },
+    {
+      "id": 14950190,
+      "title": "COMRADES, H2020 no. 687847",
+      "grant_code": "",
+      "funder_name": null,
+      "is_user_defined": 1
+    }
+  ],
+  "version": 1,
+  "status": "public",
+  "size": 16512097,
+  "created_date": "2019-07-09T12:48:13Z",
+  "modified_date": "2023-05-30T11:38:33Z",
+  "is_public": true,
+  "is_confidential": false,
+  "is_metadata_record": false,
+  "confidential_reason": "",
+  "metadata_reason": "",
+  "license": {
+    "value": 1,
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "tags": [
+    "rumoureval",
+    "rumoreval",
+    "Stance Detection",
+    "semeval",
+    "Fake news",
+    "veracity judgements",
+    "Natural Language Processing"
+  ],
+  "keywords": [
+    "rumoureval",
+    "rumoreval",
+    "Stance Detection",
+    "semeval",
+    "Fake news",
+    "veracity judgements",
+    "Natural Language Processing"
+  ],
+  "categories": [
+    {
+      "id": 28849,
+      "title": "Natural language processing",
+      "parent_id": 28825,
+      "path": "/28798/28825/28849",
+      "source_id": "460208",
+      "taxonomy_id": 100
+    }
+  ],
+  "references": [
+    "https://aclweb.org/anthology/papers/S/S19/S19-2147/"
+  ],
+  "has_linked_file": false,
+  "citation": "Derczynski, Leon; Gorrell, Genevieve; Zubiaga, Arkaitz; Aker, Ahmet; Bontcheva, Kalina; Liakata, Maria; et al. (2019). RumourEval 2019 data. figshare. Dataset. https://doi.org/10.6084/m9.figshare.8845580.v1",
+  "related_materials": [
+    {
+      "id": 655433,
+      "identifier": "https://aclweb.org/anthology/papers/S/S19/S19-2147/",
+      "title": "",
+      "relation": "References",
+      "identifier_type": "URL",
+      "is_linkout": false,
+      "link": "https://aclweb.org/anthology/papers/S/S19/S19-2147/"
+    }
+  ],
+  "is_embargoed": false,
+  "embargo_date": null,
+  "embargo_type": "file",
+  "embargo_title": "",
+  "embargo_reason": "",
+  "embargo_options": [],
+  "id": 8845580,
+  "title": "RumourEval 2019 data",
+  "doi": "10.6084/m9.figshare.8845580.v1",
+  "handle": "",
+  "url": "https://api.figshare.com/v2/articles/8845580",
+  "published_date": "2019-07-09T12:48:13Z",
+  "thumb": "",
+  "defined_type": 3,
+  "defined_type_name": "dataset",
+  "group_id": null,
+  "url_private_api": "https://api.figshare.com/v2/account/articles/8845580",
+  "url_public_api": "https://api.figshare.com/v2/articles/8845580",
+  "url_private_html": "https://figshare.com/account/articles/8845580",
+  "url_public_html": "https://figshare.com/articles/dataset/RumourEval_2019_data/8845580",
+  "timeline": {
+    "posted": "2019-07-09T12:48:13",
+    "firstOnline": "2019-07-09"
+  },
+  "resource_title": null,
+  "resource_doi": null
+}

@@ -1,0 +1,13 @@
+method,category,n,mean_probability,predicted_edge_rate,target_edge_rate
+observed_only,TP_observed,180,1.0,1.0,1.0
+observed_only,Missing_true,360,0.0,0.0,1.0
+observed_only,False_observed,180,1.0,1.0,0.0
+observed_only,TN_unobserved,360,0.0,0.0,0.0
+evidence_only,TP_observed,180,0.7236358085704039,0.7111111111111111,1.0
+evidence_only,Missing_true,360,0.7236358085704038,0.7111111111111111,1.0
+evidence_only,False_observed,180,0.3216006791945354,0.044444444444444446,0.0
+evidence_only,TN_unobserved,360,0.3216006791945354,0.044444444444444446,0.0
+combined,TP_observed,180,0.7235799603580428,0.7111111111111111,1.0
+combined,Missing_true,360,0.7235657423245913,0.7111111111111111,1.0
+combined,False_observed,180,0.32160317695830165,0.044444444444444446,0.0
+combined,TN_unobserved,360,0.3215810496581289,0.044444444444444446,0.0

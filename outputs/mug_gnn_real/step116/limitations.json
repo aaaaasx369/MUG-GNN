@@ -1,0 +1,12 @@
+{
+  "synthetic_gold": true,
+  "real_origin_gold": 0,
+  "real_propagation_dag": 0,
+  "case_anchors": 47,
+  "node_role_positions_still_fixed": true,
+  "within_role_connectivity_randomized": true,
+  "counterfactual_gold_changes": true,
+  "attack_gold_fixed": true,
+  "external_evidence_synthetic": true,
+  "note": "Tests the need for multi-hop connectivity in a synthetic graph-defined task. Does not prove real unsupported-origin localization or robust graph trust."
+}

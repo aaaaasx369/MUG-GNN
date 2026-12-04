@@ -1,0 +1,25 @@
+{
+  "experiments": [
+    {
+      "experiment": "EXP1",
+      "prediction_rows": 115536,
+      "threads": 30,
+      "events": 7,
+      "validation": "PASS"
+    },
+    {
+      "experiment": "EXP2",
+      "prediction_rows": 115536,
+      "threads": 30,
+      "events": 7,
+      "validation": "PASS"
+    }
+  ],
+  "bootstrap_iterations": 10000,
+  "bootstrap_unit": "source_thread",
+  "seed_aggregation": "mean_before_inference",
+  "event_signflip_pvalues": "exploratory_unadjusted",
+  "model_selection": "post_hoc_from_EXP1",
+  "new_model_training": false,
+  "natural_real_world_gold": false
+}

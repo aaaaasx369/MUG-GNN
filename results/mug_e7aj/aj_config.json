@@ -1,0 +1,16 @@
+{
+  "seed": 11,
+  "data_dir": "/home/doralin/MUG-GNN/results/mug_e7aabc/data",
+  "margin_threshold": 0.3332658529890183,
+  "corruption_rates": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "test_graph_feature_variation_rate": 1.0,
+  "fact_conditioning": "oracle positive fact IDs",
+  "top_k": "oracle gold cardinality",
+  "strata": "temporal confidence only",
+  "test_tuning": false,
+  "causal_necessity_proven": false
+}

@@ -1,0 +1,18 @@
+{
+  "chains": 47,
+  "revisions_recovered": 227,
+  "revisions_missing_after_retry": 8,
+  "total_transitions": 188,
+  "categories": {
+    "NUMERIC_CHANGE": 71,
+    "SUBSTANTIVE_TEXT_CANDIDATE": 28,
+    "FORMATTING_ONLY": 48,
+    "SHORT_TEXT_CHANGE": 31,
+    "FORMATTING_OR_PUNCTUATION": 2,
+    "CONTENT_UNAVAILABLE": 8
+  },
+  "priority_candidates": 116,
+  "verified_unsupported_revisions": 0,
+  "verified_propagation_origins": 0,
+  "note": "Prioritization is heuristic; not factual verification."
+}

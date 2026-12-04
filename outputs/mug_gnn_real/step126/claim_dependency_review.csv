@@ -1,0 +1,309 @@
+﻿thread_id,claim_id,parent_id,child_id,parent_text,child_text,reviewer1,reviewer1_relation,reviewer2,reviewer2_relation,explicit_dependency_evidence,notes
+580325090367315968,580325090367315968::CLAIM_001,580325090367315968,580325250996518913,"Flight #4U9525 initially climbed to 38,000 feet before before it started to descend and lost signal at 6,800 feet. http://t.co/MthXQ232Hn","@flightradar24 any idea why it'd flight so high?  It's a short flight, usually planes go at ~ 33,000 feet",,,,,,
+580325090367315968,580325090367315968::CLAIM_001,580325090367315968,580325295841943553,"Flight #4U9525 initially climbed to 38,000 feet before before it started to descend and lost signal at 6,800 feet. http://t.co/MthXQ232Hn",@flightradar24 But no emergency call made? Or emergency squawk? @isobelroe,,,,,,
+580325090367315968,580325090367315968::CLAIM_001,580325090367315968,580325493603471361,"Flight #4U9525 initially climbed to 38,000 feet before before it started to descend and lost signal at 6,800 feet. http://t.co/MthXQ232Hn",RT @flightradar24 #A320 #4U9525 initially climbed to 38k ft before starting to descend and lost signal at 6.8k ft http://t.co/LUWkDrBR9a,,,,,,
+580325090367315968,580325090367315968::CLAIM_001,580325090367315968,580325766946230272,"Flight #4U9525 initially climbed to 38,000 feet before before it started to descend and lost signal at 6,800 feet. http://t.co/MthXQ232Hn",@flightradar24 Sounds like a decent of 2900fpm,,,,,,
+580325090367315968,580325090367315968::CLAIM_001,580325090367315968,580325976975896577,"Flight #4U9525 initially climbed to 38,000 feet before before it started to descend and lost signal at 6,800 feet. http://t.co/MthXQ232Hn",@flightradar24 Any ATC available? Strange.....,,,,,,
+580325090367315968,580325090367315968::CLAIM_001,580325090367315968,580326199324463104,"Flight #4U9525 initially climbed to 38,000 feet before before it started to descend and lost signal at 6,800 feet. http://t.co/MthXQ232Hn","@flightradar24 isn’t 38,000ft unusually high?",,,,,,
+580325090367315968,580325090367315968::CLAIM_001,580325295841943553,580326527495237632,@flightradar24 But no emergency call made? Or emergency squawk? @isobelroe,@Minus777 @flightradar24 @isobelroe Sent Mayday through radio. I suppose he had other things to do than adjust the Squawk,,,,,,
+580325090367315968,580325090367315968::CLAIM_001,580326199324463104,580326880169082881,"@flightradar24 isn’t 38,000ft unusually high?","@janoschjerman @flightradar24 yes and no depends on other traffic, turbulence... they were 25 mins late so going higher = going quicker",,,,,,
+580325090367315968,580325090367315968::CLAIM_001,580326527495237632,580327254468603904,@Minus777 @flightradar24 @isobelroe Sent Mayday through radio. I suppose he had other things to do than adjust the Squawk,"@marcepa49 @flightradar24 @isobelroe Only takes a second to set the squawk code,",,,,,,
+580325090367315968,580325090367315968::CLAIM_001,580326527495237632,580476624069619712,@Minus777 @flightradar24 @isobelroe Sent Mayday through radio. I suppose he had other things to do than adjust the Squawk,@marcepa49 @flightradar24 @isobelroe It turns out there was no distress call made. I'm almost certain this was a hi-jacking now.,,,,,,
+580325090367315968,580325090367315968::CLAIM_001,580327254468603904,580327559193346048,"@marcepa49 @flightradar24 @isobelroe Only takes a second to set the squawk code,",@Minus777 @flightradar24 @isobelroe What's the use when you're crashing?,,,,,,
+580325090367315968,580325090367315968::CLAIM_001,580327254468603904,580327990845927425,"@marcepa49 @flightradar24 @isobelroe Only takes a second to set the squawk code,",@Minus777 @marcepa49 @flightradar24 @isobelroe yes but every second not spent trying to save everyone.....,,,,,,
+580325090367315968,580325090367315968::CLAIM_001,580476624069619712,580476902344941569,@marcepa49 @flightradar24 @isobelroe It turns out there was no distress call made. I'm almost certain this was a hi-jacking now.,@Minus777 @flightradar24 @isobelroe Unless they became rapidly unconcious,,,,,,
+580325090367315968,580325090367315968::CLAIM_001,580476902344941569,580477320735133696,@Minus777 @flightradar24 @isobelroe Unless they became rapidly unconcious,"@marcepa49 @flightradar24 @isobelroe It looks like someone was flying it manually, all the way into the ground.",,,,,,
+580325090367315968,580325090367315968::CLAIM_001,580476902344941569,580477423487180800,@Minus777 @flightradar24 @isobelroe Unless they became rapidly unconcious,@marcepa49 @flightradar24 @isobelroe Anyway. Have to wait and see now.,,,,,,
+580325090367315968,580325090367315968::CLAIM_001,580477320735133696,580477720389398528,"@marcepa49 @flightradar24 @isobelroe It looks like someone was flying it manually, all the way into the ground.","@Minus777 @marcepa49 @isobelroe For sure not, it was following exactly the same flight path as day before https://t.co/JoVKD5OHC0",,,,,,
+580325090367315968,580325090367315968::CLAIM_001,580477320735133696,580477832826130432,"@marcepa49 @flightradar24 @isobelroe It looks like someone was flying it manually, all the way into the ground.","@Minus777 @flightradar24 @isobelroe No, somebody had just initiated the descent, and might have been unconcious or dead just after that.",,,,,,
+580325090367315968,580325090367315968::CLAIM_001,580477720389398528,580505722531778562,"@Minus777 @marcepa49 @isobelroe For sure not, it was following exactly the same flight path as day before https://t.co/JoVKD5OHC0","@flightradar24 @Minus777 @marcepa49 @isobelroe Yep, it's follow exactly the route going down, that seems to suggest unconscious pilots.",,,,,,
+580325090367315968,580325090367315968::CLAIM_001,580477720389398528,580565085090889728,"@Minus777 @marcepa49 @isobelroe For sure not, it was following exactly the same flight path as day before https://t.co/JoVKD5OHC0","@flightradar24 @marcepa49 @isobelroe What I'm saying is, I believe it was deliberately crashed. Being controlled all the way into the ground",,,,,,
+580325090367315968,580325090367315968::CLAIM_001,580477832826130432,580478159126175745,"@Minus777 @flightradar24 @isobelroe No, somebody had just initiated the descent, and might have been unconcious or dead just after that.","@marcepa49 @flightradar24 @isobelroe If someone set the autopilot to fly it into the ground, the descent rate would have been constant.",,,,,,
+580325090367315968,580325090367315968::CLAIM_001,580477832826130432,581023104970829824,"@Minus777 @flightradar24 @isobelroe No, somebody had just initiated the descent, and might have been unconcious or dead just after that.","@marcepa49 @flightradar24 @isobelroe They're saying what I said, the crash was a deliberate act. Controlled flight all the way down.",,,,,,
+580325090367315968,580325090367315968::CLAIM_001,580478159126175745,580478459413209088,"@marcepa49 @flightradar24 @isobelroe If someone set the autopilot to fly it into the ground, the descent rate would have been constant.","@Minus777 @flightradar24 @isobelroe which seems to be the case.Constant descent, wind variations set aside..",,,,,,
+580325090367315968,580325090367315968::CLAIM_001,581023104970829824,581034287522164736,"@marcepa49 @flightradar24 @isobelroe They're saying what I said, the crash was a deliberate act. Controlled flight all the way down.",@Minus777 @flightradar24 @isobelroe Or autopilot. But sure deliberately set.,,,,,,
+580325090367315968,580325090367315968::CLAIM_001,581034287522164736,581034556964245504,@Minus777 @flightradar24 @isobelroe Or autopilot. But sure deliberately set.,@marcepa49 @flightradar24 @isobelroe I don't think the autopilot was engaged.,,,,,,
+580325090367315968,580325090367315968::CLAIM_001,581034287522164736,581062346321190914,@Minus777 @flightradar24 @isobelroe Or autopilot. But sure deliberately set.,@marcepa49 @flightradar24 @isobelroe They're now saying the co-pilot deliberately crashed the plane.,,,,,,
+580325090367315968,580325090367315968::CLAIM_001,581062346321190914,581063618730553344,@marcepa49 @flightradar24 @isobelroe They're now saying the co-pilot deliberately crashed the plane.,@Minus777 @flightradar24 @isobelroe That's what they say.,,,,,,
+580325090367315968,580325090367315968::CLAIM_001,581063618730553344,581063788150980608,@Minus777 @flightradar24 @isobelroe That's what they say.,@marcepa49 @flightradar24 @isobelroe The data from the transponder made it obvious.,,,,,,
+580325090367315968,580325090367315968::CLAIM_001,581063618730553344,581064371289239552,@Minus777 @flightradar24 @isobelroe That's what they say.,@marcepa49 @flightradar24 @isobelroe Would be good to get the data from the Flight Data Recorder though.,,,,,,
+580325090367315968,580325090367315968::CLAIM_001,581063788150980608,581064636373590016,@marcepa49 @flightradar24 @isobelroe The data from the transponder made it obvious.,@Minus777 @flightradar24 @isobelroe The transponder did not say anything. No sqwak 7700.,,,,,,
+580325090367315968,580325090367315968::CLAIM_001,581064636373590016,581064927101628416,@Minus777 @flightradar24 @isobelroe The transponder did not say anything. No sqwak 7700.,@marcepa49 @flightradar24 @isobelroe It was obvious it was being manually controlled by the changes in descent rate. Also no,,,,,,
+580325090367315968,580325090367315968::CLAIM_001,581064636373590016,581065199672655873,@Minus777 @flightradar24 @isobelroe The transponder did not say anything. No sqwak 7700.,@marcepa49 @flightradar24 @isobelroe distress call. I thought it was hi-jacked and being flown by then. If it's true that the co-pilot did,,,,,,
+580325090367315968,580325090367315968::CLAIM_001,581064636373590016,581065340110655488,@Minus777 @flightradar24 @isobelroe The transponder did not say anything. No sqwak 7700.,"@marcepa49 @flightradar24 @isobelroe crash it deliberately, the whole industry needs a shake-up.",,,,,,
+580325090367315968,580325090367315968::CLAIM_001,581064636373590016,581065934598582272,@Minus777 @flightradar24 @isobelroe The transponder did not say anything. No sqwak 7700.,@marcepa49 @flightradar24 @isobelroe It only takes a moment to enter 7700 into the transponder. I've worked on these systems before.,,,,,,
+580325090367315968,580325090367315968::CLAIM_001,581065934598582272,581075660690575360,@marcepa49 @flightradar24 @isobelroe It only takes a moment to enter 7700 into the transponder. I've worked on these systems before.,"@Minus777 @flightradar24 @isobelroe Autopilot was manually changed from 38,000 to 100 ft at 09:30:55 (Flightradar24 says)",,,,,,
+580325090367315968,580325090367315968::CLAIM_001,581075660690575360,581174677554380800,"@Minus777 @flightradar24 @isobelroe Autopilot was manually changed from 38,000 to 100 ft at 09:30:55 (Flightradar24 says)",@marcepa49 The autopilot wasn't set to 100 feet. It was flown manually. FlightRadar24 has made that up.,,,,,,
+580325090367315968,580325090367315968::CLAIM_001,581075660690575360,581194101032255488,"@Minus777 @flightradar24 @isobelroe Autopilot was manually changed from 38,000 to 100 ft at 09:30:55 (Flightradar24 says)",@marcepa49 Have you operated a flight mqnagement computer before? I used to test them. What FlightRadar24 is ahowing is changes made,,,,,,
+580325090367315968,580325090367315968::CLAIM_001,581075660690575360,581194453471260672,"@Minus777 @flightradar24 @isobelroe Autopilot was manually changed from 38,000 to 100 ft at 09:30:55 (Flightradar24 says)","@marcepa49 the flight profile. That doesn't indicate that the autopilot was set to 100 feet. I've worked on these systems, tested them",,,,,,
+580325090367315968,580325090367315968::CLAIM_001,581075660690575360,581194671902195712,"@Minus777 @flightradar24 @isobelroe Autopilot was manually changed from 38,000 to 100 ft at 09:30:55 (Flightradar24 says)",@marcepa49 @flightradar24 @isobelroe and have operated them in sumulators. Also on actual flights when I've been in the flight deck.,,,,,,
+580325090367315968,580325090367315968::CLAIM_001,581194671902195712,581197425366401024,@marcepa49 @flightradar24 @isobelroe and have operated them in sumulators. Also on actual flights when I've been in the flight deck.,@Minus777 @flightradar24 @isobelroe Look at the time on each line. The altitudes are requested not achieved.,,,,,,
+580325090367315968,580325090367315968::CLAIM_001,581197425366401024,581198171176480768,@Minus777 @flightradar24 @isobelroe Look at the time on each line. The altitudes are requested not achieved.,"@marcepa49 But that's the FMC, doesn't mean autopilot was engaged.",,,,,,
+580325090367315968,580325090367315968::CLAIM_001,581198171176480768,581198557966897153,"@marcepa49 But that's the FMC, doesn't mean autopilot was engaged.",@Minus777 what's the use of changing FMC if autopilot not engaged?,,,,,,
+580325090367315968,580325090367315968::CLAIM_001,581198557966897153,581199670430449664,@Minus777 what's the use of changing FMC if autopilot not engaged?,@marcepa49 It changes the flight profile and cuts out the warnings and some of the protection.,,,,,,
+524927281048080385,524927281048080385::CLAIM_001,524927281048080385,524927826718638081,Snipers set up on National Art Gallery as we remain barricaded in Centre Block on Parliament Hill #cdnpoli. http://t.co/lWKaxLI9jO,.@dmatthewmillar What a silly response. They are targets 2 an embedded sniper. #Canada needs a #Security make-over. #Fail #CdnPoli #Design,,,,,,
+524927281048080385,524927281048080385::CLAIM_001,524927281048080385,524928326566412289,Snipers set up on National Art Gallery as we remain barricaded in Centre Block on Parliament Hill #cdnpoli. http://t.co/lWKaxLI9jO,@dmatthewmillar  Stay safe.,,,,,,
+524927281048080385,524927281048080385::CLAIM_001,524927281048080385,524928498771972096,Snipers set up on National Art Gallery as we remain barricaded in Centre Block on Parliament Hill #cdnpoli. http://t.co/lWKaxLI9jO,@dmatthewmillar @LRyck why would you tweet the location of snipers? Who does that help? #cdnpoli,,,,,,
+524927281048080385,524927281048080385::CLAIM_001,524927281048080385,524929656190148609,Snipers set up on National Art Gallery as we remain barricaded in Centre Block on Parliament Hill #cdnpoli. http://t.co/lWKaxLI9jO,"@dmatthewmillar Stay safe, Matt.",,,,,,
+524927281048080385,524927281048080385::CLAIM_001,524927281048080385,524931034329395200,Snipers set up on National Art Gallery as we remain barricaded in Centre Block on Parliament Hill #cdnpoli. http://t.co/lWKaxLI9jO,@dmatthewmillar very helpful why would you tweet that!!??,,,,,,
+524927281048080385,524927281048080385::CLAIM_001,524927281048080385,524931933168746496,Snipers set up on National Art Gallery as we remain barricaded in Centre Block on Parliament Hill #cdnpoli. http://t.co/lWKaxLI9jO,"@dmatthewmillar Stay safe, Matt!",,,,,,
+524927281048080385,524927281048080385::CLAIM_001,524927281048080385,524934434404192256,Snipers set up on National Art Gallery as we remain barricaded in Centre Block on Parliament Hill #cdnpoli. http://t.co/lWKaxLI9jO,"@dmatthewmillar @spaikin odd how they happened to be already ready for this, eh? doesn't look staged at all. nope. totally believable.",,,,,,
+524927281048080385,524927281048080385::CLAIM_001,524927281048080385,524934820124975106,Snipers set up on National Art Gallery as we remain barricaded in Centre Block on Parliament Hill #cdnpoli. http://t.co/lWKaxLI9jO,@dmatthewmillar @gregobr Might be a good idea to not tweet about police movement/location?,,,,,,
+524927281048080385,524927281048080385::CLAIM_001,524927281048080385,524936331605323776,Snipers set up on National Art Gallery as we remain barricaded in Centre Block on Parliament Hill #cdnpoli. http://t.co/lWKaxLI9jO,"#AttackInOttawa
+Police action
+@dmatthewmillar: Snipers NationalArtGallery
+we r barricadedCentreBlock ParliamentHill
+http://t.co/HvykTnlcuz",,,,,,
+524927281048080385,524927281048080385::CLAIM_001,524927281048080385,524936606516801536,Snipers set up on National Art Gallery as we remain barricaded in Centre Block on Parliament Hill #cdnpoli. http://t.co/lWKaxLI9jO,Suivi - Des snipers positionnés sur le toit de la national gallery en face du parlement #cdnpoli via @dmatthewmillar http://t.co/cwx0nDbkm4,,,,,,
+524927281048080385,524927281048080385::CLAIM_001,524927281048080385,524936956225282048,Snipers set up on National Art Gallery as we remain barricaded in Centre Block on Parliament Hill #cdnpoli. http://t.co/lWKaxLI9jO,@dmatthewmillar showing the shooter where those police are???  @TSNBobMcKenzie,,,,,,
+524927281048080385,524927281048080385::CLAIM_001,524927281048080385,524938376735379457,Snipers set up on National Art Gallery as we remain barricaded in Centre Block on Parliament Hill #cdnpoli. http://t.co/lWKaxLI9jO,"@dmatthewmillar @FionaMcK also, maybe just window cleaners- https://t.co/QAhDtpg5bv",,,,,,
+524927281048080385,524927281048080385::CLAIM_001,524927281048080385,524939504982167552,Snipers set up on National Art Gallery as we remain barricaded in Centre Block on Parliament Hill #cdnpoli. http://t.co/lWKaxLI9jO,@dmatthewmillar @Jaclyn_Colville Twice in one week!?!?!?! #Toclosetohomeforcomfort,,,,,,
+524927281048080385,524927281048080385::CLAIM_001,524927281048080385,524939756455477249,Snipers set up on National Art Gallery as we remain barricaded in Centre Block on Parliament Hill #cdnpoli. http://t.co/lWKaxLI9jO,@dmatthewmillar delete this you idiot,,,,,,
+524927281048080385,524927281048080385::CLAIM_001,524931034329395200,524941965012795393,@dmatthewmillar very helpful why would you tweet that!!??,@Maritimes_HOME @dmatthewmillar because canada doesnt fuck around with security,,,,,,
+524927281048080385,524927281048080385::CLAIM_001,524934434404192256,524941897266397184,"@dmatthewmillar @spaikin odd how they happened to be already ready for this, eh? doesn't look staged at all. nope. totally believable.",@Russell_Barth @dmatthewmillar @spaikin you're an idiot its parliament hill. Of course they're prepared for situations like this you idiot!,,,,,,
+524927281048080385,524927281048080385::CLAIM_001,524941897266397184,524942146475163649,@Russell_Barth @dmatthewmillar @spaikin you're an idiot its parliament hill. Of course they're prepared for situations like this you idiot!,"@devo1400 @dmatthewmillar @spaikin 
+how the guy got that far leads me to suspect this is not what it seems.",,,,,,
+524927281048080385,524927281048080385::CLAIM_001,524941897266397184,524942493050494976,@Russell_Barth @dmatthewmillar @spaikin you're an idiot its parliament hill. Of course they're prepared for situations like this you idiot!,"@devo1400 @dmatthewmillar @spaikin 
+funny, a guy with a joint can't make it past the memorial flame, but a gunman, whoosh, right inside",,,,,,
+524927281048080385,524927281048080385::CLAIM_001,524941965012795393,524947016238268416,@Maritimes_HOME @dmatthewmillar because canada doesnt fuck around with security,@_spookyboobs @dmatthewmillar right &amp; terrorist don't have access to social media to find out where we have placed that valuable security!,,,,,,
+524927281048080385,524927281048080385::CLAIM_001,524942493050494976,524942844499619841,"@devo1400 @dmatthewmillar @spaikin 
+funny, a guy with a joint can't make it past the memorial flame, but a gunman, whoosh, right inside",@Russell_Barth @devo1400 @spaikin I've had concerns about that for a while,,,,,,
+524927281048080385,524927281048080385::CLAIM_001,524942844499619841,524950880681201664,@Russell_Barth @devo1400 @spaikin I've had concerns about that for a while,@dmatthewmillar email me at dcdesk@cctv-america.com when you get a chance - good to know you are safe -Nathan,,,,,,
+524927281048080385,524927281048080385::CLAIM_001,524942844499619841,524965141268692993,@Russell_Barth @devo1400 @spaikin I've had concerns about that for a while,@dmatthewmillar @Russell_Barth @devo1400 @spaikin Sure but in how many years has this happened? This is extremely unusual.,,,,,,
+524927281048080385,524927281048080385::CLAIM_001,524947016238268416,524948547750621184,@_spookyboobs @dmatthewmillar right &amp; terrorist don't have access to social media to find out where we have placed that valuable security!,@Maritimes_HOME @dmatthewmillar lmao you expect social media to shut down during a shooting? thats when most tweets happen fuckboi,,,,,,
+524927281048080385,524927281048080385::CLAIM_001,524965141268692993,524965532211351552,@dmatthewmillar @Russell_Barth @devo1400 @spaikin Sure but in how many years has this happened? This is extremely unusual.,"@Ont_Ombudsnanny @dmatthewmillar @devo1400 @spaikin 
+very rare. but it has been increasingly likely as we chop away at ment hlth services",,,,,,
+524927281048080385,524927281048080385::CLAIM_001,524965141268692993,524965546379739136,@dmatthewmillar @Russell_Barth @devo1400 @spaikin Sure but in how many years has this happened? This is extremely unusual.,@dmatthewmillar @Russell_Barth @devo1400 @spaikin In historical terms this is a blip. Screw those losers.,,,,,,
+524927281048080385,524927281048080385::CLAIM_001,524965532211351552,524966130700791808,"@Ont_Ombudsnanny @dmatthewmillar @devo1400 @spaikin 
+very rare. but it has been increasingly likely as we chop away at ment hlth services",@Russell_Barth @dmatthewmillar @devo1400 @spaikin 1/2 Violence doesn't automatically indicate a relationship to MH.,,,,,,
+524927281048080385,524927281048080385::CLAIM_001,524965546379739136,524965821337329666,@dmatthewmillar @Russell_Barth @devo1400 @spaikin In historical terms this is a blip. Screw those losers.,"@Ont_Ombudsnanny @dmatthewmillar @devo1400 @spaikin a) actual ""terror"", b) nutbars, c) false flag. all 3 r plausible http://t.co/6ZWDCGXXPw",,,,,,
+524927281048080385,524927281048080385::CLAIM_001,524965821337329666,524966881573470208,"@Ont_Ombudsnanny @dmatthewmillar @devo1400 @spaikin a) actual ""terror"", b) nutbars, c) false flag. all 3 r plausible http://t.co/6ZWDCGXXPw",@Russell_Barth @dmatthewmillar @devo1400 @spaikin That's rather specious. We don't know t MH situation. Can't b determined from a distance.,,,,,,
+524927281048080385,524927281048080385::CLAIM_001,524966130700791808,524966555072094208,@Russell_Barth @dmatthewmillar @devo1400 @spaikin 1/2 Violence doesn't automatically indicate a relationship to MH.,"@Russell_Barth @dmatthewmillar @devo1400 @spaikin 2/2 If it did, every guy in the NHL would be institutionalized.",,,,,,
+524927281048080385,524927281048080385::CLAIM_001,524966130700791808,524966663251566594,@Russell_Barth @dmatthewmillar @devo1400 @spaikin 1/2 Violence doesn't automatically indicate a relationship to MH.,@Ont_Ombudsnanny @dmatthewmillar @devo1400 @spaikin true enough,,,,,,
+524927281048080385,524927281048080385::CLAIM_001,524966881573470208,524967132090888192,@Russell_Barth @dmatthewmillar @devo1400 @spaikin That's rather specious. We don't know t MH situation. Can't b determined from a distance.,@Russell_Barth @dmatthewmillar @devo1400 @spaikin That's why there are professionals. Average citizen can only currently make a guess.,,,,,,
+524927281048080385,524927281048080385::CLAIM_001,524966881573470208,524967144367591425,@Russell_Barth @dmatthewmillar @devo1400 @spaikin That's rather specious. We don't know t MH situation. Can't b determined from a distance.,"@Ont_Ombudsnanny @dmatthewmillar @devo1400 @spaikin 
+i am only saying that all three scenarios are plausible.",,,,,,
+524927281048080385,524927281048080385::CLAIM_001,524967132090888192,524967669083414528,@Russell_Barth @dmatthewmillar @devo1400 @spaikin That's why there are professionals. Average citizen can only currently make a guess.,"@Ont_Ombudsnanny @dmatthewmillar @devo1400 @spaikin 
+364 days a year, the cops are 100% unbelievable. today, everyone lines up to suck them",,,,,,
+524927281048080385,524927281048080385::CLAIM_001,524967144367591425,524968082083958784,"@Ont_Ombudsnanny @dmatthewmillar @devo1400 @spaikin 
+i am only saying that all three scenarios are plausible.",@Russell_Barth @dmatthewmillar @devo1400 @spaikin Ah true. Problem now is we'll probably only get coroner's details 😁 they won't make it.,,,,,,
+524927281048080385,524927281048080385::CLAIM_001,524968082083958784,524968348468412416,@Russell_Barth @dmatthewmillar @devo1400 @spaikin Ah true. Problem now is we'll probably only get coroner's details 😁 they won't make it.,"@Ont_Ombudsnanny @dmatthewmillar @devo1400 @spaikin 
+the truth will never come out. martial law is coming",,,,,,
+524927281048080385,524927281048080385::CLAIM_001,524968348468412416,524969635410870273,"@Ont_Ombudsnanny @dmatthewmillar @devo1400 @spaikin 
+the truth will never come out. martial law is coming","@Russell_Barth @dmatthewmillar @devo1400 @spaikin Not EVERYTHING will come out. But we will get details, especially these days.",,,,,,
+524927281048080385,524927281048080385::CLAIM_001,524969635410870273,524969935383326721,"@Russell_Barth @dmatthewmillar @devo1400 @spaikin Not EVERYTHING will come out. But we will get details, especially these days.","@Ont_Ombudsnanny @dmatthewmillar @devo1400 @spaikin 
+from the same cops and government who tell us that cancer-curing marijuana is evil.",,,,,,
+524927281048080385,524927281048080385::CLAIM_001,524969635410870273,524970281379823616,"@Russell_Barth @dmatthewmillar @devo1400 @spaikin Not EVERYTHING will come out. But we will get details, especially these days.","@Russell_Barth @dmatthewmillar @devo1400 @spaikin Call me bad Canuck, I hope those fucktards get their asses kicked. http://t.co/Xwl6nPO3UQ",,,,,,
+524927281048080385,524927281048080385::CLAIM_001,524969935383326721,524971151693729792,"@Ont_Ombudsnanny @dmatthewmillar @devo1400 @spaikin 
+from the same cops and government who tell us that cancer-curing marijuana is evil.","@Russell_Barth @dmatthewmillar @devo1400 @spaikin The science is ongoing, it can't cure, I got a link hang on...http://t.co/MmfTP5usPH",,,,,,
+524927281048080385,524927281048080385::CLAIM_001,524969935383326721,524971471501021184,"@Ont_Ombudsnanny @dmatthewmillar @devo1400 @spaikin 
+from the same cops and government who tell us that cancer-curing marijuana is evil.","@Russell_Barth @dmatthewmillar @devo1400 @spaikin This one was pretty good. Stay strong! Odd day, but have a good one anyways.",,,,,,
+524927281048080385,524927281048080385::CLAIM_001,524970281379823616,524970687803715584,"@Russell_Barth @dmatthewmillar @devo1400 @spaikin Call me bad Canuck, I hope those fucktards get their asses kicked. http://t.co/Xwl6nPO3UQ",@Russell_Barth @dmatthewmillar @devo1400 @spaikin And I know they will too :) #stupidattack,,,,,,
+552806309540528128,552806309540528128::CLAIM_001,552806309540528128,552806614973960192,“@LePoint: #CharlieHebdo : “The cartoonists Charb &amp; cabu are dead.” http://t.co/7USD83cQd2 http://t.co/WGHbLiLFoX”,@Colvinius @LePoint tragedy :( :( #CharlieHebdo,,,,,,
+552806309540528128,552806309540528128::CLAIM_001,552806309540528128,552806751746396160,“@LePoint: #CharlieHebdo : “The cartoonists Charb &amp; cabu are dead.” http://t.co/7USD83cQd2 http://t.co/WGHbLiLFoX”,“@Colvinius: “@LePoint: #CharlieHebdo : “The cartoonists Charb &amp; cabu are dead.” http://t.co/DulWZcURCu http://t.co/vbQMAW7MC0”” @hyzaidi,,,,,,
+552806309540528128,552806309540528128::CLAIM_001,552806309540528128,552806767625641984,“@LePoint: #CharlieHebdo : “The cartoonists Charb &amp; cabu are dead.” http://t.co/7USD83cQd2 http://t.co/WGHbLiLFoX”,RIP satire “@Colvinius: “@LePoint: #CharlieHebdo : “The cartoonists Charb &amp; Cabu are dead.” http://t.co/jR6enECfXS http://t.co/h55q9S8vNO””,,,,,,
+552806309540528128,552806309540528128::CLAIM_001,552806309540528128,552807393453547522,“@LePoint: #CharlieHebdo : “The cartoonists Charb &amp; cabu are dead.” http://t.co/7USD83cQd2 http://t.co/WGHbLiLFoX”,@Colvinius @plesbilongmi @LePoint oh god. No.,,,,,,
+552806309540528128,552806309540528128::CLAIM_001,552806309540528128,552807638233120769,“@LePoint: #CharlieHebdo : “The cartoonists Charb &amp; cabu are dead.” http://t.co/7USD83cQd2 http://t.co/WGHbLiLFoX”,"@Colvinius That is so, so sad. @Beltrew @LePoint",,,,,,
+552806309540528128,552806309540528128::CLAIM_001,552806309540528128,552808046938697729,“@LePoint: #CharlieHebdo : “The cartoonists Charb &amp; cabu are dead.” http://t.co/7USD83cQd2 http://t.co/WGHbLiLFoX”,@Colvinius Just awful. @LePoint,,,,,,
+552806309540528128,552806309540528128::CLAIM_001,552806309540528128,552808109551263744,“@LePoint: #CharlieHebdo : “The cartoonists Charb &amp; cabu are dead.” http://t.co/7USD83cQd2 http://t.co/WGHbLiLFoX”,"@Colvinius @meadea @LePoint I hate this. I hate that artists, journalists and funny people are killed in hate's name.",,,,,,
+552806309540528128,552806309540528128::CLAIM_001,552806309540528128,552808138831708160,“@LePoint: #CharlieHebdo : “The cartoonists Charb &amp; cabu are dead.” http://t.co/7USD83cQd2 http://t.co/WGHbLiLFoX”,@Colvinius @LePoint oh my god! Horrific! Such waste and tragedy. #CharlieHebdo,,,,,,
+552806309540528128,552806309540528128::CLAIM_001,552806309540528128,552808267572064256,“@LePoint: #CharlieHebdo : “The cartoonists Charb &amp; cabu are dead.” http://t.co/7USD83cQd2 http://t.co/WGHbLiLFoX”,@Colvinius @IrinaGalushkoRT @LePoint дорисовался... сам виноват,,,,,,
+552806309540528128,552806309540528128::CLAIM_001,552806309540528128,552808387415900160,“@LePoint: #CharlieHebdo : “The cartoonists Charb &amp; cabu are dead.” http://t.co/7USD83cQd2 http://t.co/WGHbLiLFoX”,@Colvinius @MartinRJay Nothing justifies this horrendous crime but why always mess with Islam?? Zillion things out there to make fun of,,,,,,
+552806309540528128,552806309540528128::CLAIM_001,552806309540528128,552808549349199872,“@LePoint: #CharlieHebdo : “The cartoonists Charb &amp; cabu are dead.” http://t.co/7USD83cQd2 http://t.co/WGHbLiLFoX”,@Colvinius @LePoint A tragedy.,,,,,,
+552806309540528128,552806309540528128::CLAIM_001,552806309540528128,552808821434089472,“@LePoint: #CharlieHebdo : “The cartoonists Charb &amp; cabu are dead.” http://t.co/7USD83cQd2 http://t.co/WGHbLiLFoX”,"@Colvinius @IrinaGalushkoRT @LePoint Shit! "" le grand Duduche"" was my youth...",,,,,,
+552806309540528128,552806309540528128::CLAIM_001,552806309540528128,552810655657787392,“@LePoint: #CharlieHebdo : “The cartoonists Charb &amp; cabu are dead.” http://t.co/7USD83cQd2 http://t.co/WGHbLiLFoX”,"@Colvinius @IrinaGalushkoRT @LePoint Assassins did recon, knew victim names/faces, according to witnesses.",,,,,,
+552806309540528128,552806309540528128::CLAIM_001,552806767625641984,552807952315207680,RIP satire “@Colvinius: “@LePoint: #CharlieHebdo : “The cartoonists Charb &amp; Cabu are dead.” http://t.co/jR6enECfXS http://t.co/h55q9S8vNO””,@SuzanneCarbone @JulieOMarshall @Colvinius @LePoint https://t.co/Mqm0jWCWYU,,,,,,
+552806309540528128,552806309540528128::CLAIM_001,552806767625641984,552817422366154752,RIP satire “@Colvinius: “@LePoint: #CharlieHebdo : “The cartoonists Charb &amp; Cabu are dead.” http://t.co/jR6enECfXS http://t.co/h55q9S8vNO””,@SuzanneCarbone @Mass_debater @Colvinius @LePoint Please RT - Download a hilarious FREE Koran PARODY https://t.co/hXbeZHdguj,,,,,,
+552806309540528128,552806309540528128::CLAIM_001,552806767625641984,552827794976022528,RIP satire “@Colvinius: “@LePoint: #CharlieHebdo : “The cartoonists Charb &amp; Cabu are dead.” http://t.co/jR6enECfXS http://t.co/h55q9S8vNO””,@SuzanneCarbone @Lemnoc55 @Colvinius @LePoint Brave men. Martyrs for freedom.,,,,,,
+552806309540528128,552806309540528128::CLAIM_001,552807393453547522,552808156468768769,@Colvinius @plesbilongmi @LePoint oh god. No.,@yodaberg @Colvinius @plesbilongmi @LePoint I don't know who they are but lives are lost. This is shit. RIP guys.,,,,,,
+552806309540528128,552806309540528128::CLAIM_001,552807952315207680,552808280074878979,@SuzanneCarbone @JulieOMarshall @Colvinius @LePoint https://t.co/Mqm0jWCWYU,@juice_pre @SuzanneCarbone @JulieOMarshall @LePoint I protect my mental health by avoiding videos of atrocities. Seen too many IRL.,,,,,,
+552806309540528128,552806309540528128::CLAIM_001,552808109551263744,552808399885185024,"@Colvinius @meadea @LePoint I hate this. I hate that artists, journalists and funny people are killed in hate's name.",@nancysaidboo @Colvinius @LePoint me too.,,,,,,
+552806309540528128,552806309540528128::CLAIM_001,552808109551263744,552812099294863362,"@Colvinius @meadea @LePoint I hate this. I hate that artists, journalists and funny people are killed in hate's name.",@nancysaidboo Exactly. @Colvinius @meadea @LePoint,,,,,,
+552806309540528128,552806309540528128::CLAIM_001,552808280074878979,552808639283486722,@juice_pre @SuzanneCarbone @JulieOMarshall @LePoint I protect my mental health by avoiding videos of atrocities. Seen too many IRL.,"@Colvinius @SuzanneCarbone @JulieOMarshall @LePoint no blood, just hear the shouting. I don't post any videos where u see blood or killing",,,,,,
+552806309540528128,552806309540528128::CLAIM_001,552808387415900160,552809081233080320,@Colvinius @MartinRJay Nothing justifies this horrendous crime but why always mess with Islam?? Zillion things out there to make fun of,@Red4Mira @MartinRJay See my previous tweets. That's what Charlie Hebdo does. Latest cover savages an ANTI-Muslim writer - and Jesus.,,,,,,
+552806309540528128,552806309540528128::CLAIM_001,552808387415900160,552811106046324736,@Colvinius @MartinRJay Nothing justifies this horrendous crime but why always mess with Islam?? Zillion things out there to make fun of,"@Colvinius @MartinRJay  What I mean is that they know Muslims take no jokes when it's related to their religion, book or prophet. Why do it?",,,,,,
+552806309540528128,552806309540528128::CLAIM_001,552810655657787392,552811152456318976,"@Colvinius @IrinaGalushkoRT @LePoint Assassins did recon, knew victim names/faces, according to witnesses.",@russianinusofa @Colvinius @LePoint as evidenced by the fact they killed 3 cartoonists - not just random people,,,,,,
+552806309540528128,552806309540528128::CLAIM_001,552811106046324736,552811900686176257,"@Colvinius @MartinRJay  What I mean is that they know Muslims take no jokes when it's related to their religion, book or prophet. Why do it?",@Red4Mira @MartinRJay Because *not* to do it for any religion creates a class of people who can't be criticised.,,,,,,
+552806309540528128,552806309540528128::CLAIM_001,552811106046324736,552812220438945793,"@Colvinius @MartinRJay  What I mean is that they know Muslims take no jokes when it's related to their religion, book or prophet. Why do it?","@Red4Mira @MartinRJay In other words, satire isn't satire and free speech isn't free speech if some people are 'beyond ridicule'.",,,,,,
+552806309540528128,552806309540528128::CLAIM_001,552811106046324736,553219824059310080,"@Colvinius @MartinRJay  What I mean is that they know Muslims take no jokes when it's related to their religion, book or prophet. Why do it?","@Red4Mira @Colvinius @MartinRJay why do it? Hmm, because that's how societies evolve, by breaking down taboos, accepting ridicule",,,,,,
+552806309540528128,552806309540528128::CLAIM_001,552811900686176257,552812407064899585,@Red4Mira @MartinRJay Because *not* to do it for any religion creates a class of people who can't be criticised.,"@Colvinius @Red4Mira true but there's a huge difference between being criticized and satirized, no?",,,,,,
+552806309540528128,552806309540528128::CLAIM_001,552811900686176257,552812425758912512,@Red4Mira @MartinRJay Because *not* to do it for any religion creates a class of people who can't be criticised.,"@Colvinius @MartinRJay  It's not a matter of criticism, it's insulting and demeaning and offensive",,,,,,
+552806309540528128,552806309540528128::CLAIM_001,552812407064899585,552812983370268672,"@Colvinius @Red4Mira true but there's a huge difference between being criticized and satirized, no?","@MartinRJay @Red4Mira So Jon Stewart, John Oliver, Colbert, Private Eye all fair game? Freedom of speech includes ridicule.",,,,,,
+552806309540528128,552806309540528128::CLAIM_001,552812425758912512,552813608694857730,"@Colvinius @MartinRJay  It's not a matter of criticism, it's insulting and demeaning and offensive",@Red4Mira @MartinRJay Good satire often is. Their latest cover attacks an ANTI-Muslim writer - and Jesus: http://t.co/HwPsFsLCje,,,,,,
+552806309540528128,552806309540528128::CLAIM_001,552812983370268672,552814267020636160,"@MartinRJay @Red4Mira So Jon Stewart, John Oliver, Colbert, Private Eye all fair game? Freedom of speech includes ridicule.",@Colvinius @MartinRJay  Freedom of speech shud never mean to give the press the right to trash others or ruin others image just bec they CAN,,,,,,
+552806309540528128,552806309540528128::CLAIM_001,552812983370268672,552814637696450560,"@MartinRJay @Red4Mira So Jon Stewart, John Oliver, Colbert, Private Eye all fair game? Freedom of speech includes ridicule.","@Colvinius @Red4Mira yes freedom of speech is v broad but some cultures r behind the anglo saxons on self criticism, that's all.",,,,,,
+552806309540528128,552806309540528128::CLAIM_001,552813608694857730,552814686149017600,@Red4Mira @MartinRJay Good satire often is. Their latest cover attacks an ANTI-Muslim writer - and Jesus: http://t.co/HwPsFsLCje,"@Colvinius @MartinRJay  Saw that b4, thanks anyway",,,,,,
+552806309540528128,552806309540528128::CLAIM_001,552814267020636160,552814555764506624,@Colvinius @MartinRJay  Freedom of speech shud never mean to give the press the right to trash others or ruin others image just bec they CAN,@Red4Mira @MartinRJay So your answer to my question is yes. Enough said. Bye.,,,,,,
+552806309540528128,552806309540528128::CLAIM_001,553219824059310080,553221961740857344,"@Red4Mira @Colvinius @MartinRJay why do it? Hmm, because that's how societies evolve, by breaking down taboos, accepting ridicule",@hanibathish @Colvinius @MartinRJay Thanks for the info. Is your server lagging?,,,,,,
+552806309540528128,552806309540528128::CLAIM_001,553221961740857344,553224135334051840,@hanibathish @Colvinius @MartinRJay Thanks for the info. Is your server lagging?,"@Red4Mira @Colvinius @MartinRJay not lagging, just answered your original question: no one, no nation or faith system above ridicule",,,,,,
+552806309540528128,552806309540528128::CLAIM_001,553224135334051840,553225926436089856,"@Red4Mira @Colvinius @MartinRJay not lagging, just answered your original question: no one, no nation or faith system above ridicule","@hanibathish @Colvinius @MartinRJay Oh well, as u may have noticed, some ppl disagree with you!",,,,,,
+552806309540528128,552806309540528128::CLAIM_001,553225926436089856,553226523650437120,"@hanibathish @Colvinius @MartinRJay Oh well, as u may have noticed, some ppl disagree with you!","@Red4Mira @Colvinius @MartinRJay I respect their right to disagree with me and will defend that right, even if I disagree with them",,,,,,
+544309275141885952,544309275141885952::CLAIM_001,544309275141885952,544309563848003584,Approximately 50 hostages may be held captive at #Lindt café – local reports http://t.co/1ZlzKDjvSf #sydneysiege http://t.co/NvLr5kyQG8,"@RT_com That's an exaggeration, get your facts right.",,,,,,
+544309275141885952,544309275141885952::CLAIM_001,544309275141885952,544309574107693056,Approximately 50 hostages may be held captive at #Lindt café – local reports http://t.co/1ZlzKDjvSf #sydneysiege http://t.co/NvLr5kyQG8,@RT_com I thought it was only 1 from the beginning,,,,,,
+544309275141885952,544309275141885952::CLAIM_001,544309275141885952,544309589575864320,Approximately 50 hostages may be held captive at #Lindt café – local reports http://t.co/1ZlzKDjvSf #sydneysiege http://t.co/NvLr5kyQG8,@RT_com 50 Hostages now😱 😄 😂 😂 😂,,,,,,
+544309275141885952,544309275141885952::CLAIM_001,544309275141885952,544309653266386944,Approximately 50 hostages may be held captive at #Lindt café – local reports http://t.co/1ZlzKDjvSf #sydneysiege http://t.co/NvLr5kyQG8,@RT_com they're gonna fuck that dude up,,,,,,
+544309275141885952,544309275141885952::CLAIM_001,544309275141885952,544309667099181056,Approximately 50 hostages may be held captive at #Lindt café – local reports http://t.co/1ZlzKDjvSf #sydneysiege http://t.co/NvLr5kyQG8,@RT_com I pray for the safety of all the hostages; and that they are released soon.,,,,,,
+544309275141885952,544309275141885952::CLAIM_001,544309275141885952,544309882673844224,Approximately 50 hostages may be held captive at #Lindt café – local reports http://t.co/1ZlzKDjvSf #sydneysiege http://t.co/NvLr5kyQG8,"@RT_com - ""Approximately 50 hostages"", in the article linked the first few lines says the number is closer to 13.",,,,,,
+544309275141885952,544309275141885952::CLAIM_001,544309275141885952,544309904992108545,Approximately 50 hostages may be held captive at #Lindt café – local reports http://t.co/1ZlzKDjvSf #sydneysiege http://t.co/NvLr5kyQG8,"Good thing Australia has strict gun laws. ""@RT_com: Approximately 50 hostages may be held captive at #Lindt café http://t.co/1RFsbJWl7h”",,,,,,
+544309275141885952,544309275141885952::CLAIM_001,544309275141885952,544310719965970432,Approximately 50 hostages may be held captive at #Lindt café – local reports http://t.co/1ZlzKDjvSf #sydneysiege http://t.co/NvLr5kyQG8,@RT_com nah it's 5000 or maybe 500. Or Whatever sounds more alarming,,,,,,
+544309275141885952,544309275141885952::CLAIM_001,544309275141885952,544310817521696769,Approximately 50 hostages may be held captive at #Lindt café – local reports http://t.co/1ZlzKDjvSf #sydneysiege http://t.co/NvLr5kyQG8,@RT_com dear God!!! 🙏🙏🙏,,,,,,
+544309275141885952,544309275141885952::CLAIM_001,544309275141885952,544311680893583360,Approximately 50 hostages may be held captive at #Lindt café – local reports http://t.co/1ZlzKDjvSf #sydneysiege http://t.co/NvLr5kyQG8,"Via ""@RT_com: Approximately 50 hostages may be held captive at #Lindt café –  http://t.co/Zc86kcYoH3 #sydneysiege http://t.co/WrxP2c3FoC""",,,,,,
+544309275141885952,544309275141885952::CLAIM_001,544309275141885952,544311849794023424,Approximately 50 hostages may be held captive at #Lindt café – local reports http://t.co/1ZlzKDjvSf #sydneysiege http://t.co/NvLr5kyQG8,"@RT_com There are not 50 hostages, don't know really know if terrorist or not, stop spreading speculation as Fact. #sydneyseige",,,,,,
+544309275141885952,544309275141885952::CLAIM_001,544309275141885952,544311902755889153,Approximately 50 hostages may be held captive at #Lindt café – local reports http://t.co/1ZlzKDjvSf #sydneysiege http://t.co/NvLr5kyQG8,@RT_com Oh Oh  mama mia,,,,,,
+544309275141885952,544309275141885952::CLAIM_001,544309904992108545,544310642996301825,"Good thing Australia has strict gun laws. ""@RT_com: Approximately 50 hostages may be held captive at #Lindt café http://t.co/1RFsbJWl7h”",@Simbad_Reb why don't you get off Twitter and protect the next pre-school that will get hit by your infinite number of crazed gunmen,,,,,,
+544309275141885952,544309275141885952::CLAIM_001,544310642996301825,544311269533437952,@Simbad_Reb why don't you get off Twitter and protect the next pre-school that will get hit by your infinite number of crazed gunmen,@NijatK There is a mental health problem not a gun problem.,,,,,,
+544309275141885952,544309275141885952::CLAIM_001,544311269533437952,544312149846151168,@NijatK There is a mental health problem not a gun problem.,"@Simbad_Reb let's not forget those naughty video games, hope that keeps you warm before the next mass shooting",,,,,,
+544309275141885952,544309275141885952::CLAIM_001,544311680893583360,544311985999867905,"Via ""@RT_com: Approximately 50 hostages may be held captive at #Lindt café –  http://t.co/Zc86kcYoH3 #sydneysiege http://t.co/WrxP2c3FoC""",@DAJSamarasinghe @RT_com CEO said only 10 employees! Must be a lot of customers. It is good chocolate,,,,,,
+544309275141885952,544309275141885952::CLAIM_001,544311985999867905,544343843731034114,@DAJSamarasinghe @RT_com CEO said only 10 employees! Must be a lot of customers. It is good chocolate,"@JBrockm @DAJSamarasinghe @RT_com 
+Stay away from chocolate ;)",,,,,,
+544309275141885952,544309275141885952::CLAIM_001,544312149846151168,544312720984915968,"@Simbad_Reb let's not forget those naughty video games, hope that keeps you warm before the next mass shooting",@NijatK @Simbad_Reb Why do we blame everything except for the maniac that does the actual act?,,,,,,
+544309275141885952,544309275141885952::CLAIM_001,544312149846151168,544312916410114048,"@Simbad_Reb let's not forget those naughty video games, hope that keeps you warm before the next mass shooting",@NijatK @Simbad_Reb From: A video game playing gun-owner who has never shot anyone.,,,,,,
+544309275141885952,544309275141885952::CLAIM_001,544312149846151168,544313221180833792,"@Simbad_Reb let's not forget those naughty video games, hope that keeps you warm before the next mass shooting",@NijatK So Australia has banned guns and Violent video games. Looked at what has happened.,,,,,,
+544309275141885952,544309275141885952::CLAIM_001,544312720984915968,544318148162244610,@NijatK @Simbad_Reb Why do we blame everything except for the maniac that does the actual act?,@VegasRebs @Simbad_Reb yep blaming the shooter shud prevent d nxt mass shooting...if this goes south (hope not) this is the first in 18yrs!,,,,,,
+544309275141885952,544309275141885952::CLAIM_001,544318148162244610,544331613807849472,@VegasRebs @Simbad_Reb yep blaming the shooter shud prevent d nxt mass shooting...if this goes south (hope not) this is the first in 18yrs!,@NijatK @Simbad_Reb But how does it happen at all w/ a ban in place? We all know bans completely prevent the banned activity from happening.,,,,,,
+544309275141885952,544309275141885952::CLAIM_001,544331613807849472,544333302761402369,@NijatK @Simbad_Reb But how does it happen at all w/ a ban in place? We all know bans completely prevent the banned activity from happening.,@VegasRebs @Simbad_Reb I'd gladly have our 1 in 18yrs situation to your one in 18wk mass shootings.,,,,,,
+544309275141885952,544309275141885952::CLAIM_001,544333302761402369,544334599342784512,@VegasRebs @Simbad_Reb I'd gladly have our 1 in 18yrs situation to your one in 18wk mass shootings.,@NijatK @VegasRebs Have fun defending your home with a baseball bat while waiting 30 minutes for the cops to show up.,,,,,,
+544309275141885952,544309275141885952::CLAIM_001,544333302761402369,544335029149900800,@VegasRebs @Simbad_Reb I'd gladly have our 1 in 18yrs situation to your one in 18wk mass shootings.,@NijatK @Simbad_Reb And I'd gladly have my freedom to protect my family. Thanks.,,,,,,
+544309275141885952,544309275141885952::CLAIM_001,544334599342784512,544335993977847808,@NijatK @VegasRebs Have fun defending your home with a baseball bat while waiting 30 minutes for the cops to show up.,@Simbad_Reb @VegasRebs have you seen our crime stats? We don't even lock our doors.,,,,,,
+544309275141885952,544309275141885952::CLAIM_001,544335029149900800,544336231358664704,@NijatK @Simbad_Reb And I'd gladly have my freedom to protect my family. Thanks.,@VegasRebs @Simbad_Reb statistics say your freedom will be used to shoot your family not protect them.,,,,,,
+544309275141885952,544309275141885952::CLAIM_001,544335993977847808,544338052244840448,@Simbad_Reb @VegasRebs have you seen our crime stats? We don't even lock our doors.,@NijatK @VegasRebs So you don't agree anyone should own a gun but yet when something bad happens you're going to call a cop.. That has a gun,,,,,,
+544309275141885952,544309275141885952::CLAIM_001,544338052244840448,544338807038824449,@NijatK @VegasRebs So you don't agree anyone should own a gun but yet when something bad happens you're going to call a cop.. That has a gun,@Simbad_Reb @VegasRebs it's worked for us for the last 18yrs hasn't it?,,,,,,
+544309275141885952,544309275141885952::CLAIM_001,544338807038824449,544339122463453185,@Simbad_Reb @VegasRebs it's worked for us for the last 18yrs hasn't it?,"@NijatK @VegasRebs No, it hasn't. http://t.co/l738rb0YBI",,,,,,
+544309275141885952,544309275141885952::CLAIM_001,544339122463453185,544342454938243072,"@NijatK @VegasRebs No, it hasn't. http://t.co/l738rb0YBI",@Simbad_Reb @VegasRebs that's Britain! I still would prefer their homicide rates to yours,,,,,,
+544309275141885952,544309275141885952::CLAIM_001,544342454938243072,544360294752190464,@Simbad_Reb @VegasRebs that's Britain! I still would prefer their homicide rates to yours,"@NijatK @Simbad_Reb And I prefer my freedoms to yours. Thanks for your concern, though.",,,,,,
+500298752469770240,500298752469770240::CLAIM_001,500298752469770240,500299301415702528,"Shoot unarmed kid.
+Conceal evidence.
+Impose martial law.
+Harass reporters.
+Smear the victim.
+Worst. Police. Ever.
+#Ferguson #MikeBrown",@140elect just think how this story would be if the cop was black and the vic was white,,,,,,
+500298752469770240,500298752469770240::CLAIM_001,500298752469770240,500299435793219584,"Shoot unarmed kid.
+Conceal evidence.
+Impose martial law.
+Harass reporters.
+Smear the victim.
+Worst. Police. Ever.
+#Ferguson #MikeBrown",@140elect exactly. if the criminal commits strong-arm robbery but has no weapon when he grasps for the officers he should be let go.,,,,,,
+500298752469770240,500298752469770240::CLAIM_001,500298752469770240,500299923980824576,"Shoot unarmed kid.
+Conceal evidence.
+Impose martial law.
+Harass reporters.
+Smear the victim.
+Worst. Police. Ever.
+#Ferguson #MikeBrown",@140elect compare the pix... store dude in flip-flops. Mike Brown- pix look like running shoes? (need better pix of Mike Brown in street),,,,,,
+500298752469770240,500298752469770240::CLAIM_001,500298752469770240,500300692285038592,"Shoot unarmed kid.
+Conceal evidence.
+Impose martial law.
+Harass reporters.
+Smear the victim.
+Worst. Police. Ever.
+#Ferguson #MikeBrown","@140elect Police Force or Apartheid? Two thirds of 21,000 residents are black - Police force 3 black &amp; 50 white policemen",,,,,,
+500298752469770240,500298752469770240::CLAIM_001,500298752469770240,500301171395809281,"Shoot unarmed kid.
+Conceal evidence.
+Impose martial law.
+Harass reporters.
+Smear the victim.
+Worst. Police. Ever.
+#Ferguson #MikeBrown",@140elect @TrendingBlue Said the typical Libtard.,,,,,,
+500298752469770240,500298752469770240::CLAIM_001,500298752469770240,500301979336593408,"Shoot unarmed kid.
+Conceal evidence.
+Impose martial law.
+Harass reporters.
+Smear the victim.
+Worst. Police. Ever.
+#Ferguson #MikeBrown","@140elect @TrendingBlue If only they had the balls to say ""We're sorry""",,,,,,
+500298752469770240,500298752469770240::CLAIM_001,500298752469770240,500303039589122049,"Shoot unarmed kid.
+Conceal evidence.
+Impose martial law.
+Harass reporters.
+Smear the victim.
+Worst. Police. Ever.
+#Ferguson #MikeBrown",@140elect @AnonymousPress It sounds similar to what the Egyptian police did to Khalid Saeid in 2011!,,,,,,
+500298752469770240,500298752469770240::CLAIM_001,500298752469770240,500307435668930561,"Shoot unarmed kid.
+Conceal evidence.
+Impose martial law.
+Harass reporters.
+Smear the victim.
+Worst. Police. Ever.
+#Ferguson #MikeBrown",@140elect @Upsilon_Ab It's almost like the local cops are pissed it was so calm last night and want to inflame public opinion again,,,,,,
+500298752469770240,500298752469770240::CLAIM_001,500298752469770240,500310561994047488,"Shoot unarmed kid.
+Conceal evidence.
+Impose martial law.
+Harass reporters.
+Smear the victim.
+Worst. Police. Ever.
+#Ferguson #MikeBrown",".@140elect @AkaDimiX ""Kid"".  He was just a harmless little baby, just got out of kindergarten...",,,,,,
+500298752469770240,500298752469770240::CLAIM_001,500298752469770240,500311633458364416,"Shoot unarmed kid.
+Conceal evidence.
+Impose martial law.
+Harass reporters.
+Smear the victim.
+Worst. Police. Ever.
+#Ferguson #MikeBrown",@140elect Fox News will talk about it now,,,,,,
+500298752469770240,500298752469770240::CLAIM_001,500298752469770240,500321978373656577,"Shoot unarmed kid.
+Conceal evidence.
+Impose martial law.
+Harass reporters.
+Smear the victim.
+Worst. Police. Ever.
+#Ferguson #MikeBrown","@140elect Or, for all we know, it's standard practice.",,,,,,
+500298752469770240,500298752469770240::CLAIM_001,500298752469770240,500356831542538240,"Shoot unarmed kid.
+Conceal evidence.
+Impose martial law.
+Harass reporters.
+Smear the victim.
+Worst. Police. Ever.
+#Ferguson #MikeBrown","Shoot unarmed kid.
+Conceal evidence.
+Impose martial law.
+Harass reporters.
+Smear the victim.
+Worst. Police. Ever.
+
+| @140elect 
+#Ferguson MT",,,,,,
+500298752469770240,500298752469770240::CLAIM_001,500298752469770240,500444523039039488,"Shoot unarmed kid.
+Conceal evidence.
+Impose martial law.
+Harass reporters.
+Smear the victim.
+Worst. Police. Ever.
+#Ferguson #MikeBrown",@140elect And they think we're buying this bullshit!,,,,,,
+500298752469770240,500298752469770240::CLAIM_001,500298752469770240,500453921999970304,"Shoot unarmed kid.
+Conceal evidence.
+Impose martial law.
+Harass reporters.
+Smear the victim.
+Worst. Police. Ever.
+#Ferguson #MikeBrown",@140elect Why should only cops be allowed to have guns again? #gunsense #UniteBlue,,,,,,
+500298752469770240,500298752469770240::CLAIM_001,500299301415702528,500310617686040576,@140elect just think how this story would be if the cop was black and the vic was white,.@ArthurAndrews5 @140elect You wouldn't have heard shit about it.,,,,,,
+500298752469770240,500298752469770240::CLAIM_001,500299435793219584,500397966071693312,@140elect exactly. if the criminal commits strong-arm robbery but has no weapon when he grasps for the officers he should be let go.,"@HIRED__GUN @140elect all the reactionaries learned this ""strong-arm"" phrase today.",,,,,,
+500298752469770240,500298752469770240::CLAIM_001,500299923980824576,500300182844878848,@140elect compare the pix... store dude in flip-flops. Mike Brown- pix look like running shoes? (need better pix of Mike Brown in street),@140elect Here are pixs I have. http://t.co/jn6wWj5pVW,,,,,,
+500298752469770240,500298752469770240::CLAIM_001,500300182844878848,500300699738316800,@140elect Here are pixs I have. http://t.co/jn6wWj5pVW,@140elect better camera pic. clearly shows flip flops http://t.co/xrH5J8Szen,,,,,,
+500298752469770240,500298752469770240::CLAIM_001,500310561994047488,500322402656878592,".@140elect @AkaDimiX ""Kid"".  He was just a harmless little baby, just got out of kindergarten...","@DostoevskyShade @140elect 18 is young in absolute terms, an adult legally speaking.  But why pick that out of all that to respond to?",,,,,,
+500298752469770240,500298752469770240::CLAIM_001,500310561994047488,500322539814789121,".@140elect @AkaDimiX ""Kid"".  He was just a harmless little baby, just got out of kindergarten...",@DostoevskyShade @140elect like me mistakenly calling an 18 year old a kid is worse than the other 4 points?,,,,,,
+500298752469770240,500298752469770240::CLAIM_001,500322402656878592,500322663823589376,"@DostoevskyShade @140elect 18 is young in absolute terms, an adult legally speaking.  But why pick that out of all that to respond to?",".@AkaDimiX @140elect B/c that's the obvious lie. Everything else theoretically could've happened. But 6'4, 290 pound man is no ""kid"".",,,,,,
+500298752469770240,500298752469770240::CLAIM_001,500322539814789121,500322805083553792,@DostoevskyShade @140elect like me mistakenly calling an 18 year old a kid is worse than the other 4 points?,@AkaDimiX @140elect It is.  I'm calling out this shit media every time now.  I had the reaction everyone did when they saw Trayvon's pic.,,,,,,
+500298752469770240,500298752469770240::CLAIM_001,500322539814789121,500322928060563457,@DostoevskyShade @140elect like me mistakenly calling an 18 year old a kid is worse than the other 4 points?,"@AkaDimiX @140elect I was like, WTF, you could just wring a little kids neck, no need for a gun.  Until we find out the guy is frigging 6'2",,,,,,
+500298752469770240,500298752469770240::CLAIM_001,500322663823589376,500323069836410880,".@AkaDimiX @140elect B/c that's the obvious lie. Everything else theoretically could've happened. But 6'4, 290 pound man is no ""kid"".","@DostoevskyShade @140elect 17 is a minor, 18's an adult.  Being big has no relevance.",,,,,,
+500298752469770240,500298752469770240::CLAIM_001,500322663823589376,500387816015007744,".@AkaDimiX @140elect B/c that's the obvious lie. Everything else theoretically could've happened. But 6'4, 290 pound man is no ""kid"".",@DostoevskyShade @AkaDimiX @140elect It's fine if you don't care about this one black kid. But don't you care about due process?!,,,,,,
+500298752469770240,500298752469770240::CLAIM_001,500322805083553792,500323593805660160,@AkaDimiX @140elect It is.  I'm calling out this shit media every time now.  I had the reaction everyone did when they saw Trayvon's pic.,@DostoevskyShade @140elect trayvon was 17 when he got killed.  Legally a minor.,,,,,,
+500298752469770240,500298752469770240::CLAIM_001,500323069836410880,500323219556298753,"@DostoevskyShade @140elect 17 is a minor, 18's an adult.  Being big has no relevance.","@AkaDimiX @140elect Yeah, tell that to the 300 pound 6'4 dude who confronts you versus a 140 pound 5'2 30 yr old.",,,,,,
+500298752469770240,500298752469770240::CLAIM_001,500323219556298753,500323874140323840,"@AkaDimiX @140elect Yeah, tell that to the 300 pound 6'4 dude who confronts you versus a 140 pound 5'2 30 yr old.",@DostoevskyShade all eyewitnesses we've heard from say the cop dragged MB towards his car through his window.  The cop initiated.,,,,,,
+500298752469770240,500298752469770240::CLAIM_001,500323593805660160,500323822730747904,@DostoevskyShade @140elect trayvon was 17 when he got killed.  Legally a minor.,"@AkaDimiX @140elect It's abt being fearful something bad could happen to you. A little kid is not reasonable fear. A dude taller than u, yes",,,,,,
+500298752469770240,500298752469770240::CLAIM_001,500323822730747904,500324120689930241,"@AkaDimiX @140elect It's abt being fearful something bad could happen to you. A little kid is not reasonable fear. A dude taller than u, yes","@DostoevskyShade call him a big ass kid then.  But size or being ""intimidating"" doesn't take away your youth, inexperience, kid status",,,,,,
+500298752469770240,500298752469770240::CLAIM_001,500323874140323840,500324239652958208,@DostoevskyShade all eyewitnesses we've heard from say the cop dragged MB towards his car through his window.  The cop initiated.,"@AkaDimiX Yes, let's have an investigation. But you think someone can drag that guy anywhere, let alone a window?  Nah.",,,,,,
+500298752469770240,500298752469770240::CLAIM_001,500324120689930241,500324396285054976,"@DostoevskyShade call him a big ass kid then.  But size or being ""intimidating"" doesn't take away your youth, inexperience, kid status","@AkaDimiX My grandfather enlisted in WWII when he was 17.  That's not a kid, despite the sissification of this nation.",,,,,,
+500298752469770240,500298752469770240::CLAIM_001,500324396285054976,500324564237578240,"@AkaDimiX My grandfather enlisted in WWII when he was 17.  That's not a kid, despite the sissification of this nation.","@DostoevskyShade legally speaking , yeah he was.",,,,,,
+500298752469770240,500298752469770240::CLAIM_001,500324564237578240,500324845427916800,"@DostoevskyShade legally speaking , yeah he was.",@AkaDimiX legally speaking it doesn't matter. the question of reasonable fear is at issue + the krauts were definitely afraid of my grandpa.,,,,,,
+500298752469770240,500298752469770240::CLAIM_001,500387816015007744,500442407830581248,@DostoevskyShade @AkaDimiX @140elect It's fine if you don't care about this one black kid. But don't you care about due process?!,.@JPantsdotcom @AkaDimiX @140elect Why do you start your question with a lie?,,,,,,
+500298752469770240,500298752469770240::CLAIM_001,500397966071693312,500413925020934145,"@HIRED__GUN @140elect all the reactionaries learned this ""strong-arm"" phrase today.","@JimmyA_Shook1s @140elect sure. everyone lies but the ""minority"" in these situations.",,,,,,
+500298752469770240,500298752469770240::CLAIM_001,500413925020934145,500431611364524033,"@JimmyA_Shook1s @140elect sure. everyone lies but the ""minority"" in these situations.",@HIRED__GUN @140elect try reading comprehension.,,,,,,
+500298752469770240,500298752469770240::CLAIM_001,500431611364524033,500439803465592832,@HIRED__GUN @140elect try reading comprehension.,"@JimmyA_Shook1s @140elect done. i read ""comprehension"". now what, genius?",,,,,,
+500298752469770240,500298752469770240::CLAIM_001,500439803465592832,500486955692728320,"@JimmyA_Shook1s @140elect done. i read ""comprehension"". now what, genius?",@HIRED__GUN @140elect you don't. I also think you're lying abt your entire online identity.,,,,,,
+500298752469770240,500298752469770240::CLAIM_001,500442407830581248,500451964283789313,.@JPantsdotcom @AkaDimiX @140elect Why do you start your question with a lie?,@DostoevskyShade @AkaDimiX @140elect sorry what now?,,,,,,
+500298752469770240,500298752469770240::CLAIM_001,500451964283789313,500452111692595201,@DostoevskyShade @AkaDimiX @140elect sorry what now?,"@JPantsdotcom @AkaDimiX @140elect I'm sorry ""kid"", I gotz no times for bs.  Peace.",,,,,,
+500298752469770240,500298752469770240::CLAIM_001,500452111692595201,500454975185879040,"@JPantsdotcom @AkaDimiX @140elect I'm sorry ""kid"", I gotz no times for bs.  Peace.",@DostoevskyShade @AkaDimiX @140elect I think that's all you got time for.,,,,,,
+500298752469770240,500298752469770240::CLAIM_001,500486955692728320,500488971080962048,@HIRED__GUN @140elect you don't. I also think you're lying abt your entire online identity.,"@JimmyA_Shook1s @140elect u win. 
+@sternshow i'm apparently not qualified for hottie of the week anymore. take it back.",,,,,,

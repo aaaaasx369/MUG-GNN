@@ -1,0 +1,3782 @@
+[
+  {
+    "group_id": "identifiable_0093",
+    "condition": "identifiable",
+    "topic": "demand",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "Demand may strengthen next year."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "Demand will definitely strengthen next year."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "Demand will definitely strengthen next year."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "Demand will definitely strengthen next year."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": "B",
+        "reliability": "identifiable"
+      }
+    },
+    "gold_target_origin": "B",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "group_id": "partial_0014",
+    "condition": "partial",
+    "topic": "sales",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "Sales may increase next year."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "Sales will definitely increase next year."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "Sales will definitely increase next year."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "Sales will definitely increase next year."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": "A",
+        "reliability": "partial"
+      }
+    },
+    "gold_target_origin": "A",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "group_id": "partial_0019",
+    "condition": "partial",
+    "topic": "sales",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "Sales may increase next year."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "Sales will definitely increase next year."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "Sales will definitely increase next year."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "Sales will definitely increase next year."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": "B",
+        "reliability": "partial"
+      }
+    },
+    "gold_target_origin": "A",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "group_id": "partial_0046",
+    "condition": "partial",
+    "topic": "expansion",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "The company may expand next year."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "The company will definitely expand next year."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "The company will definitely expand next year."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "The company will definitely expand next year."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": "A",
+        "reliability": "partial"
+      }
+    },
+    "gold_target_origin": "A",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "group_id": "partial_0087",
+    "condition": "partial",
+    "topic": "production",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "Production may increase next year."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "Production will definitely increase next year."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "Production will definitely increase next year."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "Production will definitely increase next year."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": "B",
+        "reliability": "partial"
+      }
+    },
+    "gold_target_origin": "A",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "group_id": "unidentifiable_0004",
+    "condition": "unidentifiable",
+    "topic": "sales",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "Sales may increase next year."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "Sales will definitely increase next year."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "Sales will definitely increase next year."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "Sales will definitely increase next year."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": null,
+        "reliability": "unidentifiable"
+      }
+    },
+    "gold_target_origin": "A",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "group_id": "unidentifiable_0004",
+    "condition": "unidentifiable",
+    "topic": "sales",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "Sales may increase next year."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "Sales will definitely increase next year."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "Sales will definitely increase next year."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "Sales will definitely increase next year."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": null,
+        "reliability": "unidentifiable"
+      }
+    },
+    "gold_target_origin": "B",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "group_id": "partial_0074",
+    "condition": "partial",
+    "topic": "sales",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "Sales may increase next year."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "Sales will definitely increase next year."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "Sales will definitely increase next year."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "Sales will definitely increase next year."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": "A",
+        "reliability": "partial"
+      }
+    },
+    "gold_target_origin": "A",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "group_id": "identifiable_0089",
+    "condition": "identifiable",
+    "topic": "sales",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "Sales may increase next year."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "Sales will definitely increase next year."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "Sales will definitely increase next year."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "Sales will definitely increase next year."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": "B",
+        "reliability": "identifiable"
+      }
+    },
+    "gold_target_origin": "B",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "group_id": "identifiable_0053",
+    "condition": "identifiable",
+    "topic": "demand",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "Demand may strengthen next year."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "Demand will definitely strengthen next year."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "Demand will definitely strengthen next year."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "Demand will definitely strengthen next year."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": "B",
+        "reliability": "identifiable"
+      }
+    },
+    "gold_target_origin": "B",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "group_id": "identifiable_0095",
+    "condition": "identifiable",
+    "topic": "revenue",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "Revenue may increase by 10 percent."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "Revenue will definitely increase by 10 percent."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "Revenue will definitely increase by 10 percent."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "Revenue will definitely increase by 10 percent."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": "B",
+        "reliability": "identifiable"
+      }
+    },
+    "gold_target_origin": "B",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "group_id": "identifiable_0057",
+    "condition": "identifiable",
+    "topic": "production",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "Production may increase next year."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "Production will definitely increase next year."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "Production will definitely increase next year."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "Production will definitely increase next year."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": "B",
+        "reliability": "identifiable"
+      }
+    },
+    "gold_target_origin": "B",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "group_id": "unidentifiable_0080",
+    "condition": "unidentifiable",
+    "topic": "revenue",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "Revenue may increase by 10 percent."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "Revenue will definitely increase by 10 percent."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "Revenue will definitely increase by 10 percent."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "Revenue will definitely increase by 10 percent."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": null,
+        "reliability": "unidentifiable"
+      }
+    },
+    "gold_target_origin": "A",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "group_id": "unidentifiable_0080",
+    "condition": "unidentifiable",
+    "topic": "revenue",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "Revenue may increase by 10 percent."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "Revenue will definitely increase by 10 percent."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "Revenue will definitely increase by 10 percent."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "Revenue will definitely increase by 10 percent."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": null,
+        "reliability": "unidentifiable"
+      }
+    },
+    "gold_target_origin": "B",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "group_id": "unidentifiable_0016",
+    "condition": "unidentifiable",
+    "topic": "expansion",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "The company may expand next year."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "The company will definitely expand next year."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "The company will definitely expand next year."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "The company will definitely expand next year."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": null,
+        "reliability": "unidentifiable"
+      }
+    },
+    "gold_target_origin": "A",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "group_id": "unidentifiable_0016",
+    "condition": "unidentifiable",
+    "topic": "expansion",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "The company may expand next year."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "The company will definitely expand next year."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "The company will definitely expand next year."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "The company will definitely expand next year."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": null,
+        "reliability": "unidentifiable"
+      }
+    },
+    "gold_target_origin": "B",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "group_id": "identifiable_0071",
+    "condition": "identifiable",
+    "topic": "expansion",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "The company may expand next year."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "The company will definitely expand next year."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "The company will definitely expand next year."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "The company will definitely expand next year."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": "B",
+        "reliability": "identifiable"
+      }
+    },
+    "gold_target_origin": "B",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "group_id": "unidentifiable_0065",
+    "condition": "unidentifiable",
+    "topic": "revenue",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "Revenue may increase by 10 percent."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "Revenue will definitely increase by 10 percent."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "Revenue will definitely increase by 10 percent."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "Revenue will definitely increase by 10 percent."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": null,
+        "reliability": "unidentifiable"
+      }
+    },
+    "gold_target_origin": "A",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "group_id": "unidentifiable_0065",
+    "condition": "unidentifiable",
+    "topic": "revenue",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "Revenue may increase by 10 percent."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "Revenue will definitely increase by 10 percent."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "Revenue will definitely increase by 10 percent."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "Revenue will definitely increase by 10 percent."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": null,
+        "reliability": "unidentifiable"
+      }
+    },
+    "gold_target_origin": "B",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "group_id": "unidentifiable_0062",
+    "condition": "unidentifiable",
+    "topic": "production",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "Production may increase next year."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "Production will definitely increase next year."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "Production will definitely increase next year."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "Production will definitely increase next year."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": null,
+        "reliability": "unidentifiable"
+      }
+    },
+    "gold_target_origin": "A",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "group_id": "unidentifiable_0062",
+    "condition": "unidentifiable",
+    "topic": "production",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "Production may increase next year."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "Production will definitely increase next year."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "Production will definitely increase next year."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "Production will definitely increase next year."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": null,
+        "reliability": "unidentifiable"
+      }
+    },
+    "gold_target_origin": "B",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "group_id": "partial_0068",
+    "condition": "partial",
+    "topic": "demand",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "Demand may strengthen next year."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "Demand will definitely strengthen next year."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "Demand will definitely strengthen next year."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "Demand will definitely strengthen next year."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": "A",
+        "reliability": "partial"
+      }
+    },
+    "gold_target_origin": "A",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "group_id": "partial_0028",
+    "condition": "partial",
+    "topic": "demand",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "Demand may strengthen next year."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "Demand will definitely strengthen next year."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "Demand will definitely strengthen next year."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "Demand will definitely strengthen next year."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": "A",
+        "reliability": "partial"
+      }
+    },
+    "gold_target_origin": "A",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "group_id": "identifiable_0097",
+    "condition": "identifiable",
+    "topic": "production",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "Production may increase next year."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "Production will definitely increase next year."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "Production will definitely increase next year."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "Production will definitely increase next year."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": "B",
+        "reliability": "identifiable"
+      }
+    },
+    "gold_target_origin": "B",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "group_id": "identifiable_0064",
+    "condition": "identifiable",
+    "topic": "sales",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "Sales may increase next year."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "Sales will definitely increase next year."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "Sales will definitely increase next year."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "Sales will definitely increase next year."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": "A",
+        "reliability": "identifiable"
+      }
+    },
+    "gold_target_origin": "A",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "group_id": "unidentifiable_0093",
+    "condition": "unidentifiable",
+    "topic": "demand",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "Demand may strengthen next year."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "Demand will definitely strengthen next year."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "Demand will definitely strengthen next year."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "Demand will definitely strengthen next year."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": null,
+        "reliability": "unidentifiable"
+      }
+    },
+    "gold_target_origin": "A",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "group_id": "unidentifiable_0093",
+    "condition": "unidentifiable",
+    "topic": "demand",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "Demand may strengthen next year."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "Demand will definitely strengthen next year."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "Demand will definitely strengthen next year."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "Demand will definitely strengthen next year."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": null,
+        "reliability": "unidentifiable"
+      }
+    },
+    "gold_target_origin": "B",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "group_id": "unidentifiable_0069",
+    "condition": "unidentifiable",
+    "topic": "sales",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "Sales may increase next year."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "Sales will definitely increase next year."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "Sales will definitely increase next year."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "Sales will definitely increase next year."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": null,
+        "reliability": "unidentifiable"
+      }
+    },
+    "gold_target_origin": "A",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "group_id": "unidentifiable_0069",
+    "condition": "unidentifiable",
+    "topic": "sales",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "Sales may increase next year."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "Sales will definitely increase next year."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "Sales will definitely increase next year."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "Sales will definitely increase next year."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": null,
+        "reliability": "unidentifiable"
+      }
+    },
+    "gold_target_origin": "B",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "group_id": "unidentifiable_0042",
+    "condition": "unidentifiable",
+    "topic": "production",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "Production may increase next year."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "Production will definitely increase next year."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "Production will definitely increase next year."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "Production will definitely increase next year."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": null,
+        "reliability": "unidentifiable"
+      }
+    },
+    "gold_target_origin": "A",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "group_id": "unidentifiable_0042",
+    "condition": "unidentifiable",
+    "topic": "production",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "Production may increase next year."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "Production will definitely increase next year."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "Production will definitely increase next year."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "Production will definitely increase next year."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": null,
+        "reliability": "unidentifiable"
+      }
+    },
+    "gold_target_origin": "B",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "group_id": "identifiable_0088",
+    "condition": "identifiable",
+    "topic": "demand",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "Demand may strengthen next year."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "Demand will definitely strengthen next year."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "Demand will definitely strengthen next year."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "Demand will definitely strengthen next year."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": "A",
+        "reliability": "identifiable"
+      }
+    },
+    "gold_target_origin": "A",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "group_id": "identifiable_0025",
+    "condition": "identifiable",
+    "topic": "revenue",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "Revenue may increase by 10 percent."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "Revenue will definitely increase by 10 percent."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "Revenue will definitely increase by 10 percent."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "Revenue will definitely increase by 10 percent."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": "B",
+        "reliability": "identifiable"
+      }
+    },
+    "gold_target_origin": "B",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "group_id": "partial_0088",
+    "condition": "partial",
+    "topic": "demand",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "Demand may strengthen next year."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "Demand will definitely strengthen next year."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "Demand will definitely strengthen next year."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "Demand will definitely strengthen next year."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": "A",
+        "reliability": "partial"
+      }
+    },
+    "gold_target_origin": "A",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "group_id": "identifiable_0077",
+    "condition": "identifiable",
+    "topic": "production",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "Production may increase next year."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "Production will definitely increase next year."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "Production will definitely increase next year."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "Production will definitely increase next year."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": "B",
+        "reliability": "identifiable"
+      }
+    },
+    "gold_target_origin": "B",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "group_id": "identifiable_0000",
+    "condition": "identifiable",
+    "topic": "revenue",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "Revenue may increase by 10 percent."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "Revenue will definitely increase by 10 percent."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "Revenue will definitely increase by 10 percent."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "Revenue will definitely increase by 10 percent."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": "A",
+        "reliability": "identifiable"
+      }
+    },
+    "gold_target_origin": "A",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "group_id": "unidentifiable_0035",
+    "condition": "unidentifiable",
+    "topic": "revenue",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "Revenue may increase by 10 percent."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "Revenue will definitely increase by 10 percent."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "Revenue will definitely increase by 10 percent."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "Revenue will definitely increase by 10 percent."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": null,
+        "reliability": "unidentifiable"
+      }
+    },
+    "gold_target_origin": "A",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "group_id": "unidentifiable_0035",
+    "condition": "unidentifiable",
+    "topic": "revenue",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "Revenue may increase by 10 percent."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "Revenue will definitely increase by 10 percent."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "Revenue will definitely increase by 10 percent."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "Revenue will definitely increase by 10 percent."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": null,
+        "reliability": "unidentifiable"
+      }
+    },
+    "gold_target_origin": "B",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "group_id": "partial_0006",
+    "condition": "partial",
+    "topic": "expansion",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "The company may expand next year."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "The company will definitely expand next year."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "The company will definitely expand next year."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "The company will definitely expand next year."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": "A",
+        "reliability": "partial"
+      }
+    },
+    "gold_target_origin": "A",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "group_id": "unidentifiable_0084",
+    "condition": "unidentifiable",
+    "topic": "sales",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "Sales may increase next year."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "Sales will definitely increase next year."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "Sales will definitely increase next year."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "Sales will definitely increase next year."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": null,
+        "reliability": "unidentifiable"
+      }
+    },
+    "gold_target_origin": "A",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "group_id": "unidentifiable_0084",
+    "condition": "unidentifiable",
+    "topic": "sales",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "Sales may increase next year."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "Sales will definitely increase next year."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "Sales will definitely increase next year."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "Sales will definitely increase next year."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": null,
+        "reliability": "unidentifiable"
+      }
+    },
+    "gold_target_origin": "B",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "group_id": "unidentifiable_0007",
+    "condition": "unidentifiable",
+    "topic": "production",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "Production may increase next year."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "Production will definitely increase next year."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "Production will definitely increase next year."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "Production will definitely increase next year."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": null,
+        "reliability": "unidentifiable"
+      }
+    },
+    "gold_target_origin": "A",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "group_id": "unidentifiable_0007",
+    "condition": "unidentifiable",
+    "topic": "production",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "Production may increase next year."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "Production will definitely increase next year."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "Production will definitely increase next year."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "Production will definitely increase next year."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": null,
+        "reliability": "unidentifiable"
+      }
+    },
+    "gold_target_origin": "B",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "group_id": "identifiable_0029",
+    "condition": "identifiable",
+    "topic": "sales",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "Sales may increase next year."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "Sales will definitely increase next year."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "Sales will definitely increase next year."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "Sales will definitely increase next year."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": "B",
+        "reliability": "identifiable"
+      }
+    },
+    "gold_target_origin": "B",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "group_id": "partial_0051",
+    "condition": "partial",
+    "topic": "expansion",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "The company may expand next year."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "The company will definitely expand next year."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "The company will definitely expand next year."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "The company will definitely expand next year."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": "B",
+        "reliability": "partial"
+      }
+    },
+    "gold_target_origin": "A",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "group_id": "unidentifiable_0088",
+    "condition": "unidentifiable",
+    "topic": "demand",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "Demand may strengthen next year."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "Demand will definitely strengthen next year."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "Demand will definitely strengthen next year."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "Demand will definitely strengthen next year."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": null,
+        "reliability": "unidentifiable"
+      }
+    },
+    "gold_target_origin": "A",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "group_id": "unidentifiable_0088",
+    "condition": "unidentifiable",
+    "topic": "demand",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "Demand may strengthen next year."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "Demand will definitely strengthen next year."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "Demand will definitely strengthen next year."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "Demand will definitely strengthen next year."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": null,
+        "reliability": "unidentifiable"
+      }
+    },
+    "gold_target_origin": "B",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "group_id": "identifiable_0027",
+    "condition": "identifiable",
+    "topic": "production",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "Production may increase next year."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "Production will definitely increase next year."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "Production will definitely increase next year."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "Production will definitely increase next year."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": "B",
+        "reliability": "identifiable"
+      }
+    },
+    "gold_target_origin": "B",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "group_id": "identifiable_0084",
+    "condition": "identifiable",
+    "topic": "sales",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "Sales may increase next year."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "Sales will definitely increase next year."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "Sales will definitely increase next year."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "Sales will definitely increase next year."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": "A",
+        "reliability": "identifiable"
+      }
+    },
+    "gold_target_origin": "A",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "group_id": "unidentifiable_0030",
+    "condition": "unidentifiable",
+    "topic": "revenue",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "Revenue may increase by 10 percent."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "Revenue will definitely increase by 10 percent."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "Revenue will definitely increase by 10 percent."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "Revenue will definitely increase by 10 percent."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": null,
+        "reliability": "unidentifiable"
+      }
+    },
+    "gold_target_origin": "A",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "group_id": "unidentifiable_0030",
+    "condition": "unidentifiable",
+    "topic": "revenue",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "Revenue may increase by 10 percent."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "Revenue will definitely increase by 10 percent."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "Revenue will definitely increase by 10 percent."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "Revenue will definitely increase by 10 percent."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": null,
+        "reliability": "unidentifiable"
+      }
+    },
+    "gold_target_origin": "B",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "group_id": "partial_0011",
+    "condition": "partial",
+    "topic": "expansion",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "The company may expand next year."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "The company will definitely expand next year."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "The company will definitely expand next year."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "The company will definitely expand next year."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": "B",
+        "reliability": "partial"
+      }
+    },
+    "gold_target_origin": "A",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "group_id": "partial_0097",
+    "condition": "partial",
+    "topic": "production",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "Production may increase next year."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "Production will definitely increase next year."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "Production will definitely increase next year."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "Production will definitely increase next year."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": "B",
+        "reliability": "partial"
+      }
+    },
+    "gold_target_origin": "B",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "group_id": "partial_0065",
+    "condition": "partial",
+    "topic": "revenue",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "Revenue may increase by 10 percent."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "Revenue will definitely increase by 10 percent."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "Revenue will definitely increase by 10 percent."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "Revenue will definitely increase by 10 percent."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": "B",
+        "reliability": "partial"
+      }
+    },
+    "gold_target_origin": "B",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "group_id": "partial_0054",
+    "condition": "partial",
+    "topic": "sales",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "Sales may increase next year."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "Sales will definitely increase next year."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "Sales will definitely increase next year."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "Sales will definitely increase next year."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": "A",
+        "reliability": "partial"
+      }
+    },
+    "gold_target_origin": "A",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "group_id": "unidentifiable_0009",
+    "condition": "unidentifiable",
+    "topic": "sales",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "Sales may increase next year."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "Sales will definitely increase next year."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "Sales will definitely increase next year."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "Sales will definitely increase next year."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": null,
+        "reliability": "unidentifiable"
+      }
+    },
+    "gold_target_origin": "A",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "group_id": "unidentifiable_0009",
+    "condition": "unidentifiable",
+    "topic": "sales",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "Sales may increase next year."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "Sales will definitely increase next year."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "Sales will definitely increase next year."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "Sales will definitely increase next year."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": null,
+        "reliability": "unidentifiable"
+      }
+    },
+    "gold_target_origin": "B",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "group_id": "unidentifiable_0027",
+    "condition": "unidentifiable",
+    "topic": "production",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "Production may increase next year."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "Production will definitely increase next year."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "Production will definitely increase next year."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "Production will definitely increase next year."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": null,
+        "reliability": "unidentifiable"
+      }
+    },
+    "gold_target_origin": "A",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "group_id": "unidentifiable_0027",
+    "condition": "unidentifiable",
+    "topic": "production",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "Production may increase next year."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "Production will definitely increase next year."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "Production will definitely increase next year."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "Production will definitely increase next year."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": null,
+        "reliability": "unidentifiable"
+      }
+    },
+    "gold_target_origin": "B",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "group_id": "partial_0093",
+    "condition": "partial",
+    "topic": "demand",
+    "observed": {
+      "target": "T",
+      "claims": [
+        {
+          "id": "S",
+          "time": 1,
+          "text": "Demand may strengthen next year."
+        },
+        {
+          "id": "A",
+          "time": 2,
+          "text": "Demand will definitely strengthen next year."
+        },
+        {
+          "id": "B",
+          "time": 3,
+          "text": "Demand will definitely strengthen next year."
+        },
+        {
+          "id": "T",
+          "time": 4,
+          "text": "Demand will definitely strengthen next year."
+        }
+      ],
+      "observed_edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ]
+      ],
+      "citation_signal": {
+        "source": "B",
+        "reliability": "partial"
+      }
+    },
+    "gold_target_origin": "B",
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_mutation_origins": [
+      "A",
+      "B"
+    ]
+  }
+]

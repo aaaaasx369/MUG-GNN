@@ -1,0 +1,304 @@
+{
+  "gold_rows": 480,
+  "gold_threads": 240,
+  "archive_member_counts": {
+    "rumoureval2019.tar.bz2": 6,
+    "rumoureval2019/rumoureval-2019-training-data.zip": 9491,
+    "rumoureval2019/rumoureval-2019-test-data.zip": 2207
+  },
+  "threads_found_in_archive": 240,
+  "resolved_threads": 184,
+  "unresolved_threads": 56,
+  "conflicts": [],
+  "unique_events": 8,
+  "event_counts": {
+    "ferguson": 37,
+    "ebola-essien": 2,
+    "ottawashooting": 38,
+    "prince-toronto": 11,
+    "sydneysiege": 43,
+    "charliehebdo": 35,
+    "putinmissing": 6,
+    "germanwings-crash": 12
+  },
+  "resolved_by_original_split": {
+    "train": 184
+  },
+  "unresolved_by_original_split": {
+    "test": 56
+  },
+  "unresolved_examples": [
+    {
+      "thread_id": "443938194715713536",
+      "original_split": "test",
+      "found_in_archive": true,
+      "example_paths": [
+        "rumoureval-2019-test-data/twitter-en-test-data/african-american/443938194715713536/",
+        "rumoureval-2019-test-data/twitter-en-test-data/african-american/443938194715713536/structure.json",
+        "rumoureval-2019-test-data/twitter-en-test-data/african-american/443938194715713536/source-tweet/",
+        "rumoureval-2019-test-data/twitter-en-test-data/african-american/443938194715713536/source-tweet/443938194715713536.json",
+        "rumoureval-2019-test-data/twitter-en-test-data/african-american/443938194715713536/replies/"
+      ]
+    },
+    {
+      "thread_id": "774165935041093633",
+      "original_split": "test",
+      "found_in_archive": true,
+      "example_paths": [
+        "rumoureval-2019-test-data/twitter-en-test-data/african-american/774165935041093633/",
+        "rumoureval-2019-test-data/twitter-en-test-data/african-american/774165935041093633/structure.json",
+        "rumoureval-2019-test-data/twitter-en-test-data/african-american/774165935041093633/replies/",
+        "rumoureval-2019-test-data/twitter-en-test-data/african-american/774165935041093633/replies/774207455609823237.json",
+        "rumoureval-2019-test-data/twitter-en-test-data/african-american/774165935041093633/replies/774180241463881728.json"
+      ]
+    },
+    {
+      "thread_id": "784071228248109057",
+      "original_split": "test",
+      "found_in_archive": true,
+      "example_paths": [
+        "rumoureval-2019-test-data/twitter-en-test-data/clinton-ads/784071228248109057/",
+        "rumoureval-2019-test-data/twitter-en-test-data/clinton-ads/784071228248109057/structure.json",
+        "rumoureval-2019-test-data/twitter-en-test-data/clinton-ads/784071228248109057/replies/",
+        "rumoureval-2019-test-data/twitter-en-test-data/clinton-ads/784071228248109057/replies/784071691525758976.json",
+        "rumoureval-2019-test-data/twitter-en-test-data/clinton-ads/784071228248109057/replies/784071847100821504.json"
+      ]
+    },
+    {
+      "thread_id": "784118929799073793",
+      "original_split": "test",
+      "found_in_archive": true,
+      "example_paths": [
+        "rumoureval-2019-test-data/twitter-en-test-data/clinton-ads/784118929799073793/",
+        "rumoureval-2019-test-data/twitter-en-test-data/clinton-ads/784118929799073793/structure.json",
+        "rumoureval-2019-test-data/twitter-en-test-data/clinton-ads/784118929799073793/replies/",
+        "rumoureval-2019-test-data/twitter-en-test-data/clinton-ads/784118929799073793/replies/784519106103955456.json",
+        "rumoureval-2019-test-data/twitter-en-test-data/clinton-ads/784118929799073793/replies/784119184825483264.json"
+      ]
+    },
+    {
+      "thread_id": "784216706080178176",
+      "original_split": "test",
+      "found_in_archive": true,
+      "example_paths": [
+        "rumoureval-2019-test-data/twitter-en-test-data/clinton-ads/784216706080178176/",
+        "rumoureval-2019-test-data/twitter-en-test-data/clinton-ads/784216706080178176/structure.json",
+        "rumoureval-2019-test-data/twitter-en-test-data/clinton-ads/784216706080178176/replies/",
+        "rumoureval-2019-test-data/twitter-en-test-data/clinton-ads/784216706080178176/replies/784229587748265984.json",
+        "rumoureval-2019-test-data/twitter-en-test-data/clinton-ads/784216706080178176/replies/784217285728677888.json"
+      ]
+    },
+    {
+      "thread_id": "784316107645603840",
+      "original_split": "test",
+      "found_in_archive": true,
+      "example_paths": [
+        "rumoureval-2019-test-data/twitter-en-test-data/clinton-ads/784316107645603840/",
+        "rumoureval-2019-test-data/twitter-en-test-data/clinton-ads/784316107645603840/structure.json",
+        "rumoureval-2019-test-data/twitter-en-test-data/clinton-ads/784316107645603840/replies/",
+        "rumoureval-2019-test-data/twitter-en-test-data/clinton-ads/784316107645603840/replies/784360749489676288.json",
+        "rumoureval-2019-test-data/twitter-en-test-data/clinton-ads/784316107645603840/replies/784334342235394048.json"
+      ]
+    },
+    {
+      "thread_id": "828933929080086528",
+      "original_split": "test",
+      "found_in_archive": true,
+      "example_paths": [
+        "rumoureval-2019-test-data/twitter-en-test-data/fukushima-falling/828933929080086528/",
+        "rumoureval-2019-test-data/twitter-en-test-data/fukushima-falling/828933929080086528/structure.json",
+        "rumoureval-2019-test-data/twitter-en-test-data/fukushima-falling/828933929080086528/replies/",
+        "rumoureval-2019-test-data/twitter-en-test-data/fukushima-falling/828933929080086528/replies/828939665390530560.json",
+        "rumoureval-2019-test-data/twitter-en-test-data/fukushima-falling/828933929080086528/replies/830733575158951936.json"
+      ]
+    },
+    {
+      "thread_id": "830469481621241857",
+      "original_split": "test",
+      "found_in_archive": true,
+      "example_paths": [
+        "rumoureval-2019-test-data/twitter-en-test-data/pence-sacrifice/830469481621241857/",
+        "rumoureval-2019-test-data/twitter-en-test-data/pence-sacrifice/830469481621241857/structure.json",
+        "rumoureval-2019-test-data/twitter-en-test-data/pence-sacrifice/830469481621241857/replies/",
+        "rumoureval-2019-test-data/twitter-en-test-data/pence-sacrifice/830469481621241857/replies/830481364759748613.json",
+        "rumoureval-2019-test-data/twitter-en-test-data/pence-sacrifice/830469481621241857/replies/830483025016213504.json"
+      ]
+    },
+    {
+      "thread_id": "852844529778601985",
+      "original_split": "test",
+      "found_in_archive": true,
+      "example_paths": [
+        "rumoureval-2019-test-data/twitter-en-test-data/afghanistan/852844529778601985/",
+        "rumoureval-2019-test-data/twitter-en-test-data/afghanistan/852844529778601985/structure.json",
+        "rumoureval-2019-test-data/twitter-en-test-data/afghanistan/852844529778601985/replies/",
+        "rumoureval-2019-test-data/twitter-en-test-data/afghanistan/852844529778601985/replies/852925629653757956.json",
+        "rumoureval-2019-test-data/twitter-en-test-data/afghanistan/852844529778601985/replies/852846445497593856.json"
+      ]
+    },
+    {
+      "thread_id": "872300483272114177",
+      "original_split": "test",
+      "found_in_archive": true,
+      "example_paths": [
+        "rumoureval-2019-test-data/twitter-en-test-data/lawn-tornado/872300483272114177/",
+        "rumoureval-2019-test-data/twitter-en-test-data/lawn-tornado/872300483272114177/structure.json",
+        "rumoureval-2019-test-data/twitter-en-test-data/lawn-tornado/872300483272114177/replies/",
+        "rumoureval-2019-test-data/twitter-en-test-data/lawn-tornado/872300483272114177/replies/872308142478118915.json",
+        "rumoureval-2019-test-data/twitter-en-test-data/lawn-tornado/872300483272114177/replies/872303411055689729.json"
+      ]
+    },
+    {
+      "thread_id": "872367878871408640",
+      "original_split": "test",
+      "found_in_archive": true,
+      "example_paths": [
+        "rumoureval-2019-test-data/twitter-en-test-data/cape-tornadoes/872367878871408640/",
+        "rumoureval-2019-test-data/twitter-en-test-data/cape-tornadoes/872367878871408640/structure.json",
+        "rumoureval-2019-test-data/twitter-en-test-data/cape-tornadoes/872367878871408640/replies/",
+        "rumoureval-2019-test-data/twitter-en-test-data/cape-tornadoes/872367878871408640/replies/872370533735825408.json",
+        "rumoureval-2019-test-data/twitter-en-test-data/cape-tornadoes/872367878871408640/replies/872386355812282370.json"
+      ]
+    },
+    {
+      "thread_id": "892781499103277056",
+      "original_split": "test",
+      "found_in_archive": true,
+      "example_paths": [
+        "rumoureval-2019-test-data/twitter-en-test-data/lightning-river/892781499103277056/",
+        "rumoureval-2019-test-data/twitter-en-test-data/lightning-river/892781499103277056/structure.json",
+        "rumoureval-2019-test-data/twitter-en-test-data/lightning-river/892781499103277056/replies/",
+        "rumoureval-2019-test-data/twitter-en-test-data/lightning-river/892781499103277056/replies/892929465810079744.json",
+        "rumoureval-2019-test-data/twitter-en-test-data/lightning-river/892781499103277056/replies/893075184755900417.json"
+      ]
+    },
+    {
+      "thread_id": "897502435593265152",
+      "original_split": "test",
+      "found_in_archive": true,
+      "example_paths": [
+        "rumoureval-2019-test-data/twitter-en-test-data/ark-park/897502435593265152/",
+        "rumoureval-2019-test-data/twitter-en-test-data/ark-park/897502435593265152/structure.json",
+        "rumoureval-2019-test-data/twitter-en-test-data/ark-park/897502435593265152/replies/",
+        "rumoureval-2019-test-data/twitter-en-test-data/ark-park/897502435593265152/replies/897503340958957569.json",
+        "rumoureval-2019-test-data/twitter-en-test-data/ark-park/897502435593265152/replies/897524701446246400.json"
+      ]
+    },
+    {
+      "thread_id": "897715873145913344",
+      "original_split": "test",
+      "found_in_archive": true,
+      "example_paths": [
+        "rumoureval-2019-test-data/twitter-en-test-data/fukushima-dump/897715873145913344/",
+        "rumoureval-2019-test-data/twitter-en-test-data/fukushima-dump/897715873145913344/structure.json",
+        "rumoureval-2019-test-data/twitter-en-test-data/fukushima-dump/897715873145913344/replies/",
+        "rumoureval-2019-test-data/twitter-en-test-data/fukushima-dump/897715873145913344/replies/898481528652447745.json",
+        "rumoureval-2019-test-data/twitter-en-test-data/fukushima-dump/897715873145913344/replies/897732897809063937.json"
+      ]
+    },
+    {
+      "thread_id": "901939374375370752",
+      "original_split": "test",
+      "found_in_archive": true,
+      "example_paths": [
+        "rumoureval-2019-test-data/twitter-en-test-data/blm-hurricane/901939374375370752/",
+        "rumoureval-2019-test-data/twitter-en-test-data/blm-hurricane/901939374375370752/structure.json",
+        "rumoureval-2019-test-data/twitter-en-test-data/blm-hurricane/901939374375370752/replies/",
+        "rumoureval-2019-test-data/twitter-en-test-data/blm-hurricane/901939374375370752/replies/901954661560729601.json",
+        "rumoureval-2019-test-data/twitter-en-test-data/blm-hurricane/901939374375370752/replies/901985136434184192.json"
+      ]
+    },
+    {
+      "thread_id": "902006921523331073",
+      "original_split": "test",
+      "found_in_archive": true,
+      "example_paths": [
+        "rumoureval-2019-test-data/twitter-en-test-data/blm-hurricane/902006921523331073/",
+        "rumoureval-2019-test-data/twitter-en-test-data/blm-hurricane/902006921523331073/structure.json",
+        "rumoureval-2019-test-data/twitter-en-test-data/blm-hurricane/902006921523331073/replies/",
+        "rumoureval-2019-test-data/twitter-en-test-data/blm-hurricane/902006921523331073/replies/902008163888594945.json",
+        "rumoureval-2019-test-data/twitter-en-test-data/blm-hurricane/902006921523331073/replies/902158767965454336.json"
+      ]
+    },
+    {
+      "thread_id": "902134516575346688",
+      "original_split": "test",
+      "found_in_archive": true,
+      "example_paths": [
+        "rumoureval-2019-test-data/twitter-en-test-data/shark-hurricane/902134516575346688/",
+        "rumoureval-2019-test-data/twitter-en-test-data/shark-hurricane/902134516575346688/structure.json",
+        "rumoureval-2019-test-data/twitter-en-test-data/shark-hurricane/902134516575346688/replies/",
+        "rumoureval-2019-test-data/twitter-en-test-data/shark-hurricane/902134516575346688/replies/902503873331335170.json",
+        "rumoureval-2019-test-data/twitter-en-test-data/shark-hurricane/902134516575346688/replies/902268342081224704.json"
+      ]
+    },
+    {
+      "thread_id": "902224586967621633",
+      "original_split": "test",
+      "found_in_archive": true,
+      "example_paths": [
+        "rumoureval-2019-test-data/twitter-en-test-data/shark-hurricane/902224586967621633/",
+        "rumoureval-2019-test-data/twitter-en-test-data/shark-hurricane/902224586967621633/structure.json",
+        "rumoureval-2019-test-data/twitter-en-test-data/shark-hurricane/902224586967621633/replies/",
+        "rumoureval-2019-test-data/twitter-en-test-data/shark-hurricane/902224586967621633/replies/902345386840358912.json",
+        "rumoureval-2019-test-data/twitter-en-test-data/shark-hurricane/902224586967621633/replies/902291617616457728.json"
+      ]
+    },
+    {
+      "thread_id": "902542822540173314",
+      "original_split": "test",
+      "found_in_archive": true,
+      "example_paths": [
+        "rumoureval-2019-test-data/twitter-en-test-data/shark-hurricane/902542822540173314/",
+        "rumoureval-2019-test-data/twitter-en-test-data/shark-hurricane/902542822540173314/structure.json",
+        "rumoureval-2019-test-data/twitter-en-test-data/shark-hurricane/902542822540173314/replies/",
+        "rumoureval-2019-test-data/twitter-en-test-data/shark-hurricane/902542822540173314/replies/902558531957678080.json",
+        "rumoureval-2019-test-data/twitter-en-test-data/shark-hurricane/902542822540173314/replies/902543013846581249.json"
+      ]
+    },
+    {
+      "thread_id": "902595384635043840",
+      "original_split": "test",
+      "found_in_archive": true,
+      "example_paths": [
+        "rumoureval-2019-test-data/twitter-en-test-data/shark-hurricane/902595384635043840/",
+        "rumoureval-2019-test-data/twitter-en-test-data/shark-hurricane/902595384635043840/structure.json",
+        "rumoureval-2019-test-data/twitter-en-test-data/shark-hurricane/902595384635043840/replies/",
+        "rumoureval-2019-test-data/twitter-en-test-data/shark-hurricane/902595384635043840/replies/902598683358875648.json",
+        "rumoureval-2019-test-data/twitter-en-test-data/shark-hurricane/902595384635043840/replies/902603984967319552.json"
+      ]
+    }
+  ],
+  "archive_path_examples": [
+    "rumoureval2019.tar.bz2::rumoureval2019/final-eval-key.json",
+    "rumoureval2019/rumoureval-2019-training-data.zip::rumoureval-2019-training-data/dev-key.json",
+    "rumoureval2019/rumoureval-2019-training-data.zip::rumoureval-2019-training-data/reddit-dev-data/1jvbd8/raw.json",
+    "rumoureval2019/rumoureval-2019-training-data.zip::rumoureval-2019-training-data/reddit-dev-data/1jvbd8/replies/cbiol38.json",
+    "rumoureval2019/rumoureval-2019-training-data.zip::rumoureval-2019-training-data/reddit-dev-data/1jvbd8/replies/cbiwlli.json",
+    "rumoureval2019/rumoureval-2019-training-data.zip::rumoureval-2019-training-data/reddit-dev-data/1jvbd8/replies/cbj4pcw.json",
+    "rumoureval2019/rumoureval-2019-training-data.zip::rumoureval-2019-training-data/reddit-dev-data/1jvbd8/replies/cbkixew.json",
+    "rumoureval2019/rumoureval-2019-training-data.zip::rumoureval-2019-training-data/reddit-dev-data/1jvbd8/source-tweet/1jvbd8.json",
+    "rumoureval2019/rumoureval-2019-training-data.zip::rumoureval-2019-training-data/reddit-dev-data/1jvbd8/structure.json",
+    "rumoureval2019/rumoureval-2019-training-data.zip::rumoureval-2019-training-data/reddit-dev-data/31xv6u/raw.json",
+    "rumoureval2019/rumoureval-2019-training-data.zip::rumoureval-2019-training-data/reddit-dev-data/31xv6u/replies/cq64vk3.json",
+    "rumoureval2019/rumoureval-2019-training-data.zip::rumoureval-2019-training-data/reddit-dev-data/31xv6u/replies/cq674h2.json",
+    "rumoureval2019/rumoureval-2019-training-data.zip::rumoureval-2019-training-data/reddit-dev-data/31xv6u/replies/cq6b775.json",
+    "rumoureval2019/rumoureval-2019-training-data.zip::rumoureval-2019-training-data/reddit-dev-data/31xv6u/replies/cq6dipq.json",
+    "rumoureval2019/rumoureval-2019-training-data.zip::rumoureval-2019-training-data/reddit-dev-data/31xv6u/replies/cq6do3d.json",
+    "rumoureval2019/rumoureval-2019-training-data.zip::rumoureval-2019-training-data/reddit-dev-data/31xv6u/replies/cq6e5b4.json",
+    "rumoureval2019/rumoureval-2019-training-data.zip::rumoureval-2019-training-data/reddit-dev-data/31xv6u/replies/cq6fc1u.json",
+    "rumoureval2019/rumoureval-2019-training-data.zip::rumoureval-2019-training-data/reddit-dev-data/31xv6u/replies/cq6fj7f.json",
+    "rumoureval2019/rumoureval-2019-training-data.zip::rumoureval-2019-training-data/reddit-dev-data/31xv6u/replies/cq6s9ur.json",
+    "rumoureval2019/rumoureval-2019-training-data.zip::rumoureval-2019-training-data/reddit-dev-data/31xv6u/replies/cq72mqx.json",
+    "rumoureval2019/rumoureval-2019-training-data.zip::rumoureval-2019-training-data/reddit-dev-data/31xv6u/replies/cq9capm.json",
+    "rumoureval2019/rumoureval-2019-training-data.zip::rumoureval-2019-training-data/reddit-dev-data/31xv6u/replies/cq9mbsa.json",
+    "rumoureval2019/rumoureval-2019-training-data.zip::rumoureval-2019-training-data/reddit-dev-data/31xv6u/replies/cq9sgm3.json",
+    "rumoureval2019/rumoureval-2019-training-data.zip::rumoureval-2019-training-data/reddit-dev-data/31xv6u/replies/cqa0rkx.json",
+    "rumoureval2019/rumoureval-2019-training-data.zip::rumoureval-2019-training-data/reddit-dev-data/31xv6u/replies/cqjckbb.json",
+    "rumoureval2019/rumoureval-2019-training-data.zip::rumoureval-2019-training-data/reddit-dev-data/31xv6u/replies/cqk0i0a.json",
+    "rumoureval2019/rumoureval-2019-training-data.zip::rumoureval-2019-training-data/reddit-dev-data/31xv6u/replies/cqk0k41.json",
+    "rumoureval2019/rumoureval-2019-training-data.zip::rumoureval-2019-training-data/reddit-dev-data/31xv6u/replies/cqk0plz.json",
+    "rumoureval2019/rumoureval-2019-training-data.zip::rumoureval-2019-training-data/reddit-dev-data/31xv6u/source-tweet/31xv6u.json",
+    "rumoureval2019/rumoureval-2019-training-data.zip::rumoureval-2019-training-data/reddit-dev-data/31xv6u/structure.json"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "completed_benchmarks": 216,
+  "expected_benchmarks": 216,
+  "models": [
+    "EdgeGNN_4",
+    "EvidenceGRU",
+    "EvidenceGRU_Shared",
+    "EvidenceTransformer"
+  ],
+  "sizes": [
+    25,
+    50,
+    100,
+    200,
+    500,
+    1000
+  ],
+  "densities": [
+    0.0,
+    0.25,
+    1.0
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "cpu_threads": 4,
+  "hidden_dimension": 64,
+  "text_dimension": 384,
+  "warmup": 2,
+  "timed_repeats": 5,
+  "maximum_graph_depth": 4,
+  "random_initialized_weights": true,
+  "new_model_training": false,
+  "same_graph_inputs_across_models": true,
+  "shared_gru_output_equivalence_verified": true,
+  "maximum_shared_gru_error": 5.960464477539063e-08,
+  "includes_input_preparation": true,
+  "includes_text_embedding_time": false,
+  "accuracy_evaluated": false,
+  "peak_memory_evaluated": false,
+  "synthetic_scalability_graphs": true
+}

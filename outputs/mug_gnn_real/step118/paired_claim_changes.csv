@@ -1,0 +1,5 @@
+﻿from_revision,to_revision,old_lead_years,new_lead_years,lead_changed,target_timestamp,diff_url
+906824621,906851418,1988 | 2012 | 2014 | 2016 | 2018,1988 | 2012 | 2014 | 2016 | 2018,0,2019-07-18T18:13:23Z,https://en.wikipedia.org/w/index.php?diff=906851418&oldid=906824621
+906851418,906851630,1988 | 2012 | 2014 | 2016 | 2018,1988 | 2012 | 2014 | 2016 | 2018,0,2019-07-18T18:15:23Z,https://en.wikipedia.org/w/index.php?diff=906851630&oldid=906851418
+906851630,906862816,1988 | 2012 | 2014 | 2016 | 2018,1973 | 2012 | 2014 | 2016 | 2018,1,2019-07-18T19:43:19Z,https://en.wikipedia.org/w/index.php?diff=906862816&oldid=906851630
+906862816,906864138,1973 | 2012 | 2014 | 2016 | 2018,1988 | 2012 | 2014 | 2016 | 2018,1,2019-07-18T19:53:41Z,https://en.wikipedia.org/w/index.php?diff=906864138&oldid=906862816

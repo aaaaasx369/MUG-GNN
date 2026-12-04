@@ -1,0 +1,363 @@
+===========================================================================
+MUG-GNN STEP 100A
+REAL ORIGIN BENCHMARK PREPARATION
+===========================================================================
+
+---------------------------------------------------------------------------
+CASE: dev::5ea2d97bc9e77c0009cda36d
+PAGE: Dragon Con
+NODES: 5
+EDGES: 4
+STATUS: NO_AUTOMATIC_CANDIDATE
+
+---------------------------------------------------------------------------
+CASE: test::5ed4de07c9e77c000848a180
+PAGE: Westlife
+NODES: 5
+EDGES: 4
+STATUS: NO_AUTOMATIC_CANDIDATE
+
+---------------------------------------------------------------------------
+CASE: dev::5ece9463c9e77c0008467887
+PAGE: Jurassic Park (franchise)
+NODES: 5
+EDGES: 4
+STATUS: STRUCTURAL_CANDIDATE_UNVERIFIED
+CANDIDATE EDGE: 2
+CANDIDATE NODE: dev::5ece9463c9e77c0008467887::rev_901416974
+REASON: A subsequent revision appears to restore previous text. Factual support is unverified.
+
+---------------------------------------------------------------------------
+CASE: dev::5ee3932cc9e77c0008ccb174
+PAGE: COVID-19 pandemic
+NODES: 5
+EDGES: 4
+STATUS: NO_AUTOMATIC_CANDIDATE
+
+---------------------------------------------------------------------------
+CASE: dev::5eb2988ac9e77c0008d9490a
+PAGE: The Nutcracker in 3D
+NODES: 5
+EDGES: 4
+STATUS: NO_AUTOMATIC_CANDIDATE
+
+---------------------------------------------------------------------------
+CASE: test::5ea2d97dc9e77c0009cdaa51
+PAGE: Icebreaker
+NODES: 5
+EDGES: 4
+STATUS: STRUCTURAL_CANDIDATE_UNVERIFIED
+CANDIDATE EDGE: 2
+CANDIDATE NODE: test::5ea2d97dc9e77c0009cdaa51::rev_518745406
+REASON: A subsequent revision appears to restore previous text. Factual support is unverified.
+
+---------------------------------------------------------------------------
+CASE: dev::5ec5598ec9e77c000842c6d7
+PAGE: Kylie Cosmetics
+NODES: 5
+EDGES: 4
+STATUS: STRUCTURAL_CANDIDATE_UNVERIFIED
+CANDIDATE EDGE: 3
+CANDIDATE NODE: dev::5ec5598ec9e77c000842c6d7::rev_878288790
+REASON: American -> Indian plus unrelated inserted text
+
+---------------------------------------------------------------------------
+CASE: dev::5ece9463c9e77c00084678c3
+PAGE: Party Rock Anthem
+NODES: 5
+EDGES: 4
+STATUS: NO_AUTOMATIC_CANDIDATE
+
+---------------------------------------------------------------------------
+CASE: dev::5ee3932dc9e77c0008ccb805
+PAGE: COVID-19 pandemic
+NODES: 5
+EDGES: 4
+STATUS: NO_AUTOMATIC_CANDIDATE
+
+---------------------------------------------------------------------------
+CASE: dev::5ebe6f2cc9e77c000840774b
+PAGE: Insidious: The Last Key
+NODES: 5
+EDGES: 4
+STATUS: NO_AUTOMATIC_CANDIDATE
+
+---------------------------------------------------------------------------
+CASE: dev::5ec284fcc9e77c0008415e80
+PAGE: Tweet (singer)
+NODES: 5
+EDGES: 4
+STATUS: NO_AUTOMATIC_CANDIDATE
+
+---------------------------------------------------------------------------
+CASE: test::5eb29889c9e77c0008d941ef
+PAGE: Good Charlotte
+NODES: 5
+EDGES: 4
+STATUS: NO_AUTOMATIC_CANDIDATE
+
+---------------------------------------------------------------------------
+CASE: dev::5ed7ad02c9e77c00084a7030
+PAGE: Bobby Zamora
+NODES: 5
+EDGES: 4
+STATUS: NO_AUTOMATIC_CANDIDATE
+
+---------------------------------------------------------------------------
+CASE: dev::5ece9460c9e77c000846584a
+PAGE: Super Mario Galaxy 2
+NODES: 5
+EDGES: 4
+STATUS: NO_AUTOMATIC_CANDIDATE
+
+---------------------------------------------------------------------------
+CASE: dev::5ec284fbc9e77c00084158e4
+PAGE: The Predator (film)
+NODES: 5
+EDGES: 4
+STATUS: NO_AUTOMATIC_CANDIDATE
+
+---------------------------------------------------------------------------
+CASE: dev::5eb29883c9e77c0008d92383
+PAGE: Boeing B-52 Stratofortress
+NODES: 5
+EDGES: 4
+STATUS: STRUCTURAL_CANDIDATE_UNVERIFIED
+CANDIDATE EDGE: 3
+CANDIDATE NODE: dev::5eb29883c9e77c0008d92383::rev_774789208
+REASON: A subsequent revision appears to restore previous text. Factual support is unverified.
+
+---------------------------------------------------------------------------
+CASE: test::5eb2988ac9e77c0008d9491d
+PAGE: 2018–19 UEFA Champions League
+NODES: 5
+EDGES: 4
+STATUS: NO_AUTOMATIC_CANDIDATE
+
+---------------------------------------------------------------------------
+CASE: dev::5eafed7ec9e77c0009ce088e
+PAGE: The Andromeda Strain (film)
+NODES: 5
+EDGES: 4
+STATUS: NO_AUTOMATIC_CANDIDATE
+
+---------------------------------------------------------------------------
+CASE: test::5ec284fdc9e77c0008416a0e
+PAGE: Suburbicon
+NODES: 5
+EDGES: 4
+STATUS: NO_AUTOMATIC_CANDIDATE
+
+---------------------------------------------------------------------------
+CASE: dev::5ee3932bc9e77c0008cca254
+PAGE: COVID-19 pandemic
+NODES: 5
+EDGES: 4
+STATUS: NO_AUTOMATIC_CANDIDATE
+
+---------------------------------------------------------------------------
+CASE: test::5ec7d50ec9e77c0008442b24
+PAGE: Moon Pie
+NODES: 5
+EDGES: 4
+STATUS: NO_AUTOMATIC_CANDIDATE
+
+---------------------------------------------------------------------------
+CASE: dev::5ee3932cc9e77c0008ccb151
+PAGE: COVID-19 pandemic
+NODES: 5
+EDGES: 4
+STATUS: NO_AUTOMATIC_CANDIDATE
+
+---------------------------------------------------------------------------
+CASE: dev::5ee3949bc9e77c0008cd01d2
+PAGE: Artpop
+NODES: 5
+EDGES: 4
+STATUS: NO_AUTOMATIC_CANDIDATE
+
+---------------------------------------------------------------------------
+CASE: dev::5ebbf32bc9e77c00092954dc
+PAGE: IndyCar Series
+NODES: 5
+EDGES: 4
+STATUS: NO_AUTOMATIC_CANDIDATE
+
+---------------------------------------------------------------------------
+CASE: dev::5ec55990c9e77c000842d6b0
+PAGE: The Last Days of Disco
+NODES: 5
+EDGES: 4
+STATUS: NO_AUTOMATIC_CANDIDATE
+
+---------------------------------------------------------------------------
+CASE: test::5ee393b8c9e77c0008ccd033
+PAGE: COVID-19 pandemic in the United Kingdom
+NODES: 5
+EDGES: 4
+STATUS: NO_AUTOMATIC_CANDIDATE
+
+---------------------------------------------------------------------------
+CASE: test::5ee393b6c9e77c0008ccc0e4
+PAGE: COVID-19 pandemic in Arkansas
+NODES: 5
+EDGES: 4
+STATUS: NO_AUTOMATIC_CANDIDATE
+
+---------------------------------------------------------------------------
+CASE: dev::5eb29885c9e77c0008d927bf
+PAGE: Natalie Alyn Lind
+NODES: 5
+EDGES: 4
+STATUS: STRUCTURAL_CANDIDATE_UNVERIFIED
+CANDIDATE EDGE: 2
+CANDIDATE NODE: dev::5eb29885c9e77c0008d927bf::rev_793287170
+REASON: A subsequent revision appears to restore previous text. Factual support is unverified.
+
+---------------------------------------------------------------------------
+CASE: test::5ebbf32ac9e77c0009294d0d
+PAGE: Oritsé Williams
+NODES: 5
+EDGES: 4
+STATUS: NO_AUTOMATIC_CANDIDATE
+
+---------------------------------------------------------------------------
+CASE: test::5ec7d50cc9e77c00084411c4
+PAGE: Taron Egerton
+NODES: 5
+EDGES: 4
+STATUS: STRUCTURAL_CANDIDATE_UNVERIFIED
+CANDIDATE EDGE: 1
+CANDIDATE NODE: test::5ec7d50cc9e77c00084411c4::rev_927522626
+REASON: A subsequent revision appears to restore previous text. Factual support is unverified.
+
+---------------------------------------------------------------------------
+CASE: test::5ed4de07c9e77c000848a16f
+PAGE: Cédric Soares
+NODES: 5
+EDGES: 4
+STATUS: NO_AUTOMATIC_CANDIDATE
+
+---------------------------------------------------------------------------
+CASE: test::5ece9461c9e77c00084664e4
+PAGE: Fluminense FC
+NODES: 5
+EDGES: 4
+STATUS: NO_AUTOMATIC_CANDIDATE
+
+---------------------------------------------------------------------------
+CASE: dev::5eb29885c9e77c0008d92790
+PAGE: The House (2017 film)
+NODES: 5
+EDGES: 4
+STATUS: NO_AUTOMATIC_CANDIDATE
+
+---------------------------------------------------------------------------
+CASE: dev::5ed4de07c9e77c0008489f99
+PAGE: 2012 NBA Finals
+NODES: 5
+EDGES: 4
+STATUS: NO_AUTOMATIC_CANDIDATE
+
+---------------------------------------------------------------------------
+CASE: test::5ee393b7c9e77c0008ccc721
+PAGE: COVID-19 pandemic in New York (state)
+NODES: 5
+EDGES: 4
+STATUS: NO_AUTOMATIC_CANDIDATE
+
+---------------------------------------------------------------------------
+CASE: test::5ece9461c9e77c000846632c
+PAGE: WestJet
+NODES: 5
+EDGES: 4
+STATUS: NO_AUTOMATIC_CANDIDATE
+
+---------------------------------------------------------------------------
+CASE: test::5ed4de04c9e77c0008489685
+PAGE: Jana Kramer
+NODES: 5
+EDGES: 4
+STATUS: NO_AUTOMATIC_CANDIDATE
+
+---------------------------------------------------------------------------
+CASE: dev::5ebbf32ac9e77c0009294e95
+PAGE: Rahim Redcar
+NODES: 5
+EDGES: 4
+STATUS: STRUCTURAL_CANDIDATE_UNVERIFIED
+CANDIDATE EDGE: 3
+CANDIDATE NODE: dev::5ebbf32ac9e77c0009294e95::rev_906862816
+REASON: 1988 -> 1973 -> 1988
+
+---------------------------------------------------------------------------
+CASE: test::5ebbf32bc9e77c00092951e6
+PAGE: Alexandre Dumas
+NODES: 5
+EDGES: 4
+STATUS: STRUCTURAL_CANDIDATE_UNVERIFIED
+CANDIDATE EDGE: 3
+CANDIDATE NODE: test::5ebbf32bc9e77c00092951e6::rev_691551834
+REASON: 1839-1841 -> 2000-2013 -> original
+
+---------------------------------------------------------------------------
+CASE: test::5ebe6f2fc9e77c00084080c7
+PAGE: Dope (2015 film)
+NODES: 5
+EDGES: 4
+STATUS: NO_AUTOMATIC_CANDIDATE
+
+---------------------------------------------------------------------------
+CASE: dev::5eafed80c9e77c0009ce1277
+PAGE: Jefferson Starship
+NODES: 5
+EDGES: 4
+STATUS: NO_AUTOMATIC_CANDIDATE
+
+---------------------------------------------------------------------------
+CASE: dev::5ee3932cc9e77c0008ccab57
+PAGE: COVID-19 pandemic in Spain
+NODES: 5
+EDGES: 4
+STATUS: NO_AUTOMATIC_CANDIDATE
+
+---------------------------------------------------------------------------
+CASE: dev::5ea2d97dc9e77c0009cdae67
+PAGE: 2013 Formula One World Championship
+NODES: 5
+EDGES: 4
+STATUS: STRUCTURAL_CANDIDATE_UNVERIFIED
+CANDIDATE EDGE: 4
+CANDIDATE NODE: dev::5ea2d97dc9e77c0009cdae67::rev_585125306
+REASON: Sebastian Vettel -> Mario Balotelli
+
+---------------------------------------------------------------------------
+CASE: dev::5eb29886c9e77c0008d92c22
+PAGE: Cassius Marsh
+NODES: 5
+EDGES: 4
+STATUS: NO_AUTOMATIC_CANDIDATE
+
+---------------------------------------------------------------------------
+CASE: dev::5ede072fc9e77c00084d315b
+PAGE: Beignet
+NODES: 5
+EDGES: 4
+STATUS: NO_AUTOMATIC_CANDIDATE
+
+---------------------------------------------------------------------------
+CASE: dev::5eb29889c9e77c0008d94379
+PAGE: Bounty (chocolate bar)
+NODES: 5
+EDGES: 4
+STATUS: STRUCTURAL_CANDIDATE_UNVERIFIED
+CANDIDATE EDGE: 2
+CANDIDATE NODE: dev::5eb29889c9e77c0008d94379::rev_886211332
+REASON: A subsequent revision appears to restore previous text. Factual support is unverified.
+
+---------------------------------------------------------------------------
+CASE: test::5ee3932bc9e77c0008cca8d6
+PAGE: COVID-19 pandemic in New York (state)
+NODES: 5
+EDGES: 4
+STATUS: NO_AUTOMATIC_CANDIDATE

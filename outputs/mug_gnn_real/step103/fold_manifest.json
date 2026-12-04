@@ -1,0 +1,137 @@
+[
+  {
+    "fold": 1,
+    "train_cases": [
+      "dev::5ea2d97dc9e77c0009cdae67",
+      "dev::5eb29883c9e77c0008d92383",
+      "dev::5eb29885c9e77c0008d927bf",
+      "dev::5eb29889c9e77c0008d94379",
+      "dev::5ec5598ec9e77c000842c6d7",
+      "dev::5ece9463c9e77c0008467887",
+      "test::5ea2d97dc9e77c0009cdaa51",
+      "test::5ec7d50cc9e77c00084411c4"
+    ],
+    "test_cases": [
+      "dev::5ebbf32ac9e77c0009294e95",
+      "test::5ebbf32bc9e77c00092951e6"
+    ],
+    "train_conditions": [
+      "INFORMATIVE/CORRECT",
+      "INFORMATIVE/MISSING",
+      "UNINFORMATIVE/CORRECT",
+      "UNINFORMATIVE/MISSING"
+    ],
+    "held_out_conditions": [
+      "MISLEADING",
+      "CORRUPTED"
+    ]
+  },
+  {
+    "fold": 2,
+    "train_cases": [
+      "dev::5ea2d97dc9e77c0009cdae67",
+      "dev::5eb29883c9e77c0008d92383",
+      "dev::5eb29885c9e77c0008d927bf",
+      "dev::5eb29889c9e77c0008d94379",
+      "dev::5ebbf32ac9e77c0009294e95",
+      "dev::5ec5598ec9e77c000842c6d7",
+      "dev::5ece9463c9e77c0008467887",
+      "test::5ebbf32bc9e77c00092951e6"
+    ],
+    "test_cases": [
+      "test::5ea2d97dc9e77c0009cdaa51",
+      "test::5ec7d50cc9e77c00084411c4"
+    ],
+    "train_conditions": [
+      "INFORMATIVE/CORRECT",
+      "INFORMATIVE/MISSING",
+      "UNINFORMATIVE/CORRECT",
+      "UNINFORMATIVE/MISSING"
+    ],
+    "held_out_conditions": [
+      "MISLEADING",
+      "CORRUPTED"
+    ]
+  },
+  {
+    "fold": 3,
+    "train_cases": [
+      "dev::5eb29885c9e77c0008d927bf",
+      "dev::5eb29889c9e77c0008d94379",
+      "dev::5ebbf32ac9e77c0009294e95",
+      "dev::5ec5598ec9e77c000842c6d7",
+      "dev::5ece9463c9e77c0008467887",
+      "test::5ea2d97dc9e77c0009cdaa51",
+      "test::5ebbf32bc9e77c00092951e6",
+      "test::5ec7d50cc9e77c00084411c4"
+    ],
+    "test_cases": [
+      "dev::5ea2d97dc9e77c0009cdae67",
+      "dev::5eb29883c9e77c0008d92383"
+    ],
+    "train_conditions": [
+      "INFORMATIVE/CORRECT",
+      "INFORMATIVE/MISSING",
+      "UNINFORMATIVE/CORRECT",
+      "UNINFORMATIVE/MISSING"
+    ],
+    "held_out_conditions": [
+      "MISLEADING",
+      "CORRUPTED"
+    ]
+  },
+  {
+    "fold": 4,
+    "train_cases": [
+      "dev::5ea2d97dc9e77c0009cdae67",
+      "dev::5eb29883c9e77c0008d92383",
+      "dev::5eb29889c9e77c0008d94379",
+      "dev::5ebbf32ac9e77c0009294e95",
+      "dev::5ec5598ec9e77c000842c6d7",
+      "test::5ea2d97dc9e77c0009cdaa51",
+      "test::5ebbf32bc9e77c00092951e6",
+      "test::5ec7d50cc9e77c00084411c4"
+    ],
+    "test_cases": [
+      "dev::5eb29885c9e77c0008d927bf",
+      "dev::5ece9463c9e77c0008467887"
+    ],
+    "train_conditions": [
+      "INFORMATIVE/CORRECT",
+      "INFORMATIVE/MISSING",
+      "UNINFORMATIVE/CORRECT",
+      "UNINFORMATIVE/MISSING"
+    ],
+    "held_out_conditions": [
+      "MISLEADING",
+      "CORRUPTED"
+    ]
+  },
+  {
+    "fold": 5,
+    "train_cases": [
+      "dev::5ea2d97dc9e77c0009cdae67",
+      "dev::5eb29883c9e77c0008d92383",
+      "dev::5eb29885c9e77c0008d927bf",
+      "dev::5ebbf32ac9e77c0009294e95",
+      "dev::5ece9463c9e77c0008467887",
+      "test::5ea2d97dc9e77c0009cdaa51",
+      "test::5ebbf32bc9e77c00092951e6",
+      "test::5ec7d50cc9e77c00084411c4"
+    ],
+    "test_cases": [
+      "dev::5eb29889c9e77c0008d94379",
+      "dev::5ec5598ec9e77c000842c6d7"
+    ],
+    "train_conditions": [
+      "INFORMATIVE/CORRECT",
+      "INFORMATIVE/MISSING",
+      "UNINFORMATIVE/CORRECT",
+      "UNINFORMATIVE/MISSING"
+    ],
+    "held_out_conditions": [
+      "MISLEADING",
+      "CORRUPTED"
+    ]
+  }
+]

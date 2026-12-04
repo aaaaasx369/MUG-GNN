@@ -1,0 +1,16 @@
+{
+  "test_graphs": 55,
+  "hard_pairs": 55,
+  "high_similarity_pairs": 55,
+  "high_similarity_threshold": 0.6,
+  "high_similarity_fact_set_accuracy": 1.0,
+  "fact_vocabulary": [
+    "u_causal",
+    "u_demand",
+    "u_numeric",
+    "u_production",
+    "u_revenue",
+    "u_sales"
+  ],
+  "note": "Topic masking is not meaning-preserving. Contrastive labels are original V5 labels. Human-reviewed semantic challenge data must be validated separately."
+}

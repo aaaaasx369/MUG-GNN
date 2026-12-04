@@ -1,0 +1,11 @@
+{
+  "exit_code": 0,
+  "checks": {
+    "generated_cases": true,
+    "source_families": true,
+    "source_threads": true,
+    "events": true,
+    "gold_changing_counterfactual_pairs": true
+  },
+  "passed": true
+}

@@ -1,0 +1,11 @@
+domain,condition,n,exact,count_accuracy
+id_test,corrupted,450,0.5711111111111111,1.0
+id_test,informative,450,0.7266666666666667,1.0
+id_test,missing,450,0.6533333333333333,1.0
+id_test,uninformative,225,1.0,1.0
+multi_heldout,corrupted,720,0.4666666666666667,1.0
+multi_heldout,informative,720,0.6444444444444445,1.0
+multi_heldout,missing,720,0.55,1.0
+single_ood,corrupted,1650,0.39575757575757575,0.8981818181818182
+single_ood,informative,1650,0.5103030303030303,0.8909090909090909
+single_ood,missing,1650,0.44181818181818183,0.9036363636363637

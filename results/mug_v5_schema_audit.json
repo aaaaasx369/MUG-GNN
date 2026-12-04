@@ -1,0 +1,53 @@
+[
+  {
+    "path": "data/processed/benchmark_v5_val.json",
+    "size_bytes": 995370,
+    "schema": {
+      "type": "list",
+      "length": 75,
+      "item_keys": [
+        "graph_id",
+        "target",
+        "claims",
+        "true_edges",
+        "observed_edges",
+        "gold_target_fact_origins",
+        "benchmark_version"
+      ]
+    }
+  },
+  {
+    "path": "data/processed/benchmark_v5_test.json",
+    "size_bytes": 951024,
+    "schema": {
+      "type": "list",
+      "length": 75,
+      "item_keys": [
+        "graph_id",
+        "target",
+        "claims",
+        "true_edges",
+        "observed_edges",
+        "gold_target_fact_origins",
+        "benchmark_version"
+      ]
+    }
+  },
+  {
+    "path": "data/processed/benchmark_v5_train.json",
+    "size_bytes": 4508808,
+    "schema": {
+      "type": "list",
+      "length": 350,
+      "item_keys": [
+        "graph_id",
+        "target",
+        "claims",
+        "true_edges",
+        "observed_edges",
+        "gold_target_fact_origins",
+        "benchmark_version"
+      ]
+    }
+  }
+]

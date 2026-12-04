@@ -1,0 +1,17 @@
+{
+  "verified_real_gold": 0,
+  "synthetic_graphs": true,
+  "synthetic_witnesses": true,
+  "synthetic_edge_truth_labels": true,
+  "trained_neural_message_passing": true,
+  "original_frozen_mug_gnn_evaluated": false,
+  "train_attack": "ATTACK_A",
+  "heldout_attack": "ATTACK_B_UNSEEN",
+  "heldout_evidence": "FULL_SPOOF_UNSEEN",
+  "independent_case_splits": true,
+  "identical_observation_accuracy_ceiling": 0.3333333333333333,
+  "test_edge_reliability_auc": 0.6249995659722222,
+  "oracle_expert_bound_uses_test_labels": true,
+  "claims_not_encoded_semantically": true,
+  "architecture": "Independent neural experts + adaptive gradient balancing + reliability-supervised gate + two-round edge-weighted neural message passing"
+}

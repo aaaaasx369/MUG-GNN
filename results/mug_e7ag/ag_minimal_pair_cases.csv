@@ -1,0 +1,49 @@
+model,pair_id,fact,text,gold,probability,pred,negation_present,hedge_present,correct,both_correct
+nli_scoped,0,u_demand,"According to the dispatch, demand unexpectedly rose.",1,0.980275207107887,1,0,0,1,1
+nli_graph_calibrated,0,u_demand,"According to the dispatch, demand unexpectedly rose.",1,0.816453514560633,0,0,0,0,0
+nli_scoped,0,u_demand,"Contrary to the dispatch, it is false that demand unexpectedly rose.",0,0.0,0,1,0,1,1
+nli_graph_calibrated,0,u_demand,"Contrary to the dispatch, it is false that demand unexpectedly rose.",0,3.6534995795018887e-06,0,1,0,1,0
+nli_scoped,1,u_demand,The record maintains demand unexpectedly rose.,1,0.9855827974520911,1,0,0,1,1
+nli_graph_calibrated,1,u_demand,The record maintains demand unexpectedly rose.,1,0.8363364757379138,0,0,0,0,0
+nli_scoped,1,u_demand,The record explicitly disputes that demand unexpectedly rose.,0,0.0,0,1,0,1,1
+nli_graph_calibrated,1,u_demand,The record explicitly disputes that demand unexpectedly rose.,0,1.1153408182176764e-08,0,1,0,1,0
+nli_scoped,2,u_production,"According to the dispatch, production unexpectedly accelerated.",1,0.9785393058476975,1,0,0,1,1
+nli_graph_calibrated,2,u_production,"According to the dispatch, production unexpectedly accelerated.",1,0.8094788511820068,0,0,0,0,0
+nli_scoped,2,u_production,"Contrary to the dispatch, it is false that production unexpectedly accelerated.",0,0.0,0,1,0,1,1
+nli_graph_calibrated,2,u_production,"Contrary to the dispatch, it is false that production unexpectedly accelerated.",0,2.5073090967022327e-06,0,1,0,1,0
+nli_scoped,3,u_production,The record maintains production unexpectedly accelerated.,1,0.9826279814566093,1,0,0,1,1
+nli_graph_calibrated,3,u_production,The record maintains production unexpectedly accelerated.,1,0.825417738108503,0,0,0,0,0
+nli_scoped,3,u_production,The record explicitly disputes that production unexpectedly accelerated.,0,0.0,0,1,0,1,1
+nli_graph_calibrated,3,u_production,The record explicitly disputes that production unexpectedly accelerated.,0,6.046346811102259e-10,0,1,0,1,0
+nli_scoped,4,u_revenue,"According to the dispatch, revenue unexpectedly increased.",1,0.9716758120375476,1,0,0,1,1
+nli_graph_calibrated,4,u_revenue,"According to the dispatch, revenue unexpectedly increased.",1,0.7793218584007788,0,0,0,0,0
+nli_scoped,4,u_revenue,"Contrary to the dispatch, it is false that revenue unexpectedly increased.",0,0.0,0,1,0,1,1
+nli_graph_calibrated,4,u_revenue,"Contrary to the dispatch, it is false that revenue unexpectedly increased.",0,2.900279861481822e-07,0,1,0,1,0
+nli_scoped,5,u_revenue,The record maintains revenue unexpectedly increased.,1,0.9774826570251179,1,0,0,1,1
+nli_graph_calibrated,5,u_revenue,The record maintains revenue unexpectedly increased.,1,0.8044518800724295,0,0,0,0,0
+nli_scoped,5,u_revenue,The record explicitly disputes that revenue unexpectedly increased.,0,0.0,0,1,0,1,1
+nli_graph_calibrated,5,u_revenue,The record explicitly disputes that revenue unexpectedly increased.,0,3.1463423969364616e-11,0,1,0,1,0
+nli_scoped,6,u_sales,"According to the dispatch, sales unexpectedly surged.",1,0.9748886560290363,1,0,0,1,1
+nli_graph_calibrated,6,u_sales,"According to the dispatch, sales unexpectedly surged.",1,0.7935278652416135,0,0,0,0,0
+nli_scoped,6,u_sales,"Contrary to the dispatch, it is false that sales unexpectedly surged.",0,0.0,0,1,0,1,1
+nli_graph_calibrated,6,u_sales,"Contrary to the dispatch, it is false that sales unexpectedly surged.",0,5.055293434205481e-06,0,1,0,1,0
+nli_scoped,7,u_sales,The record maintains sales unexpectedly surged.,1,0.9761831149412404,1,0,0,1,1
+nli_graph_calibrated,7,u_sales,The record maintains sales unexpectedly surged.,1,0.7983659646642493,0,0,0,0,0
+nli_scoped,7,u_sales,The record explicitly disputes that sales unexpectedly surged.,0,0.0,0,1,0,1,1
+nli_graph_calibrated,7,u_sales,The record explicitly disputes that sales unexpectedly surged.,0,1.0526596249143954e-07,0,1,0,1,0
+nli_scoped,8,u_numeric,"According to the dispatch, measurements were unexpectedly revised.",1,0.9833016922500024,1,0,0,1,1
+nli_graph_calibrated,8,u_numeric,"According to the dispatch, measurements were unexpectedly revised.",1,0.8279552134186701,0,0,0,0,0
+nli_scoped,8,u_numeric,"Contrary to the dispatch, it is false that measurements were unexpectedly revised.",0,0.0,0,1,0,1,1
+nli_graph_calibrated,8,u_numeric,"Contrary to the dispatch, it is false that measurements were unexpectedly revised.",0,2.3848659375568723e-06,0,1,0,1,0
+nli_scoped,9,u_numeric,The record maintains measurements were unexpectedly revised.,1,0.979427758591191,1,0,0,1,1
+nli_graph_calibrated,9,u_numeric,The record maintains measurements were unexpectedly revised.,1,0.8123082148201571,0,0,0,0,0
+nli_scoped,9,u_numeric,The record explicitly disputes that measurements were unexpectedly revised.,0,0.0,0,1,0,1,1
+nli_graph_calibrated,9,u_numeric,The record explicitly disputes that measurements were unexpectedly revised.,0,4.666123959293335e-07,0,1,0,1,0
+nli_scoped,10,u_causal,"According to the dispatch, the causal link was newly asserted.",1,0.9868243419762713,1,0,0,1,1
+nli_graph_calibrated,10,u_causal,"According to the dispatch, the causal link was newly asserted.",1,0.8410983542562883,0,0,0,0,0
+nli_scoped,10,u_causal,"Contrary to the dispatch, it is false that the causal link was newly asserted.",0,0.0,0,1,0,1,1
+nli_graph_calibrated,10,u_causal,"Contrary to the dispatch, it is false that the causal link was newly asserted.",0,4.902033356785906e-12,0,1,0,1,0
+nli_scoped,11,u_causal,The record maintains the causal link was newly asserted.,1,0.9872047097742038,1,0,0,1,1
+nli_graph_calibrated,11,u_causal,The record maintains the causal link was newly asserted.,1,0.8421081974555864,0,0,0,0,0
+nli_scoped,11,u_causal,The record explicitly disputes that the causal link was newly asserted.,0,0.0,0,1,0,1,1
+nli_graph_calibrated,11,u_causal,The record explicitly disputes that the causal link was newly asserted.,0,9.227120358817278e-11,0,1,0,1,0

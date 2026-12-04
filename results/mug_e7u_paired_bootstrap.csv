@@ -1,0 +1,7 @@
+comparison,metric,delta,ci95_low,ci95_high,graphs,bootstrap_reps
+augmented_minus_observed,all_exact,-0.026666666666666665,-0.08000000000000002,0.020066666666666302,75,1500
+augmented_minus_observed,nonempty_exact,-0.027586206896551717,-0.09655172413793103,0.03282258064516114,75,1500
+augmented_minus_observed,multi_exact,0.005555555555555555,0.0,0.018604651162790697,75,1500
+temporal_minus_observed,all_exact,-0.032,-0.088,0.01333333333333334,75,1500
+temporal_minus_observed,nonempty_exact,-0.03448275862068965,-0.10392692307692308,0.02413793103448277,75,1500
+temporal_minus_observed,multi_exact,0.0,0.0,0.0,75,1500

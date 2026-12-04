@@ -1,0 +1,13 @@
+seed,mode,alpha,epsilon,edge_t,candidate_policy,count_policy
+11,temporal,0.0,0.1,0.85,all_temporal,frozen_AG_test_predictions
+11,soft_path,0.0,0.1,0.85,all_temporal,frozen_AG_test_predictions
+11,degree_norm,0.0,0.1,0.85,all_temporal,frozen_AG_test_predictions
+11,corrupted_path,0.0,0.1,0.85,all_temporal,frozen_AG_test_predictions
+22,temporal,0.0,0.1,0.85,all_temporal,frozen_AG_test_predictions
+22,soft_path,0.0,0.1,0.85,all_temporal,frozen_AG_test_predictions
+22,degree_norm,0.0,0.1,0.85,all_temporal,frozen_AG_test_predictions
+22,corrupted_path,0.0,0.1,0.85,all_temporal,frozen_AG_test_predictions
+33,temporal,0.0,0.1,0.85,all_temporal,frozen_AG_test_predictions
+33,soft_path,0.0,0.1,0.85,all_temporal,frozen_AG_test_predictions
+33,degree_norm,0.0,0.1,0.85,all_temporal,frozen_AG_test_predictions
+33,corrupted_path,0.0,0.1,0.85,all_temporal,frozen_AG_test_predictions

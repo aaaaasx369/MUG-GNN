@@ -1,0 +1,4 @@
+﻿case_id,event,target_tweet_id,root_id,target_is_non_root,total_real_nodes,total_real_reply_edges,earlier_or_tied_nodes,prior_nodes_on_ancestor_path,other_branch_nodes_to_check,target_time_utc,gold
+GW_AUTOPILOT,germanwings-crash,581075660690575360,580325090367315968,True,43,42,35,14,20,2015-03-26T12:50:08Z,UNKNOWN
+SYDNEY_EMPLOYEES,sydneysiege,544311985999867905,544309275141885952,True,33,32,16,2,13,2014-12-15T02:04:24Z,UNKNOWN
+FERGUSON_BELMAR,ferguson,500405555282726912,500307001629745152,True,89,88,76,20,55,2014-08-15T22:15:56Z,UNKNOWN

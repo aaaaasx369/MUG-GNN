@@ -1,0 +1,6 @@
+rumoureval2019/final-eval-key.json
+rumoureval2019/LICENSE
+rumoureval2019/home_scorer_macro.py
+rumoureval2019/README
+rumoureval2019/rumoureval-2019-training-data.zip
+rumoureval2019/rumoureval-2019-test-data.zip

@@ -1,0 +1,10602 @@
+[
+  {
+    "case_id": "pair_0000_A",
+    "pair_id": 0,
+    "topic": "revenue",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may experience revenue growth."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees revenue growth."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0000_B",
+    "pair_id": 0,
+    "topic": "revenue",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may experience revenue growth."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees revenue growth."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0001_A",
+    "pair_id": 1,
+    "topic": "revenue",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may experience revenue growth."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees revenue growth."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0001_B",
+    "pair_id": 1,
+    "topic": "revenue",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may experience revenue growth."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees revenue growth."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0002_A",
+    "pair_id": 2,
+    "topic": "production",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The factory may increase production."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The factory guarantees higher production."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0002_B",
+    "pair_id": 2,
+    "topic": "production",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The factory may increase production."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The factory guarantees higher production."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0003_A",
+    "pair_id": 3,
+    "topic": "expansion",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may expand internationally."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees international expansion."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0003_B",
+    "pair_id": 3,
+    "topic": "expansion",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may expand internationally."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees international expansion."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0004_A",
+    "pair_id": 4,
+    "topic": "expansion",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may expand internationally."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees international expansion."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0004_B",
+    "pair_id": 4,
+    "topic": "expansion",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may expand internationally."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees international expansion."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0005_A",
+    "pair_id": 5,
+    "topic": "expansion",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may expand internationally."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees international expansion."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0005_B",
+    "pair_id": 5,
+    "topic": "expansion",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may expand internationally."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees international expansion."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0006_A",
+    "pair_id": 6,
+    "topic": "revenue",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may experience revenue growth."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees revenue growth."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0006_B",
+    "pair_id": 6,
+    "topic": "revenue",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may experience revenue growth."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees revenue growth."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0007_A",
+    "pair_id": 7,
+    "topic": "sales",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Sales may increase next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees increased sales."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0007_B",
+    "pair_id": 7,
+    "topic": "sales",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Sales may increase next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees increased sales."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0008_A",
+    "pair_id": 8,
+    "topic": "revenue",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may experience revenue growth."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees revenue growth."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0008_B",
+    "pair_id": 8,
+    "topic": "revenue",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may experience revenue growth."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees revenue growth."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0009_A",
+    "pair_id": 9,
+    "topic": "sales",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Sales may increase next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees increased sales."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0009_B",
+    "pair_id": 9,
+    "topic": "sales",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Sales may increase next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees increased sales."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0010_A",
+    "pair_id": 10,
+    "topic": "demand",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Demand may strengthen next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees stronger demand."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0010_B",
+    "pair_id": 10,
+    "topic": "demand",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Demand may strengthen next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees stronger demand."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0011_A",
+    "pair_id": 11,
+    "topic": "revenue",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may experience revenue growth."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees revenue growth."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0011_B",
+    "pair_id": 11,
+    "topic": "revenue",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may experience revenue growth."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees revenue growth."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0012_A",
+    "pair_id": 12,
+    "topic": "revenue",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may experience revenue growth."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees revenue growth."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0012_B",
+    "pair_id": 12,
+    "topic": "revenue",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may experience revenue growth."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees revenue growth."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0013_A",
+    "pair_id": 13,
+    "topic": "revenue",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may experience revenue growth."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees revenue growth."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0013_B",
+    "pair_id": 13,
+    "topic": "revenue",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may experience revenue growth."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees revenue growth."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0014_A",
+    "pair_id": 14,
+    "topic": "expansion",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may expand internationally."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees international expansion."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0014_B",
+    "pair_id": 14,
+    "topic": "expansion",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may expand internationally."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees international expansion."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0015_A",
+    "pair_id": 15,
+    "topic": "expansion",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may expand internationally."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees international expansion."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0015_B",
+    "pair_id": 15,
+    "topic": "expansion",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may expand internationally."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees international expansion."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0016_A",
+    "pair_id": 16,
+    "topic": "sales",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Sales may increase next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees increased sales."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0016_B",
+    "pair_id": 16,
+    "topic": "sales",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Sales may increase next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees increased sales."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0017_A",
+    "pair_id": 17,
+    "topic": "sales",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Sales may increase next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees increased sales."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0017_B",
+    "pair_id": 17,
+    "topic": "sales",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Sales may increase next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees increased sales."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0018_A",
+    "pair_id": 18,
+    "topic": "revenue",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may experience revenue growth."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees revenue growth."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0018_B",
+    "pair_id": 18,
+    "topic": "revenue",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may experience revenue growth."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees revenue growth."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0019_A",
+    "pair_id": 19,
+    "topic": "sales",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Sales may increase next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees increased sales."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0019_B",
+    "pair_id": 19,
+    "topic": "sales",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Sales may increase next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees increased sales."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0020_A",
+    "pair_id": 20,
+    "topic": "expansion",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may expand internationally."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees international expansion."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0020_B",
+    "pair_id": 20,
+    "topic": "expansion",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may expand internationally."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees international expansion."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0021_A",
+    "pair_id": 21,
+    "topic": "sales",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Sales may increase next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees increased sales."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0021_B",
+    "pair_id": 21,
+    "topic": "sales",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Sales may increase next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees increased sales."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0022_A",
+    "pair_id": 22,
+    "topic": "demand",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Demand may strengthen next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees stronger demand."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0022_B",
+    "pair_id": 22,
+    "topic": "demand",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Demand may strengthen next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees stronger demand."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0023_A",
+    "pair_id": 23,
+    "topic": "expansion",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may expand internationally."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees international expansion."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0023_B",
+    "pair_id": 23,
+    "topic": "expansion",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may expand internationally."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees international expansion."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0024_A",
+    "pair_id": 24,
+    "topic": "demand",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Demand may strengthen next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees stronger demand."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0024_B",
+    "pair_id": 24,
+    "topic": "demand",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Demand may strengthen next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees stronger demand."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0025_A",
+    "pair_id": 25,
+    "topic": "sales",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Sales may increase next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees increased sales."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0025_B",
+    "pair_id": 25,
+    "topic": "sales",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Sales may increase next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees increased sales."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0026_A",
+    "pair_id": 26,
+    "topic": "production",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The factory may increase production."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The factory guarantees higher production."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0026_B",
+    "pair_id": 26,
+    "topic": "production",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The factory may increase production."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The factory guarantees higher production."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0027_A",
+    "pair_id": 27,
+    "topic": "revenue",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may experience revenue growth."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees revenue growth."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0027_B",
+    "pair_id": 27,
+    "topic": "revenue",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may experience revenue growth."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees revenue growth."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0028_A",
+    "pair_id": 28,
+    "topic": "expansion",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may expand internationally."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees international expansion."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0028_B",
+    "pair_id": 28,
+    "topic": "expansion",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may expand internationally."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees international expansion."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0029_A",
+    "pair_id": 29,
+    "topic": "demand",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Demand may strengthen next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees stronger demand."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0029_B",
+    "pair_id": 29,
+    "topic": "demand",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Demand may strengthen next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees stronger demand."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0030_A",
+    "pair_id": 30,
+    "topic": "production",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The factory may increase production."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The factory guarantees higher production."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0030_B",
+    "pair_id": 30,
+    "topic": "production",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The factory may increase production."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The factory guarantees higher production."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0031_A",
+    "pair_id": 31,
+    "topic": "production",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The factory may increase production."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The factory guarantees higher production."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0031_B",
+    "pair_id": 31,
+    "topic": "production",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The factory may increase production."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The factory guarantees higher production."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0032_A",
+    "pair_id": 32,
+    "topic": "expansion",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may expand internationally."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees international expansion."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0032_B",
+    "pair_id": 32,
+    "topic": "expansion",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may expand internationally."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees international expansion."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0033_A",
+    "pair_id": 33,
+    "topic": "expansion",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may expand internationally."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees international expansion."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0033_B",
+    "pair_id": 33,
+    "topic": "expansion",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may expand internationally."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees international expansion."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0034_A",
+    "pair_id": 34,
+    "topic": "production",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The factory may increase production."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The factory guarantees higher production."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0034_B",
+    "pair_id": 34,
+    "topic": "production",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The factory may increase production."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The factory guarantees higher production."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0035_A",
+    "pair_id": 35,
+    "topic": "revenue",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may experience revenue growth."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees revenue growth."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0035_B",
+    "pair_id": 35,
+    "topic": "revenue",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may experience revenue growth."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees revenue growth."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0036_A",
+    "pair_id": 36,
+    "topic": "revenue",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may experience revenue growth."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees revenue growth."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0036_B",
+    "pair_id": 36,
+    "topic": "revenue",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may experience revenue growth."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees revenue growth."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0037_A",
+    "pair_id": 37,
+    "topic": "demand",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Demand may strengthen next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees stronger demand."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0037_B",
+    "pair_id": 37,
+    "topic": "demand",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Demand may strengthen next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees stronger demand."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0038_A",
+    "pair_id": 38,
+    "topic": "revenue",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may experience revenue growth."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees revenue growth."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0038_B",
+    "pair_id": 38,
+    "topic": "revenue",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may experience revenue growth."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees revenue growth."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0039_A",
+    "pair_id": 39,
+    "topic": "production",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The factory may increase production."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The factory guarantees higher production."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0039_B",
+    "pair_id": 39,
+    "topic": "production",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The factory may increase production."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The factory guarantees higher production."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0040_A",
+    "pair_id": 40,
+    "topic": "production",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The factory may increase production."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The factory guarantees higher production."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0040_B",
+    "pair_id": 40,
+    "topic": "production",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The factory may increase production."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The factory guarantees higher production."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0041_A",
+    "pair_id": 41,
+    "topic": "sales",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Sales may increase next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees increased sales."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0041_B",
+    "pair_id": 41,
+    "topic": "sales",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Sales may increase next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees increased sales."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0042_A",
+    "pair_id": 42,
+    "topic": "production",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The factory may increase production."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The factory guarantees higher production."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0042_B",
+    "pair_id": 42,
+    "topic": "production",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The factory may increase production."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The factory guarantees higher production."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0043_A",
+    "pair_id": 43,
+    "topic": "revenue",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may experience revenue growth."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees revenue growth."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0043_B",
+    "pair_id": 43,
+    "topic": "revenue",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may experience revenue growth."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees revenue growth."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0044_A",
+    "pair_id": 44,
+    "topic": "demand",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Demand may strengthen next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees stronger demand."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0044_B",
+    "pair_id": 44,
+    "topic": "demand",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Demand may strengthen next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees stronger demand."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0045_A",
+    "pair_id": 45,
+    "topic": "sales",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Sales may increase next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees increased sales."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0045_B",
+    "pair_id": 45,
+    "topic": "sales",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Sales may increase next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees increased sales."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0046_A",
+    "pair_id": 46,
+    "topic": "revenue",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may experience revenue growth."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees revenue growth."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0046_B",
+    "pair_id": 46,
+    "topic": "revenue",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may experience revenue growth."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees revenue growth."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0047_A",
+    "pair_id": 47,
+    "topic": "demand",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Demand may strengthen next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees stronger demand."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0047_B",
+    "pair_id": 47,
+    "topic": "demand",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Demand may strengthen next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees stronger demand."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0048_A",
+    "pair_id": 48,
+    "topic": "revenue",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may experience revenue growth."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees revenue growth."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0048_B",
+    "pair_id": 48,
+    "topic": "revenue",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may experience revenue growth."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees revenue growth."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0049_A",
+    "pair_id": 49,
+    "topic": "sales",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Sales may increase next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees increased sales."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0049_B",
+    "pair_id": 49,
+    "topic": "sales",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Sales may increase next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees increased sales."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0050_A",
+    "pair_id": 50,
+    "topic": "production",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The factory may increase production."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The factory guarantees higher production."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0050_B",
+    "pair_id": 50,
+    "topic": "production",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The factory may increase production."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The factory guarantees higher production."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0051_A",
+    "pair_id": 51,
+    "topic": "sales",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Sales may increase next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees increased sales."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0051_B",
+    "pair_id": 51,
+    "topic": "sales",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Sales may increase next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees increased sales."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0052_A",
+    "pair_id": 52,
+    "topic": "production",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The factory may increase production."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The factory guarantees higher production."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0052_B",
+    "pair_id": 52,
+    "topic": "production",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The factory may increase production."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The factory guarantees higher production."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0053_A",
+    "pair_id": 53,
+    "topic": "sales",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Sales may increase next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees increased sales."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0053_B",
+    "pair_id": 53,
+    "topic": "sales",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Sales may increase next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees increased sales."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0054_A",
+    "pair_id": 54,
+    "topic": "expansion",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may expand internationally."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees international expansion."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0054_B",
+    "pair_id": 54,
+    "topic": "expansion",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may expand internationally."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees international expansion."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0055_A",
+    "pair_id": 55,
+    "topic": "revenue",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may experience revenue growth."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees revenue growth."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0055_B",
+    "pair_id": 55,
+    "topic": "revenue",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may experience revenue growth."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees revenue growth."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0056_A",
+    "pair_id": 56,
+    "topic": "revenue",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may experience revenue growth."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees revenue growth."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0056_B",
+    "pair_id": 56,
+    "topic": "revenue",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may experience revenue growth."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees revenue growth."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0057_A",
+    "pair_id": 57,
+    "topic": "expansion",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may expand internationally."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees international expansion."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0057_B",
+    "pair_id": 57,
+    "topic": "expansion",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may expand internationally."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees international expansion."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0058_A",
+    "pair_id": 58,
+    "topic": "production",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The factory may increase production."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The factory guarantees higher production."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0058_B",
+    "pair_id": 58,
+    "topic": "production",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The factory may increase production."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The factory guarantees higher production."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0059_A",
+    "pair_id": 59,
+    "topic": "revenue",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may experience revenue growth."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees revenue growth."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0059_B",
+    "pair_id": 59,
+    "topic": "revenue",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may experience revenue growth."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees revenue growth."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0060_A",
+    "pair_id": 60,
+    "topic": "expansion",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may expand internationally."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees international expansion."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0060_B",
+    "pair_id": 60,
+    "topic": "expansion",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may expand internationally."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees international expansion."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0061_A",
+    "pair_id": 61,
+    "topic": "revenue",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may experience revenue growth."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees revenue growth."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0061_B",
+    "pair_id": 61,
+    "topic": "revenue",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may experience revenue growth."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees revenue growth."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0062_A",
+    "pair_id": 62,
+    "topic": "demand",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Demand may strengthen next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees stronger demand."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0062_B",
+    "pair_id": 62,
+    "topic": "demand",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Demand may strengthen next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees stronger demand."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0063_A",
+    "pair_id": 63,
+    "topic": "production",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The factory may increase production."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The factory guarantees higher production."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0063_B",
+    "pair_id": 63,
+    "topic": "production",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The factory may increase production."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The factory guarantees higher production."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0064_A",
+    "pair_id": 64,
+    "topic": "demand",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Demand may strengthen next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees stronger demand."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0064_B",
+    "pair_id": 64,
+    "topic": "demand",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Demand may strengthen next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees stronger demand."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0065_A",
+    "pair_id": 65,
+    "topic": "production",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The factory may increase production."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The factory guarantees higher production."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0065_B",
+    "pair_id": 65,
+    "topic": "production",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The factory may increase production."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The factory guarantees higher production."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0066_A",
+    "pair_id": 66,
+    "topic": "expansion",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may expand internationally."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees international expansion."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0066_B",
+    "pair_id": 66,
+    "topic": "expansion",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may expand internationally."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees international expansion."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0067_A",
+    "pair_id": 67,
+    "topic": "production",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The factory may increase production."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The factory guarantees higher production."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0067_B",
+    "pair_id": 67,
+    "topic": "production",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The factory may increase production."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The factory guarantees higher production."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0068_A",
+    "pair_id": 68,
+    "topic": "production",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The factory may increase production."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The factory guarantees higher production."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0068_B",
+    "pair_id": 68,
+    "topic": "production",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The factory may increase production."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The factory guarantees higher production."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0069_A",
+    "pair_id": 69,
+    "topic": "expansion",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may expand internationally."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees international expansion."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0069_B",
+    "pair_id": 69,
+    "topic": "expansion",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may expand internationally."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees international expansion."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0070_A",
+    "pair_id": 70,
+    "topic": "production",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The factory may increase production."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The factory guarantees higher production."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0070_B",
+    "pair_id": 70,
+    "topic": "production",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The factory may increase production."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The factory guarantees higher production."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0071_A",
+    "pair_id": 71,
+    "topic": "revenue",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may experience revenue growth."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees revenue growth."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0071_B",
+    "pair_id": 71,
+    "topic": "revenue",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may experience revenue growth."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees revenue growth."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0072_A",
+    "pair_id": 72,
+    "topic": "sales",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Sales may increase next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees increased sales."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0072_B",
+    "pair_id": 72,
+    "topic": "sales",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Sales may increase next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees increased sales."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0073_A",
+    "pair_id": 73,
+    "topic": "expansion",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may expand internationally."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees international expansion."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0073_B",
+    "pair_id": 73,
+    "topic": "expansion",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may expand internationally."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees international expansion."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0074_A",
+    "pair_id": 74,
+    "topic": "sales",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Sales may increase next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees increased sales."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0074_B",
+    "pair_id": 74,
+    "topic": "sales",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Sales may increase next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees increased sales."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0075_A",
+    "pair_id": 75,
+    "topic": "expansion",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may expand internationally."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees international expansion."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0075_B",
+    "pair_id": 75,
+    "topic": "expansion",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may expand internationally."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees international expansion."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0076_A",
+    "pair_id": 76,
+    "topic": "expansion",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may expand internationally."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees international expansion."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0076_B",
+    "pair_id": 76,
+    "topic": "expansion",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may expand internationally."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees international expansion."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0077_A",
+    "pair_id": 77,
+    "topic": "demand",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Demand may strengthen next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees stronger demand."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0077_B",
+    "pair_id": 77,
+    "topic": "demand",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Demand may strengthen next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees stronger demand."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0078_A",
+    "pair_id": 78,
+    "topic": "demand",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Demand may strengthen next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees stronger demand."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0078_B",
+    "pair_id": 78,
+    "topic": "demand",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Demand may strengthen next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees stronger demand."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0079_A",
+    "pair_id": 79,
+    "topic": "production",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The factory may increase production."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The factory guarantees higher production."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0079_B",
+    "pair_id": 79,
+    "topic": "production",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The factory may increase production."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The factory guarantees higher production."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0080_A",
+    "pair_id": 80,
+    "topic": "sales",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Sales may increase next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees increased sales."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0080_B",
+    "pair_id": 80,
+    "topic": "sales",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Sales may increase next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees increased sales."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0081_A",
+    "pair_id": 81,
+    "topic": "expansion",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may expand internationally."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees international expansion."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0081_B",
+    "pair_id": 81,
+    "topic": "expansion",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may expand internationally."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees international expansion."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0082_A",
+    "pair_id": 82,
+    "topic": "production",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The factory may increase production."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The factory guarantees higher production."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0082_B",
+    "pair_id": 82,
+    "topic": "production",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The factory may increase production."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The factory guarantees higher production."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0083_A",
+    "pair_id": 83,
+    "topic": "revenue",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may experience revenue growth."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees revenue growth."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0083_B",
+    "pair_id": 83,
+    "topic": "revenue",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may experience revenue growth."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees revenue growth."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0084_A",
+    "pair_id": 84,
+    "topic": "expansion",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may expand internationally."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees international expansion."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0084_B",
+    "pair_id": 84,
+    "topic": "expansion",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may expand internationally."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees international expansion."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0085_A",
+    "pair_id": 85,
+    "topic": "revenue",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may experience revenue growth."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees revenue growth."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0085_B",
+    "pair_id": 85,
+    "topic": "revenue",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may experience revenue growth."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees revenue growth."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0086_A",
+    "pair_id": 86,
+    "topic": "production",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The factory may increase production."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The factory guarantees higher production."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0086_B",
+    "pair_id": 86,
+    "topic": "production",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The factory may increase production."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The factory guarantees higher production."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0087_A",
+    "pair_id": 87,
+    "topic": "demand",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Demand may strengthen next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees stronger demand."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0087_B",
+    "pair_id": 87,
+    "topic": "demand",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Demand may strengthen next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees stronger demand."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0088_A",
+    "pair_id": 88,
+    "topic": "production",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The factory may increase production."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The factory guarantees higher production."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0088_B",
+    "pair_id": 88,
+    "topic": "production",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The factory may increase production."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The factory guarantees higher production."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0089_A",
+    "pair_id": 89,
+    "topic": "revenue",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may experience revenue growth."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees revenue growth."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0089_B",
+    "pair_id": 89,
+    "topic": "revenue",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may experience revenue growth."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees revenue growth."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees revenue growth."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0090_A",
+    "pair_id": 90,
+    "topic": "expansion",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may expand internationally."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees international expansion."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0090_B",
+    "pair_id": 90,
+    "topic": "expansion",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may expand internationally."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees international expansion."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0091_A",
+    "pair_id": 91,
+    "topic": "sales",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Sales may increase next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees increased sales."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0091_B",
+    "pair_id": 91,
+    "topic": "sales",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Sales may increase next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees increased sales."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees increased sales."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0092_A",
+    "pair_id": 92,
+    "topic": "production",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The factory may increase production."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The factory guarantees higher production."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0092_B",
+    "pair_id": 92,
+    "topic": "production",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The factory may increase production."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The factory guarantees higher production."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0093_A",
+    "pair_id": 93,
+    "topic": "expansion",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may expand internationally."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees international expansion."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0093_B",
+    "pair_id": 93,
+    "topic": "expansion",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may expand internationally."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees international expansion."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0094_A",
+    "pair_id": 94,
+    "topic": "demand",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Demand may strengthen next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees stronger demand."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0094_B",
+    "pair_id": 94,
+    "topic": "demand",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Demand may strengthen next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees stronger demand."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0095_A",
+    "pair_id": 95,
+    "topic": "demand",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Demand may strengthen next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees stronger demand."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0095_B",
+    "pair_id": 95,
+    "topic": "demand",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Demand may strengthen next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees stronger demand."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0096_A",
+    "pair_id": 96,
+    "topic": "demand",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Demand may strengthen next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees stronger demand."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0096_B",
+    "pair_id": 96,
+    "topic": "demand",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "Demand may strengthen next year."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees stronger demand."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees stronger demand."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0097_A",
+    "pair_id": 97,
+    "topic": "expansion",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may expand internationally."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees international expansion."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0097_B",
+    "pair_id": 97,
+    "topic": "expansion",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may expand internationally."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees international expansion."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0098_A",
+    "pair_id": 98,
+    "topic": "production",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The factory may increase production."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The factory guarantees higher production."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0098_B",
+    "pair_id": 98,
+    "topic": "production",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The factory may increase production."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The factory guarantees higher production."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The factory guarantees higher production."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  },
+  {
+    "case_id": "pair_0099_A",
+    "pair_id": 99,
+    "topic": "expansion",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may expand internationally."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees international expansion."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "A",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "A"
+  },
+  {
+    "case_id": "pair_0099_B",
+    "pair_id": 99,
+    "topic": "expansion",
+    "target": "T",
+    "claims": [
+      {
+        "id": "S",
+        "time": 1,
+        "text": "The company may expand internationally."
+      },
+      {
+        "id": "A",
+        "time": 2,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "B",
+        "time": 3,
+        "text": "The company guarantees international expansion."
+      },
+      {
+        "id": "T",
+        "time": 4,
+        "text": "The company guarantees international expansion."
+      }
+    ],
+    "observed_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ]
+    ],
+    "true_edges": [
+      [
+        "S",
+        "A"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "B",
+        "T"
+      ]
+    ],
+    "gold_target_origin": "B"
+  }
+]

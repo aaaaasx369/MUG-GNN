@@ -1,0 +1,40 @@
+{
+  "source": "https://ndownloader.figshare.com/files/16188500",
+  "archive": "outputs/mug_gnn_real/step143/rumoureval2019.tar.bz2",
+  "archive_file_count": 6,
+  "categories": {
+    "LABEL_OR_KEY": 1,
+    "OTHER": 5
+  },
+  "structure_file_count": 0,
+  "label_key_file_count": 1,
+  "source_file_count": 0,
+  "reply_file_count": 0,
+  "sample_schemas": [
+    {
+      "path": "rumoureval2019/final-eval-key.json",
+      "category": "LABEL_OR_KEY",
+      "read_status": "OK",
+      "schema": {
+        "type": "dict",
+        "keys": [
+          "subtaskaenglish",
+          "subtaskbenglish",
+          "subtaskbdanish",
+          "subtaskbrussian"
+        ],
+        "key_count": 4,
+        "subtaskaenglish": "{\"443938194715713536\": \"support\", \"774165935041093633\": \"support\", \"784071228248109057\": \"support\", \"784118929799073793\": \"support\", \"784216706080178176\": \"support\", \"784316107645603840\": \"support\", \"828933929080086528\": \"support\", \"830469481621241857\": \"support\", \"852844529778601985\": \"support\", \"8...",
+        "subtaskbenglish": "{\"443938194715713536\": \"true\", \"774165935041093633\": \"true\", \"784071228248109057\": \"true\", \"784118929799073793\": \"true\", \"784216706080178176\": \"true\", \"784316107645603840\": \"true\", \"828933929080086528\": \"false\", \"830469481621241857\": \"false\", \"852844529778601985\": \"false\", \"872300483272114177\": \"tru..."
+      }
+    }
+  ],
+  "gold_status": "NOT_YET_BUILT",
+  "audit_limitations": [
+    "Filenames do not prove graph validity.",
+    "Stance keys must be joined to actual nodes.",
+    "Time fields need validation.",
+    "Earliest label must not be inferred by position.",
+    "No future node information can enter a point-in-time prediction."
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "moved_files": 28,
+  "moved_mib": 402.912,
+  "original_research_modified": false,
+  "summary": {
+    "repository": {
+      "files": 904,
+      "size_mb": 222.63
+    },
+    "assets": {
+      "files": 3186,
+      "size_mb": 3358.53
+    },
+    "history": {
+      "files": 0,
+      "size_mb": 0.0
+    },
+    "excluded": {
+      "files": 223,
+      "size_mb": 929.619
+    }
+  },
+  "moved_paths": [
+    "results/trove_e7i_graph_pairs_test.csv",
+    "results/mug_e7ax/ax_origin_predictions.csv",
+    "results/mug_e7bc/bc_paired.csv",
+    "results/mug_mixed_final/necessity_raw.csv",
+    "results/mug_mixed_final/predictions.csv",
+    "results/mug_e7az/az_predictions.csv",
+    "results/mug_e7au_av_aw/au_edge_predictions.csv",
+    "results/mug_e7ai/ai_fact_cases.csv",
+    "results/mug_e7as/as_edge_predictions.csv",
+    "results/mug_e7ba/ba_counterfactual.csv",
+    "results/mug_e7ba/ba_predictions.csv",
+    "results/mug_final/final_necessity.csv",
+    "results/mug_final/final_paired.csv",
+    "results/mug_final/final_predictions.csv",
+    "results/mug_e7bb/bb_counterfactual.csv",
+    "results/mug_e7bb/bb_predictions.csv",
+    "outputs/mug_gnn_real/step115/predictions.csv",
+    "outputs/mug_gnn_real/step101/controlled_model_inputs.jsonl",
+    "outputs/mug_gnn_real/step101/predictions.jsonl",
+    "outputs/mug_gnn_real/step101/scored_predictions.jsonl",
+    "outputs/mug_gnn_real/step116/predictions.csv",
+    "outputs/mug_gnn_real/step108/predictions.csv",
+    "outputs/mug_gnn_real/step107/predictions.csv",
+    "outputs/mug_gnn_real/step109a/predictions.csv",
+    "outputs/mug_gnn_real/step105/predictions.csv",
+    "outputs/mug_gnn_real/step99/candidate_edges.jsonl",
+    "outputs/mug_gnn_real/step99/case_records.jsonl",
+    "outputs/mug_gnn_real/step99/origin_candidates.jsonl"
+  ]
+}

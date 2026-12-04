@@ -1,0 +1,13 @@
+{
+  "simulation_only": true,
+  "verified_unsupported_origin_gold": 0,
+  "verified_propagation_dag": 0,
+  "real_claim_text_used_for_truth": false,
+  "gold_mechanism": "Synthetic downstream witness flag identifies its candidate branch in the clean observed graph.",
+  "candidate_degree_matched": true,
+  "candidate_text_time_identical": true,
+  "attack_modes_unseen_at_training": true,
+  "independent_evidence_is_synthetic": true,
+  "uses_neural_message_passing": true,
+  "limitation": "Tests multi-hop graph usage in a controlled synthetic origin proxy, not real unsupported-origin localization."
+}

@@ -1,0 +1,9 @@
+method,relation,gold_links,found_at_5,recall_at_5
+semantic,Compression,403,193,0.47890818858560796
+semantic,Inference,161,74,0.45962732919254656
+semantic,Negation,15,4,0.26666666666666666
+semantic,Quotation,201,187,0.9303482587064676
+cross,Compression,403,189,0.46898263027295284
+cross,Inference,161,77,0.4782608695652174
+cross,Negation,15,5,0.3333333333333333
+cross,Quotation,201,185,0.9203980099502488

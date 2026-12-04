@@ -1,0 +1,47 @@
+[
+  {
+    "thread_id": "580325090367315968",
+    "event": "germanwings-crash",
+    "nodes": 43,
+    "candidate_claim": "Flight #4U9525 initially climbed to 38,000 feet before before it started to descend and lost signal at 6,800 feet. http://t.co/MthXQ232Hn",
+    "claim_confirmed": false,
+    "root_tweet_id": "580325090367315968",
+    "origin_gold": "UNKNOWN"
+  },
+  {
+    "thread_id": "524927281048080385",
+    "event": "ottawashooting",
+    "nodes": 42,
+    "candidate_claim": "Snipers set up on National Art Gallery as we remain barricaded in Centre Block on Parliament Hill #cdnpoli. http://t.co/lWKaxLI9jO",
+    "claim_confirmed": false,
+    "root_tweet_id": "524927281048080385",
+    "origin_gold": "UNKNOWN"
+  },
+  {
+    "thread_id": "552806309540528128",
+    "event": "charliehebdo",
+    "nodes": 40,
+    "candidate_claim": "“@LePoint: #CharlieHebdo : “The cartoonists Charb &amp; cabu are dead.” http://t.co/7USD83cQd2 http://t.co/WGHbLiLFoX”",
+    "claim_confirmed": false,
+    "root_tweet_id": "552806309540528128",
+    "origin_gold": "UNKNOWN"
+  },
+  {
+    "thread_id": "544309275141885952",
+    "event": "sydneysiege",
+    "nodes": 33,
+    "candidate_claim": "Approximately 50 hostages may be held captive at #Lindt café – local reports http://t.co/1ZlzKDjvSf #sydneysiege http://t.co/NvLr5kyQG8",
+    "claim_confirmed": false,
+    "root_tweet_id": "544309275141885952",
+    "origin_gold": "UNKNOWN"
+  },
+  {
+    "thread_id": "500298752469770240",
+    "event": "ferguson",
+    "nodes": 44,
+    "candidate_claim": "Shoot unarmed kid. Conceal evidence. Impose martial law. Harass reporters. Smear the victim. Worst. Police. Ever. #Ferguson #MikeBrown",
+    "claim_confirmed": false,
+    "root_tweet_id": "500298752469770240",
+    "origin_gold": "UNKNOWN"
+  }
+]

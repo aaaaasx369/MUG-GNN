@@ -1,0 +1,9254 @@
+[
+  {
+    "case_id": "8425b253cbcb799b",
+    "witnesses": [
+      {
+        "source": "v003",
+        "destination": "v001",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v010",
+        "destination": "v000",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v003",
+        "destination": "v000",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v010",
+        "destination": "v001",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "235d473daed218e2",
+    "witnesses": [
+      {
+        "source": "v003",
+        "destination": "v001",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v010",
+        "destination": "v000",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v003",
+        "destination": "v000",
+        "hits": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v010",
+        "destination": "v001",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "ef6098b6cd936b5c",
+    "witnesses": [
+      {
+        "source": "v003",
+        "destination": "v001",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v010",
+        "destination": "v000",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v003",
+        "destination": "v000",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v010",
+        "destination": "v001",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "284b213bd2d5293e",
+    "witnesses": [
+      {
+        "source": "v003",
+        "destination": "v001",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v010",
+        "destination": "v000",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v003",
+        "destination": "v000",
+        "hits": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v010",
+        "destination": "v001",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "0e6e75ca0bfac02b",
+    "witnesses": [
+      {
+        "source": "v003",
+        "destination": "v001",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v010",
+        "destination": "v000",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v003",
+        "destination": "v000",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v010",
+        "destination": "v001",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "cf4602368a5e273d",
+    "witnesses": [
+      {
+        "source": "v003",
+        "destination": "v001",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v010",
+        "destination": "v000",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v003",
+        "destination": "v000",
+        "hits": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v010",
+        "destination": "v001",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "37d802016ddcaf59",
+    "witnesses": []
+  },
+  {
+    "case_id": "eb3f5d2d2fddc1bc",
+    "witnesses": [
+      {
+        "source": "v008",
+        "destination": "v019",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v020",
+        "destination": "v000",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v008",
+        "destination": "v000",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v020",
+        "destination": "v019",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "f95bce146c900261",
+    "witnesses": [
+      {
+        "source": "v008",
+        "destination": "v019",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v020",
+        "destination": "v000",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v008",
+        "destination": "v000",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v020",
+        "destination": "v019",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "1f0a936801b74fd5",
+    "witnesses": [
+      {
+        "source": "v008",
+        "destination": "v019",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v020",
+        "destination": "v000",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v008",
+        "destination": "v000",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v020",
+        "destination": "v019",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "23597f6bb15da20e",
+    "witnesses": [
+      {
+        "source": "v008",
+        "destination": "v019",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v020",
+        "destination": "v000",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v008",
+        "destination": "v000",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v020",
+        "destination": "v019",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "11bdb38ef5c683ef",
+    "witnesses": [
+      {
+        "source": "v008",
+        "destination": "v019",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v020",
+        "destination": "v000",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v008",
+        "destination": "v000",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v020",
+        "destination": "v019",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "5c709accd9ff9303",
+    "witnesses": [
+      {
+        "source": "v008",
+        "destination": "v019",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v020",
+        "destination": "v000",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v008",
+        "destination": "v000",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v020",
+        "destination": "v019",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "69af286c11fdca13",
+    "witnesses": []
+  },
+  {
+    "case_id": "6348481c9657ebde",
+    "witnesses": [
+      {
+        "source": "v000",
+        "destination": "v010",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v011",
+        "destination": "v013",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v000",
+        "destination": "v013",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v011",
+        "destination": "v010",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "faba45065727ae6b",
+    "witnesses": [
+      {
+        "source": "v000",
+        "destination": "v010",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v011",
+        "destination": "v013",
+        "hits": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v000",
+        "destination": "v013",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v011",
+        "destination": "v010",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "d8bee3ff6b2ecfb1",
+    "witnesses": [
+      {
+        "source": "v000",
+        "destination": "v010",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v011",
+        "destination": "v013",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v000",
+        "destination": "v013",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v011",
+        "destination": "v010",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "693e18b8dc26698b",
+    "witnesses": [
+      {
+        "source": "v000",
+        "destination": "v010",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v011",
+        "destination": "v013",
+        "hits": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v000",
+        "destination": "v013",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v011",
+        "destination": "v010",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "ecea90192ba11692",
+    "witnesses": [
+      {
+        "source": "v000",
+        "destination": "v010",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v011",
+        "destination": "v013",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v000",
+        "destination": "v013",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v011",
+        "destination": "v010",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "dceffaca204975eb",
+    "witnesses": [
+      {
+        "source": "v000",
+        "destination": "v010",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v011",
+        "destination": "v013",
+        "hits": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v000",
+        "destination": "v013",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v011",
+        "destination": "v010",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "da7553ab6a1dfe4a",
+    "witnesses": []
+  },
+  {
+    "case_id": "36a59bd57604ee48",
+    "witnesses": [
+      {
+        "source": "v017",
+        "destination": "v007",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v003",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v017",
+        "destination": "v003",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v007",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "6bafc8f45a2abfc1",
+    "witnesses": [
+      {
+        "source": "v017",
+        "destination": "v007",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v003",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v017",
+        "destination": "v003",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v007",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "10e13ba9dda90f78",
+    "witnesses": [
+      {
+        "source": "v017",
+        "destination": "v007",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v003",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v017",
+        "destination": "v003",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v007",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "bbef4901b3619e70",
+    "witnesses": [
+      {
+        "source": "v017",
+        "destination": "v007",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v003",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v017",
+        "destination": "v003",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v007",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "ef885d4bf226cec3",
+    "witnesses": [
+      {
+        "source": "v017",
+        "destination": "v007",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v003",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v017",
+        "destination": "v003",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v007",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "4d5d4506e68a674a",
+    "witnesses": [
+      {
+        "source": "v017",
+        "destination": "v007",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v003",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v017",
+        "destination": "v003",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v007",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "854b4c66cccba3db",
+    "witnesses": []
+  },
+  {
+    "case_id": "105aa7f04b490c6f",
+    "witnesses": []
+  },
+  {
+    "case_id": "65406c042596f751",
+    "witnesses": []
+  },
+  {
+    "case_id": "7bf8396da1b171f3",
+    "witnesses": []
+  },
+  {
+    "case_id": "90c0e0c54ff1018c",
+    "witnesses": []
+  },
+  {
+    "case_id": "2a67403937662ab3",
+    "witnesses": []
+  },
+  {
+    "case_id": "6c421af9b94691dc",
+    "witnesses": []
+  },
+  {
+    "case_id": "449a7224bb844ea2",
+    "witnesses": []
+  },
+  {
+    "case_id": "3ea8e1d87be21e29",
+    "witnesses": []
+  },
+  {
+    "case_id": "a97b8a6f0c2a54fa",
+    "witnesses": []
+  },
+  {
+    "case_id": "4e0790fd9cc576bf",
+    "witnesses": []
+  },
+  {
+    "case_id": "e693eeceabb77f2e",
+    "witnesses": []
+  },
+  {
+    "case_id": "3dfe381be57cbf72",
+    "witnesses": []
+  },
+  {
+    "case_id": "fd236dc6f35c1766",
+    "witnesses": []
+  },
+  {
+    "case_id": "ff726a7bf745a69b",
+    "witnesses": []
+  },
+  {
+    "case_id": "c25366b1753bbb39",
+    "witnesses": [
+      {
+        "source": "v001",
+        "destination": "v014",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v015",
+        "destination": "v011",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v001",
+        "destination": "v011",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v015",
+        "destination": "v014",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "b60db5750bcc9b81",
+    "witnesses": [
+      {
+        "source": "v001",
+        "destination": "v014",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v015",
+        "destination": "v011",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v001",
+        "destination": "v011",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v015",
+        "destination": "v014",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "f58ed41302b66fb5",
+    "witnesses": [
+      {
+        "source": "v001",
+        "destination": "v014",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v015",
+        "destination": "v011",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v001",
+        "destination": "v011",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v015",
+        "destination": "v014",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "16684dd0ba5bdfa6",
+    "witnesses": [
+      {
+        "source": "v001",
+        "destination": "v014",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v015",
+        "destination": "v011",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v001",
+        "destination": "v011",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v015",
+        "destination": "v014",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "2c6053ab27986f76",
+    "witnesses": [
+      {
+        "source": "v001",
+        "destination": "v014",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v015",
+        "destination": "v011",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v001",
+        "destination": "v011",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v015",
+        "destination": "v014",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "d17863daac79a483",
+    "witnesses": [
+      {
+        "source": "v001",
+        "destination": "v014",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v015",
+        "destination": "v011",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v001",
+        "destination": "v011",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v015",
+        "destination": "v014",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "572e559f06b301dd",
+    "witnesses": []
+  },
+  {
+    "case_id": "59721cd19c375cea",
+    "witnesses": [
+      {
+        "source": "v013",
+        "destination": "v010",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v015",
+        "destination": "v003",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v013",
+        "destination": "v003",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v015",
+        "destination": "v010",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "13a452e6e7041ba7",
+    "witnesses": [
+      {
+        "source": "v013",
+        "destination": "v010",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v015",
+        "destination": "v003",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v013",
+        "destination": "v003",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v015",
+        "destination": "v010",
+        "hits": [
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "07e84661edbfc08b",
+    "witnesses": [
+      {
+        "source": "v013",
+        "destination": "v010",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v015",
+        "destination": "v003",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v013",
+        "destination": "v003",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v015",
+        "destination": "v010",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "05de95a269e63b5e",
+    "witnesses": [
+      {
+        "source": "v013",
+        "destination": "v010",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v015",
+        "destination": "v003",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v013",
+        "destination": "v003",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v015",
+        "destination": "v010",
+        "hits": [
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "1b3eeac024cb0690",
+    "witnesses": [
+      {
+        "source": "v013",
+        "destination": "v010",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v015",
+        "destination": "v003",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v013",
+        "destination": "v003",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v015",
+        "destination": "v010",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "7ae2a1650b20912c",
+    "witnesses": [
+      {
+        "source": "v013",
+        "destination": "v010",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v015",
+        "destination": "v003",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v013",
+        "destination": "v003",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v015",
+        "destination": "v010",
+        "hits": [
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "b1b3b62c3b25fa63",
+    "witnesses": []
+  },
+  {
+    "case_id": "43296c6eb7a19903",
+    "witnesses": [
+      {
+        "source": "v003",
+        "destination": "v010",
+        "hits": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v008",
+        "destination": "v011",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v003",
+        "destination": "v011",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v008",
+        "destination": "v010",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "389db439db0ef4ce",
+    "witnesses": [
+      {
+        "source": "v003",
+        "destination": "v010",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v008",
+        "destination": "v011",
+        "hits": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v003",
+        "destination": "v011",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v008",
+        "destination": "v010",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "5a7e55df10adf221",
+    "witnesses": [
+      {
+        "source": "v003",
+        "destination": "v010",
+        "hits": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v008",
+        "destination": "v011",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v003",
+        "destination": "v011",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v008",
+        "destination": "v010",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "59a57238c4b097e4",
+    "witnesses": [
+      {
+        "source": "v003",
+        "destination": "v010",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v008",
+        "destination": "v011",
+        "hits": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v003",
+        "destination": "v011",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v008",
+        "destination": "v010",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "3b21545568676cd7",
+    "witnesses": [
+      {
+        "source": "v003",
+        "destination": "v010",
+        "hits": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v008",
+        "destination": "v011",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v003",
+        "destination": "v011",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v008",
+        "destination": "v010",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "d27dfdccc4a1f382",
+    "witnesses": [
+      {
+        "source": "v003",
+        "destination": "v010",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v008",
+        "destination": "v011",
+        "hits": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v003",
+        "destination": "v011",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v008",
+        "destination": "v010",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "bdf320ee79d7d77f",
+    "witnesses": []
+  },
+  {
+    "case_id": "724bf3f4f72bc4a3",
+    "witnesses": [
+      {
+        "source": "v008",
+        "destination": "v007",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v004",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v008",
+        "destination": "v004",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v007",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "9d9e5e3ad43c532c",
+    "witnesses": [
+      {
+        "source": "v008",
+        "destination": "v007",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v004",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v008",
+        "destination": "v004",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v007",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "2943c66270ed0c64",
+    "witnesses": [
+      {
+        "source": "v008",
+        "destination": "v007",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v004",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v008",
+        "destination": "v004",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v007",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "8e3ae6a8665db31c",
+    "witnesses": [
+      {
+        "source": "v008",
+        "destination": "v007",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v004",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v008",
+        "destination": "v004",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v007",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "4b138eddbb8c9563",
+    "witnesses": [
+      {
+        "source": "v008",
+        "destination": "v007",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v004",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v008",
+        "destination": "v004",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v007",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "86a770a6278c0509",
+    "witnesses": [
+      {
+        "source": "v008",
+        "destination": "v007",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v004",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v008",
+        "destination": "v004",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v007",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "23aee6f06f3157ce",
+    "witnesses": []
+  },
+  {
+    "case_id": "a925d45374c0d25c",
+    "witnesses": [
+      {
+        "source": "v009",
+        "destination": "v011",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v010",
+        "destination": "v002",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v009",
+        "destination": "v002",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v010",
+        "destination": "v011",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "c79702895b596c57",
+    "witnesses": [
+      {
+        "source": "v009",
+        "destination": "v011",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v010",
+        "destination": "v002",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v009",
+        "destination": "v002",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v010",
+        "destination": "v011",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "e0253b978210f945",
+    "witnesses": [
+      {
+        "source": "v009",
+        "destination": "v011",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v010",
+        "destination": "v002",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v009",
+        "destination": "v002",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v010",
+        "destination": "v011",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "801b47340cd2993b",
+    "witnesses": [
+      {
+        "source": "v009",
+        "destination": "v011",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v010",
+        "destination": "v002",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v009",
+        "destination": "v002",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v010",
+        "destination": "v011",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "6b5201347b96de58",
+    "witnesses": [
+      {
+        "source": "v009",
+        "destination": "v011",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v010",
+        "destination": "v002",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v009",
+        "destination": "v002",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v010",
+        "destination": "v011",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "8b8d9f6d84bbfb91",
+    "witnesses": [
+      {
+        "source": "v009",
+        "destination": "v011",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v010",
+        "destination": "v002",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v009",
+        "destination": "v002",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v010",
+        "destination": "v011",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "4a92d301485ba8c9",
+    "witnesses": []
+  },
+  {
+    "case_id": "3ba7c477111f0c7c",
+    "witnesses": [
+      {
+        "source": "v013",
+        "destination": "v019",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v023",
+        "destination": "v022",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v013",
+        "destination": "v022",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v023",
+        "destination": "v019",
+        "hits": [
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "8fb3181872311a96",
+    "witnesses": [
+      {
+        "source": "v013",
+        "destination": "v019",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v023",
+        "destination": "v022",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v013",
+        "destination": "v022",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v023",
+        "destination": "v019",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "64e24beb89a1ab6b",
+    "witnesses": [
+      {
+        "source": "v013",
+        "destination": "v019",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v023",
+        "destination": "v022",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v013",
+        "destination": "v022",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v023",
+        "destination": "v019",
+        "hits": [
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "e943d17b41443166",
+    "witnesses": [
+      {
+        "source": "v013",
+        "destination": "v019",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v023",
+        "destination": "v022",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v013",
+        "destination": "v022",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v023",
+        "destination": "v019",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "de43c19c549b0162",
+    "witnesses": [
+      {
+        "source": "v013",
+        "destination": "v019",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v023",
+        "destination": "v022",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v013",
+        "destination": "v022",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v023",
+        "destination": "v019",
+        "hits": [
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "c197d0e4e4324acf",
+    "witnesses": [
+      {
+        "source": "v013",
+        "destination": "v019",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v023",
+        "destination": "v022",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v013",
+        "destination": "v022",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v023",
+        "destination": "v019",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "8e858d6b8ac4e2c7",
+    "witnesses": []
+  },
+  {
+    "case_id": "539790d72d387ca0",
+    "witnesses": [
+      {
+        "source": "v002",
+        "destination": "v015",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v004",
+        "destination": "v009",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v002",
+        "destination": "v009",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v004",
+        "destination": "v015",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "f29789fb65b565bd",
+    "witnesses": [
+      {
+        "source": "v002",
+        "destination": "v015",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v004",
+        "destination": "v009",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v002",
+        "destination": "v009",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v004",
+        "destination": "v015",
+        "hits": [
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "ae8ec15823bff148",
+    "witnesses": [
+      {
+        "source": "v002",
+        "destination": "v015",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v004",
+        "destination": "v009",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v002",
+        "destination": "v009",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v004",
+        "destination": "v015",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "8bb29eab8be1ffaf",
+    "witnesses": [
+      {
+        "source": "v002",
+        "destination": "v015",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v004",
+        "destination": "v009",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v002",
+        "destination": "v009",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v004",
+        "destination": "v015",
+        "hits": [
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "39c11e6943be3ea9",
+    "witnesses": [
+      {
+        "source": "v002",
+        "destination": "v015",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v004",
+        "destination": "v009",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v002",
+        "destination": "v009",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v004",
+        "destination": "v015",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "0f1fa8697b3a06a2",
+    "witnesses": [
+      {
+        "source": "v002",
+        "destination": "v015",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v004",
+        "destination": "v009",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v002",
+        "destination": "v009",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v004",
+        "destination": "v015",
+        "hits": [
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "09a3bd8e68c0cd8e",
+    "witnesses": []
+  },
+  {
+    "case_id": "a4ef2174fdb61375",
+    "witnesses": [
+      {
+        "source": "v012",
+        "destination": "v007",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v008",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v012",
+        "destination": "v008",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v007",
+        "hits": [
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "357b85331370c01a",
+    "witnesses": [
+      {
+        "source": "v012",
+        "destination": "v007",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v008",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v012",
+        "destination": "v008",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v007",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "5aae0e311cde3564",
+    "witnesses": [
+      {
+        "source": "v012",
+        "destination": "v007",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v008",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v012",
+        "destination": "v008",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v007",
+        "hits": [
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "5294edf51549ed21",
+    "witnesses": [
+      {
+        "source": "v012",
+        "destination": "v007",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v008",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v012",
+        "destination": "v008",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v007",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "564da64daddb1a6b",
+    "witnesses": [
+      {
+        "source": "v012",
+        "destination": "v007",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v008",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v012",
+        "destination": "v008",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v007",
+        "hits": [
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "ba1e7bfcc6b4168a",
+    "witnesses": [
+      {
+        "source": "v012",
+        "destination": "v007",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v008",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v012",
+        "destination": "v008",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v007",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "467283d4746b1b3c",
+    "witnesses": []
+  },
+  {
+    "case_id": "e418e8d4dc7502af",
+    "witnesses": [
+      {
+        "source": "v004",
+        "destination": "v002",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v005",
+        "destination": "v012",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v004",
+        "destination": "v012",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v005",
+        "destination": "v002",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "24dff837902cd5df",
+    "witnesses": [
+      {
+        "source": "v004",
+        "destination": "v002",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v005",
+        "destination": "v012",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v004",
+        "destination": "v012",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v005",
+        "destination": "v002",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "1c24b7098079f5fb",
+    "witnesses": [
+      {
+        "source": "v004",
+        "destination": "v002",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v005",
+        "destination": "v012",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v004",
+        "destination": "v012",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v005",
+        "destination": "v002",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "e3f78606d17db144",
+    "witnesses": [
+      {
+        "source": "v004",
+        "destination": "v002",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v005",
+        "destination": "v012",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v004",
+        "destination": "v012",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v005",
+        "destination": "v002",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "7046300a82c29d1f",
+    "witnesses": [
+      {
+        "source": "v004",
+        "destination": "v002",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v005",
+        "destination": "v012",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v004",
+        "destination": "v012",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v005",
+        "destination": "v002",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "46831dd82110d975",
+    "witnesses": [
+      {
+        "source": "v004",
+        "destination": "v002",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v005",
+        "destination": "v012",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v004",
+        "destination": "v012",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v005",
+        "destination": "v002",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "d750d83c66464488",
+    "witnesses": []
+  },
+  {
+    "case_id": "446f239ec596efa1",
+    "witnesses": [
+      {
+        "source": "v017",
+        "destination": "v006",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v022",
+        "destination": "v000",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v017",
+        "destination": "v000",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v022",
+        "destination": "v006",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "a2e30eae6cf19b44",
+    "witnesses": [
+      {
+        "source": "v017",
+        "destination": "v006",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v022",
+        "destination": "v000",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v017",
+        "destination": "v000",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v022",
+        "destination": "v006",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "69a6234360111eac",
+    "witnesses": [
+      {
+        "source": "v017",
+        "destination": "v006",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v022",
+        "destination": "v000",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v017",
+        "destination": "v000",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v022",
+        "destination": "v006",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "fac35c52b945f8aa",
+    "witnesses": [
+      {
+        "source": "v017",
+        "destination": "v006",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v022",
+        "destination": "v000",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v017",
+        "destination": "v000",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v022",
+        "destination": "v006",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "50a19a866e6f8c23",
+    "witnesses": [
+      {
+        "source": "v017",
+        "destination": "v006",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v022",
+        "destination": "v000",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v017",
+        "destination": "v000",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v022",
+        "destination": "v006",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "8f4a95593646edc9",
+    "witnesses": [
+      {
+        "source": "v017",
+        "destination": "v006",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v022",
+        "destination": "v000",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v017",
+        "destination": "v000",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v022",
+        "destination": "v006",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "7b179e4478914f70",
+    "witnesses": []
+  },
+  {
+    "case_id": "59ed559ec0a2fb0b",
+    "witnesses": [
+      {
+        "source": "v007",
+        "destination": "v014",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v011",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v007",
+        "destination": "v011",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v014",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "b26edff773325eac",
+    "witnesses": [
+      {
+        "source": "v007",
+        "destination": "v014",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v011",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v007",
+        "destination": "v011",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v014",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "a1b67d1d55af22a9",
+    "witnesses": [
+      {
+        "source": "v007",
+        "destination": "v014",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v011",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v007",
+        "destination": "v011",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v014",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "0a2b91a8f4b16e63",
+    "witnesses": [
+      {
+        "source": "v007",
+        "destination": "v014",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v011",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v007",
+        "destination": "v011",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v014",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "6b2e83aa1e9725cf",
+    "witnesses": [
+      {
+        "source": "v007",
+        "destination": "v014",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v011",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v007",
+        "destination": "v011",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v014",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "fcb8fadef94b2e35",
+    "witnesses": [
+      {
+        "source": "v007",
+        "destination": "v014",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v011",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v007",
+        "destination": "v011",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v014",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "6738ff04f7340d35",
+    "witnesses": []
+  },
+  {
+    "case_id": "021fe4f6c67dd49b",
+    "witnesses": [
+      {
+        "source": "v002",
+        "destination": "v000",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v009",
+        "destination": "v007",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v002",
+        "destination": "v007",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v009",
+        "destination": "v000",
+        "hits": [
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "cf29db076b112232",
+    "witnesses": [
+      {
+        "source": "v002",
+        "destination": "v000",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v009",
+        "destination": "v007",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v002",
+        "destination": "v007",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v009",
+        "destination": "v000",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "f11861938528eed2",
+    "witnesses": [
+      {
+        "source": "v002",
+        "destination": "v000",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v009",
+        "destination": "v007",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v002",
+        "destination": "v007",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v009",
+        "destination": "v000",
+        "hits": [
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "b44b601545d99054",
+    "witnesses": [
+      {
+        "source": "v002",
+        "destination": "v000",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v009",
+        "destination": "v007",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v002",
+        "destination": "v007",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v009",
+        "destination": "v000",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "1c86f3175881c1b3",
+    "witnesses": [
+      {
+        "source": "v002",
+        "destination": "v000",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v009",
+        "destination": "v007",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v002",
+        "destination": "v007",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v009",
+        "destination": "v000",
+        "hits": [
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "fd86629b4875d3fe",
+    "witnesses": [
+      {
+        "source": "v002",
+        "destination": "v000",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v009",
+        "destination": "v007",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v002",
+        "destination": "v007",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v009",
+        "destination": "v000",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "1209f660a99f909d",
+    "witnesses": []
+  },
+  {
+    "case_id": "fd098bc334d0ffab",
+    "witnesses": []
+  },
+  {
+    "case_id": "75a1cf37c5408122",
+    "witnesses": []
+  },
+  {
+    "case_id": "c3667006e9bc0ea5",
+    "witnesses": []
+  },
+  {
+    "case_id": "0817cdf4f4628dbb",
+    "witnesses": []
+  },
+  {
+    "case_id": "bd0a65ee6bab1af1",
+    "witnesses": []
+  },
+  {
+    "case_id": "621f3f9e732d6de5",
+    "witnesses": []
+  },
+  {
+    "case_id": "17baea01fcff44aa",
+    "witnesses": []
+  },
+  {
+    "case_id": "851d7e45e70eb1b2",
+    "witnesses": [
+      {
+        "source": "v005",
+        "destination": "v012",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v008",
+        "destination": "v007",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v005",
+        "destination": "v007",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v008",
+        "destination": "v012",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "ebafaf4804bd325f",
+    "witnesses": [
+      {
+        "source": "v005",
+        "destination": "v012",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v008",
+        "destination": "v007",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v005",
+        "destination": "v007",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v008",
+        "destination": "v012",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "eff125b8b3eee314",
+    "witnesses": [
+      {
+        "source": "v005",
+        "destination": "v012",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v008",
+        "destination": "v007",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v005",
+        "destination": "v007",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v008",
+        "destination": "v012",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "d9de39c9fb93e920",
+    "witnesses": [
+      {
+        "source": "v005",
+        "destination": "v012",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v008",
+        "destination": "v007",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v005",
+        "destination": "v007",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v008",
+        "destination": "v012",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "7d22201904dffe67",
+    "witnesses": [
+      {
+        "source": "v005",
+        "destination": "v012",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v008",
+        "destination": "v007",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v005",
+        "destination": "v007",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v008",
+        "destination": "v012",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "6cc8d3b0a5c3f4b0",
+    "witnesses": [
+      {
+        "source": "v005",
+        "destination": "v012",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v008",
+        "destination": "v007",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v005",
+        "destination": "v007",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v008",
+        "destination": "v012",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "4cddaebd93cbae47",
+    "witnesses": []
+  },
+  {
+    "case_id": "10c4060af7a7d290",
+    "witnesses": [
+      {
+        "source": "v009",
+        "destination": "v014",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v023",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v009",
+        "destination": "v023",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v014",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "217caf09a80d9736",
+    "witnesses": [
+      {
+        "source": "v009",
+        "destination": "v014",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v023",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v009",
+        "destination": "v023",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v014",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "17457a02c7a5222b",
+    "witnesses": [
+      {
+        "source": "v009",
+        "destination": "v014",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v023",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v009",
+        "destination": "v023",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v014",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "d6bb514904d1a40d",
+    "witnesses": [
+      {
+        "source": "v009",
+        "destination": "v014",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v023",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v009",
+        "destination": "v023",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v014",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "03d693112171baa4",
+    "witnesses": [
+      {
+        "source": "v009",
+        "destination": "v014",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v023",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v009",
+        "destination": "v023",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v014",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "ab2681ebc753a02e",
+    "witnesses": [
+      {
+        "source": "v009",
+        "destination": "v014",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v023",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v009",
+        "destination": "v023",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v014",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "7abfe8e13a670fb3",
+    "witnesses": []
+  },
+  {
+    "case_id": "8b92f05c62afb04e",
+    "witnesses": [
+      {
+        "source": "v002",
+        "destination": "v007",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v010",
+        "destination": "v022",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v002",
+        "destination": "v022",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v010",
+        "destination": "v007",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "208939985411e027",
+    "witnesses": [
+      {
+        "source": "v002",
+        "destination": "v007",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v010",
+        "destination": "v022",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v002",
+        "destination": "v022",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v010",
+        "destination": "v007",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "93ac1b4f8e58d042",
+    "witnesses": [
+      {
+        "source": "v002",
+        "destination": "v007",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v010",
+        "destination": "v022",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v002",
+        "destination": "v022",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v010",
+        "destination": "v007",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "7d67dfdefa6244ac",
+    "witnesses": [
+      {
+        "source": "v002",
+        "destination": "v007",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v010",
+        "destination": "v022",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v002",
+        "destination": "v022",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v010",
+        "destination": "v007",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "62bf5bb2a7df5ae3",
+    "witnesses": [
+      {
+        "source": "v002",
+        "destination": "v007",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v010",
+        "destination": "v022",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v002",
+        "destination": "v022",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v010",
+        "destination": "v007",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "21d7590909f92b81",
+    "witnesses": [
+      {
+        "source": "v002",
+        "destination": "v007",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v010",
+        "destination": "v022",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v002",
+        "destination": "v022",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v010",
+        "destination": "v007",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "61792e956fcff9d8",
+    "witnesses": []
+  },
+  {
+    "case_id": "1c63fe6f56a8dd82",
+    "witnesses": [
+      {
+        "source": "v002",
+        "destination": "v009",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v005",
+        "destination": "v004",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v002",
+        "destination": "v004",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v005",
+        "destination": "v009",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "39d370eb9eae3ec2",
+    "witnesses": [
+      {
+        "source": "v002",
+        "destination": "v009",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v005",
+        "destination": "v004",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v002",
+        "destination": "v004",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v005",
+        "destination": "v009",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "b2adfb53ed88bee5",
+    "witnesses": [
+      {
+        "source": "v002",
+        "destination": "v009",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v005",
+        "destination": "v004",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v002",
+        "destination": "v004",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v005",
+        "destination": "v009",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "761473f614390282",
+    "witnesses": [
+      {
+        "source": "v002",
+        "destination": "v009",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v005",
+        "destination": "v004",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v002",
+        "destination": "v004",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v005",
+        "destination": "v009",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "4908b5a26ba5ff6f",
+    "witnesses": [
+      {
+        "source": "v002",
+        "destination": "v009",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v005",
+        "destination": "v004",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v002",
+        "destination": "v004",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v005",
+        "destination": "v009",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "ae02000a9f1857d2",
+    "witnesses": [
+      {
+        "source": "v002",
+        "destination": "v009",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v005",
+        "destination": "v004",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v002",
+        "destination": "v004",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v005",
+        "destination": "v009",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "d3239fbd046e7abd",
+    "witnesses": []
+  },
+  {
+    "case_id": "6cd1ca812433c1c1",
+    "witnesses": []
+  },
+  {
+    "case_id": "5bab32b29cbbda8f",
+    "witnesses": []
+  },
+  {
+    "case_id": "1e709a312dae05fa",
+    "witnesses": []
+  },
+  {
+    "case_id": "5128f802f1ccca01",
+    "witnesses": []
+  },
+  {
+    "case_id": "ef9fee437bf38aea",
+    "witnesses": []
+  },
+  {
+    "case_id": "5babc9f1a75c141b",
+    "witnesses": []
+  },
+  {
+    "case_id": "72c6104c3ec8b374",
+    "witnesses": []
+  },
+  {
+    "case_id": "5d8bad78f0660fce",
+    "witnesses": []
+  },
+  {
+    "case_id": "5a4e2335279104b1",
+    "witnesses": []
+  },
+  {
+    "case_id": "0443a64345b460f7",
+    "witnesses": []
+  },
+  {
+    "case_id": "dbcfee65610f85c5",
+    "witnesses": []
+  },
+  {
+    "case_id": "2b4ede4e534ba55f",
+    "witnesses": []
+  },
+  {
+    "case_id": "7fe34aa2bde888f1",
+    "witnesses": []
+  },
+  {
+    "case_id": "b1c8a21fb93c2513",
+    "witnesses": []
+  },
+  {
+    "case_id": "928802eb250e80ef",
+    "witnesses": [
+      {
+        "source": "v004",
+        "destination": "v003",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v013",
+        "destination": "v001",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v004",
+        "destination": "v001",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v013",
+        "destination": "v003",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "3c067422a513e507",
+    "witnesses": [
+      {
+        "source": "v004",
+        "destination": "v003",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v013",
+        "destination": "v001",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v004",
+        "destination": "v001",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v013",
+        "destination": "v003",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "0601d490778adad8",
+    "witnesses": [
+      {
+        "source": "v004",
+        "destination": "v003",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v013",
+        "destination": "v001",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v004",
+        "destination": "v001",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v013",
+        "destination": "v003",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "31cf793ba7355e58",
+    "witnesses": [
+      {
+        "source": "v004",
+        "destination": "v003",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v013",
+        "destination": "v001",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v004",
+        "destination": "v001",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v013",
+        "destination": "v003",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "ca548b3424f57a7e",
+    "witnesses": [
+      {
+        "source": "v004",
+        "destination": "v003",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v013",
+        "destination": "v001",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v004",
+        "destination": "v001",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v013",
+        "destination": "v003",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "57ea5aac45a043de",
+    "witnesses": [
+      {
+        "source": "v004",
+        "destination": "v003",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v013",
+        "destination": "v001",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v004",
+        "destination": "v001",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v013",
+        "destination": "v003",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "9b6151062c75884a",
+    "witnesses": []
+  },
+  {
+    "case_id": "59197e722226f1de",
+    "witnesses": []
+  },
+  {
+    "case_id": "da8a0facfbb06649",
+    "witnesses": []
+  },
+  {
+    "case_id": "1815d9c722006b16",
+    "witnesses": []
+  },
+  {
+    "case_id": "0dbc141b937a07c1",
+    "witnesses": []
+  },
+  {
+    "case_id": "8be07fe69351e2c6",
+    "witnesses": []
+  },
+  {
+    "case_id": "ec77c3cc3f32e87f",
+    "witnesses": []
+  },
+  {
+    "case_id": "5bbecdd75ad07ca2",
+    "witnesses": []
+  },
+  {
+    "case_id": "5a79e3b7f1ec7294",
+    "witnesses": []
+  },
+  {
+    "case_id": "6e585d829357171c",
+    "witnesses": []
+  },
+  {
+    "case_id": "46e268b01b45e5ea",
+    "witnesses": []
+  },
+  {
+    "case_id": "55e77aa0942cf7a0",
+    "witnesses": []
+  },
+  {
+    "case_id": "76812c1bea2e47ea",
+    "witnesses": []
+  },
+  {
+    "case_id": "edb5ea480f4171ce",
+    "witnesses": []
+  },
+  {
+    "case_id": "2a9dba337714085f",
+    "witnesses": []
+  },
+  {
+    "case_id": "8577524f51db185f",
+    "witnesses": []
+  },
+  {
+    "case_id": "2626def7306fe608",
+    "witnesses": []
+  },
+  {
+    "case_id": "2a2ca3dbe5978dac",
+    "witnesses": []
+  },
+  {
+    "case_id": "041f9bfd2f38430a",
+    "witnesses": []
+  },
+  {
+    "case_id": "0c52954918009279",
+    "witnesses": []
+  },
+  {
+    "case_id": "d0d5bbfad42225e6",
+    "witnesses": []
+  },
+  {
+    "case_id": "efb19cfbe1d14777",
+    "witnesses": []
+  },
+  {
+    "case_id": "7d99a9e4e0dbf798",
+    "witnesses": [
+      {
+        "source": "v007",
+        "destination": "v015",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v014",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v007",
+        "destination": "v014",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v015",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "9aa4db1600509211",
+    "witnesses": [
+      {
+        "source": "v007",
+        "destination": "v015",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v014",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v007",
+        "destination": "v014",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v015",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "ed71d4a6865b3b71",
+    "witnesses": [
+      {
+        "source": "v007",
+        "destination": "v015",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v014",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v007",
+        "destination": "v014",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v015",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "e9f0d4b5e1f784ef",
+    "witnesses": [
+      {
+        "source": "v007",
+        "destination": "v015",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v014",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v007",
+        "destination": "v014",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v015",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "5b331c341d119139",
+    "witnesses": [
+      {
+        "source": "v007",
+        "destination": "v015",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v014",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v007",
+        "destination": "v014",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v015",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "d2fa57c1df3e0104",
+    "witnesses": [
+      {
+        "source": "v007",
+        "destination": "v015",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v014",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v007",
+        "destination": "v014",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v015",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "b02e417ccae63057",
+    "witnesses": []
+  },
+  {
+    "case_id": "dc2c7289fbfdfc91",
+    "witnesses": [
+      {
+        "source": "v004",
+        "destination": "v010",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v011",
+        "destination": "v017",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v004",
+        "destination": "v017",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v011",
+        "destination": "v010",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "d1af3154e0fa9fa8",
+    "witnesses": [
+      {
+        "source": "v004",
+        "destination": "v010",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v011",
+        "destination": "v017",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v004",
+        "destination": "v017",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v011",
+        "destination": "v010",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "9787656982083422",
+    "witnesses": [
+      {
+        "source": "v004",
+        "destination": "v010",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v011",
+        "destination": "v017",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v004",
+        "destination": "v017",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v011",
+        "destination": "v010",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "6ae83cff0217b70c",
+    "witnesses": [
+      {
+        "source": "v004",
+        "destination": "v010",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v011",
+        "destination": "v017",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v004",
+        "destination": "v017",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v011",
+        "destination": "v010",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "99951fa5ac319b6b",
+    "witnesses": [
+      {
+        "source": "v004",
+        "destination": "v010",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v011",
+        "destination": "v017",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v004",
+        "destination": "v017",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v011",
+        "destination": "v010",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "4049e275a9f6f63e",
+    "witnesses": [
+      {
+        "source": "v004",
+        "destination": "v010",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v011",
+        "destination": "v017",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v004",
+        "destination": "v017",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v011",
+        "destination": "v010",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "a3c9e6b42f0421b9",
+    "witnesses": []
+  },
+  {
+    "case_id": "ee5133549e565d96",
+    "witnesses": [
+      {
+        "source": "v001",
+        "destination": "v009",
+        "hits": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v012",
+        "destination": "v000",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v001",
+        "destination": "v000",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v012",
+        "destination": "v009",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "9a02d3be6d1ab57c",
+    "witnesses": [
+      {
+        "source": "v001",
+        "destination": "v009",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v012",
+        "destination": "v000",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v001",
+        "destination": "v000",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v012",
+        "destination": "v009",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "88317840fba07728",
+    "witnesses": [
+      {
+        "source": "v001",
+        "destination": "v009",
+        "hits": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v012",
+        "destination": "v000",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v001",
+        "destination": "v000",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v012",
+        "destination": "v009",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "86323a9ff9a8dfec",
+    "witnesses": [
+      {
+        "source": "v001",
+        "destination": "v009",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v012",
+        "destination": "v000",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v001",
+        "destination": "v000",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v012",
+        "destination": "v009",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "32e8b5d86598bf4d",
+    "witnesses": [
+      {
+        "source": "v001",
+        "destination": "v009",
+        "hits": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v012",
+        "destination": "v000",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v001",
+        "destination": "v000",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v012",
+        "destination": "v009",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "84a6e451055d4018",
+    "witnesses": [
+      {
+        "source": "v001",
+        "destination": "v009",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v012",
+        "destination": "v000",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v001",
+        "destination": "v000",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v012",
+        "destination": "v009",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "36e1a9ecae600c62",
+    "witnesses": []
+  },
+  {
+    "case_id": "272c590d8d09108b",
+    "witnesses": [
+      {
+        "source": "v000",
+        "destination": "v009",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v001",
+        "destination": "v003",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v000",
+        "destination": "v003",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v001",
+        "destination": "v009",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "952f102b7cf1a7b7",
+    "witnesses": [
+      {
+        "source": "v000",
+        "destination": "v009",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v001",
+        "destination": "v003",
+        "hits": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v000",
+        "destination": "v003",
+        "hits": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v001",
+        "destination": "v009",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "6a9c0d1c316a37d5",
+    "witnesses": [
+      {
+        "source": "v000",
+        "destination": "v009",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v001",
+        "destination": "v003",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v000",
+        "destination": "v003",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v001",
+        "destination": "v009",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "bccc395ab4270094",
+    "witnesses": [
+      {
+        "source": "v000",
+        "destination": "v009",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v001",
+        "destination": "v003",
+        "hits": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v000",
+        "destination": "v003",
+        "hits": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v001",
+        "destination": "v009",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "4cdafa532a30ae13",
+    "witnesses": [
+      {
+        "source": "v000",
+        "destination": "v009",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v001",
+        "destination": "v003",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v000",
+        "destination": "v003",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v001",
+        "destination": "v009",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "dfac037e2ebaf6d5",
+    "witnesses": [
+      {
+        "source": "v000",
+        "destination": "v009",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v001",
+        "destination": "v003",
+        "hits": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v000",
+        "destination": "v003",
+        "hits": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v001",
+        "destination": "v009",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "55f758e7b5cd485f",
+    "witnesses": []
+  },
+  {
+    "case_id": "014dfafe7fb80090",
+    "witnesses": [
+      {
+        "source": "v002",
+        "destination": "v007",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v012",
+        "destination": "v003",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v002",
+        "destination": "v003",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v012",
+        "destination": "v007",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "bf4a60d5783727bc",
+    "witnesses": [
+      {
+        "source": "v002",
+        "destination": "v007",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v012",
+        "destination": "v003",
+        "hits": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v002",
+        "destination": "v003",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v012",
+        "destination": "v007",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "4737423154980461",
+    "witnesses": [
+      {
+        "source": "v002",
+        "destination": "v007",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v012",
+        "destination": "v003",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v002",
+        "destination": "v003",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v012",
+        "destination": "v007",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "05c35656ace9b125",
+    "witnesses": [
+      {
+        "source": "v002",
+        "destination": "v007",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v012",
+        "destination": "v003",
+        "hits": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v002",
+        "destination": "v003",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v012",
+        "destination": "v007",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "f0858c76e47170bb",
+    "witnesses": [
+      {
+        "source": "v002",
+        "destination": "v007",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v012",
+        "destination": "v003",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v002",
+        "destination": "v003",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v012",
+        "destination": "v007",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "16204ec1f2061807",
+    "witnesses": [
+      {
+        "source": "v002",
+        "destination": "v007",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v012",
+        "destination": "v003",
+        "hits": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v002",
+        "destination": "v003",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v012",
+        "destination": "v007",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "a3ff2ef89de87e7b",
+    "witnesses": []
+  },
+  {
+    "case_id": "01851a7e04b5457e",
+    "witnesses": []
+  },
+  {
+    "case_id": "9db00234b8ab4944",
+    "witnesses": []
+  },
+  {
+    "case_id": "9e9114345ac1ad04",
+    "witnesses": []
+  },
+  {
+    "case_id": "4cbed50333050557",
+    "witnesses": []
+  },
+  {
+    "case_id": "606d7ba63900f1ce",
+    "witnesses": []
+  },
+  {
+    "case_id": "e130328baca49d89",
+    "witnesses": []
+  },
+  {
+    "case_id": "eb7ca83d29f31e74",
+    "witnesses": []
+  },
+  {
+    "case_id": "3d94a916bf7e476e",
+    "witnesses": [
+      {
+        "source": "v004",
+        "destination": "v009",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v008",
+        "destination": "v003",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v004",
+        "destination": "v003",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v008",
+        "destination": "v009",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "71e7d38707e77fa4",
+    "witnesses": [
+      {
+        "source": "v004",
+        "destination": "v009",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v008",
+        "destination": "v003",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v004",
+        "destination": "v003",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v008",
+        "destination": "v009",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "ba86a5bd25aa00eb",
+    "witnesses": [
+      {
+        "source": "v004",
+        "destination": "v009",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v008",
+        "destination": "v003",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v004",
+        "destination": "v003",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v008",
+        "destination": "v009",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "8c7a1176e61fc258",
+    "witnesses": [
+      {
+        "source": "v004",
+        "destination": "v009",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v008",
+        "destination": "v003",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v004",
+        "destination": "v003",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v008",
+        "destination": "v009",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "994bc77a5b5ac1a2",
+    "witnesses": [
+      {
+        "source": "v004",
+        "destination": "v009",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v008",
+        "destination": "v003",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v004",
+        "destination": "v003",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v008",
+        "destination": "v009",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "69f398cfef1e110d",
+    "witnesses": [
+      {
+        "source": "v004",
+        "destination": "v009",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v008",
+        "destination": "v003",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v004",
+        "destination": "v003",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v008",
+        "destination": "v009",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "b9584fa5dc34089c",
+    "witnesses": []
+  },
+  {
+    "case_id": "d063a2daf66c3d78",
+    "witnesses": [
+      {
+        "source": "v002",
+        "destination": "v020",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v006",
+        "destination": "v001",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v002",
+        "destination": "v001",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v006",
+        "destination": "v020",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "58a206fb765748bb",
+    "witnesses": [
+      {
+        "source": "v002",
+        "destination": "v020",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v006",
+        "destination": "v001",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v002",
+        "destination": "v001",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v006",
+        "destination": "v020",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "424dc67ae6745230",
+    "witnesses": [
+      {
+        "source": "v002",
+        "destination": "v020",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v006",
+        "destination": "v001",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v002",
+        "destination": "v001",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v006",
+        "destination": "v020",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "b2d2066a04a907c4",
+    "witnesses": [
+      {
+        "source": "v002",
+        "destination": "v020",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v006",
+        "destination": "v001",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v002",
+        "destination": "v001",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v006",
+        "destination": "v020",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "e554f1771049f6f5",
+    "witnesses": [
+      {
+        "source": "v002",
+        "destination": "v020",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v006",
+        "destination": "v001",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v002",
+        "destination": "v001",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v006",
+        "destination": "v020",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "a0253b15a9e30246",
+    "witnesses": [
+      {
+        "source": "v002",
+        "destination": "v020",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v006",
+        "destination": "v001",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v002",
+        "destination": "v001",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v006",
+        "destination": "v020",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "cc0641529df489f3",
+    "witnesses": []
+  },
+  {
+    "case_id": "4f4f352f8ce5193d",
+    "witnesses": [
+      {
+        "source": "v007",
+        "destination": "v008",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v012",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v007",
+        "destination": "v012",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v008",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "2378c6cbba7b42cf",
+    "witnesses": [
+      {
+        "source": "v007",
+        "destination": "v008",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v012",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v007",
+        "destination": "v012",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v008",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "40702932201b8a80",
+    "witnesses": [
+      {
+        "source": "v007",
+        "destination": "v008",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v012",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v007",
+        "destination": "v012",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v008",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "07d122b5ee2543fd",
+    "witnesses": [
+      {
+        "source": "v007",
+        "destination": "v008",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v012",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v007",
+        "destination": "v012",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v008",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "38c0af99140e80df",
+    "witnesses": [
+      {
+        "source": "v007",
+        "destination": "v008",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v012",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v007",
+        "destination": "v012",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v008",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "8dcfe993e02b9b3b",
+    "witnesses": [
+      {
+        "source": "v007",
+        "destination": "v008",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v012",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v007",
+        "destination": "v012",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v008",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "27f7d34c6b1fb939",
+    "witnesses": []
+  },
+  {
+    "case_id": "a1bed8efa424c116",
+    "witnesses": [
+      {
+        "source": "v004",
+        "destination": "v005",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v010",
+        "destination": "v006",
+        "hits": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v004",
+        "destination": "v006",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v010",
+        "destination": "v005",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "0368a3ec5a035b1c",
+    "witnesses": [
+      {
+        "source": "v004",
+        "destination": "v005",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v010",
+        "destination": "v006",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v004",
+        "destination": "v006",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v010",
+        "destination": "v005",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "ec660901afdb12f2",
+    "witnesses": [
+      {
+        "source": "v004",
+        "destination": "v005",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v010",
+        "destination": "v006",
+        "hits": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v004",
+        "destination": "v006",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v010",
+        "destination": "v005",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "bd8511f1cf9ecca1",
+    "witnesses": [
+      {
+        "source": "v004",
+        "destination": "v005",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v010",
+        "destination": "v006",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v004",
+        "destination": "v006",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v010",
+        "destination": "v005",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "5a83faf56ef86a50",
+    "witnesses": [
+      {
+        "source": "v004",
+        "destination": "v005",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v010",
+        "destination": "v006",
+        "hits": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v004",
+        "destination": "v006",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v010",
+        "destination": "v005",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "f38d85042b2fc1bb",
+    "witnesses": [
+      {
+        "source": "v004",
+        "destination": "v005",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v010",
+        "destination": "v006",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v004",
+        "destination": "v006",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v010",
+        "destination": "v005",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "433e511b5abe3515",
+    "witnesses": []
+  },
+  {
+    "case_id": "ea57a2163fdfc5b7",
+    "witnesses": [
+      {
+        "source": "v006",
+        "destination": "v001",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v016",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v006",
+        "destination": "v016",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v001",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "bc567e7414cb094d",
+    "witnesses": [
+      {
+        "source": "v006",
+        "destination": "v001",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v016",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v006",
+        "destination": "v016",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v001",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "ddc7e2c24d237df5",
+    "witnesses": [
+      {
+        "source": "v006",
+        "destination": "v001",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v016",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v006",
+        "destination": "v016",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v001",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "850b7aad9c32b976",
+    "witnesses": [
+      {
+        "source": "v006",
+        "destination": "v001",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v016",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v006",
+        "destination": "v016",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v001",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "823b3b617d0e925a",
+    "witnesses": [
+      {
+        "source": "v006",
+        "destination": "v001",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v016",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v006",
+        "destination": "v016",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v001",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "30114a404e0b45f2",
+    "witnesses": [
+      {
+        "source": "v006",
+        "destination": "v001",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v016",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v006",
+        "destination": "v016",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v018",
+        "destination": "v001",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "d6267d953f885d77",
+    "witnesses": []
+  },
+  {
+    "case_id": "d6042e00320adf48",
+    "witnesses": [
+      {
+        "source": "v001",
+        "destination": "v014",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v012",
+        "destination": "v017",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v001",
+        "destination": "v017",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v012",
+        "destination": "v014",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "73b58d6bb68f9e46",
+    "witnesses": [
+      {
+        "source": "v001",
+        "destination": "v014",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v012",
+        "destination": "v017",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v001",
+        "destination": "v017",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v012",
+        "destination": "v014",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "05e8ee2eb90e99e2",
+    "witnesses": [
+      {
+        "source": "v001",
+        "destination": "v014",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v012",
+        "destination": "v017",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v001",
+        "destination": "v017",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v012",
+        "destination": "v014",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "a0a9f42e514f5af7",
+    "witnesses": [
+      {
+        "source": "v001",
+        "destination": "v014",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v012",
+        "destination": "v017",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v001",
+        "destination": "v017",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v012",
+        "destination": "v014",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "e5ce878e44ab57c2",
+    "witnesses": [
+      {
+        "source": "v001",
+        "destination": "v014",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v012",
+        "destination": "v017",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v001",
+        "destination": "v017",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v012",
+        "destination": "v014",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "d08567eb8ef65c1d",
+    "witnesses": [
+      {
+        "source": "v001",
+        "destination": "v014",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v012",
+        "destination": "v017",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v001",
+        "destination": "v017",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v012",
+        "destination": "v014",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "81567a357000975f",
+    "witnesses": []
+  },
+  {
+    "case_id": "ed6ac7d2e46cef00",
+    "witnesses": [
+      {
+        "source": "v011",
+        "destination": "v006",
+        "hits": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v023",
+        "destination": "v009",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v011",
+        "destination": "v009",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v023",
+        "destination": "v006",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "037788da81c92609",
+    "witnesses": [
+      {
+        "source": "v011",
+        "destination": "v006",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v023",
+        "destination": "v009",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v011",
+        "destination": "v009",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v023",
+        "destination": "v006",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "20475794d9ee2348",
+    "witnesses": [
+      {
+        "source": "v011",
+        "destination": "v006",
+        "hits": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v023",
+        "destination": "v009",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v011",
+        "destination": "v009",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v023",
+        "destination": "v006",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "66f79817f2c3f697",
+    "witnesses": [
+      {
+        "source": "v011",
+        "destination": "v006",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v023",
+        "destination": "v009",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v011",
+        "destination": "v009",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v023",
+        "destination": "v006",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "77e39db2aca3eb03",
+    "witnesses": [
+      {
+        "source": "v011",
+        "destination": "v006",
+        "hits": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v023",
+        "destination": "v009",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v011",
+        "destination": "v009",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v023",
+        "destination": "v006",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "d4530d9bedd5a18a",
+    "witnesses": [
+      {
+        "source": "v011",
+        "destination": "v006",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v023",
+        "destination": "v009",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v011",
+        "destination": "v009",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v023",
+        "destination": "v006",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "e1a0d0f78a4a61a4",
+    "witnesses": []
+  },
+  {
+    "case_id": "4c9741f1898aff60",
+    "witnesses": [
+      {
+        "source": "v003",
+        "destination": "v014",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v018",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v003",
+        "destination": "v018",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v014",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "b544f68d17ccc31f",
+    "witnesses": [
+      {
+        "source": "v003",
+        "destination": "v014",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v018",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v003",
+        "destination": "v018",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v014",
+        "hits": [
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "9b6922454db33458",
+    "witnesses": [
+      {
+        "source": "v003",
+        "destination": "v014",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v018",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v003",
+        "destination": "v018",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v014",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "d67de68a279983ce",
+    "witnesses": [
+      {
+        "source": "v003",
+        "destination": "v014",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v018",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v003",
+        "destination": "v018",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v014",
+        "hits": [
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "830efd3614d0f286",
+    "witnesses": [
+      {
+        "source": "v003",
+        "destination": "v014",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v018",
+        "hits": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v003",
+        "destination": "v018",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v014",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "3f52dfbe5784b3b3",
+    "witnesses": [
+      {
+        "source": "v003",
+        "destination": "v014",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v018",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v003",
+        "destination": "v018",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v014",
+        "hits": [
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "4316d40e78ca16e9",
+    "witnesses": []
+  },
+  {
+    "case_id": "8b3153d9d8767722",
+    "witnesses": [
+      {
+        "source": "v005",
+        "destination": "v000",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v011",
+        "destination": "v002",
+        "hits": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v005",
+        "destination": "v002",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v011",
+        "destination": "v000",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "10c5120e291dd9db",
+    "witnesses": [
+      {
+        "source": "v005",
+        "destination": "v000",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v011",
+        "destination": "v002",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v005",
+        "destination": "v002",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v011",
+        "destination": "v000",
+        "hits": [
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "c3199740a3d97c37",
+    "witnesses": [
+      {
+        "source": "v005",
+        "destination": "v000",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v011",
+        "destination": "v002",
+        "hits": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v005",
+        "destination": "v002",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v011",
+        "destination": "v000",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "cb0c0b8939c6902c",
+    "witnesses": [
+      {
+        "source": "v005",
+        "destination": "v000",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v011",
+        "destination": "v002",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v005",
+        "destination": "v002",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v011",
+        "destination": "v000",
+        "hits": [
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "d60bca49f8373f7d",
+    "witnesses": [
+      {
+        "source": "v005",
+        "destination": "v000",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v011",
+        "destination": "v002",
+        "hits": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v005",
+        "destination": "v002",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v011",
+        "destination": "v000",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "15994ff99c0c420f",
+    "witnesses": [
+      {
+        "source": "v005",
+        "destination": "v000",
+        "hits": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "source": "v011",
+        "destination": "v002",
+        "hits": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v005",
+        "destination": "v002",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v011",
+        "destination": "v000",
+        "hits": [
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "1d4818f11a4647d7",
+    "witnesses": []
+  },
+  {
+    "case_id": "43dd66ea55dd4a0c",
+    "witnesses": [
+      {
+        "source": "v014",
+        "destination": "v009",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v004",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v014",
+        "destination": "v004",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v009",
+        "hits": [
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "aa0264a4d4ecce7a",
+    "witnesses": [
+      {
+        "source": "v014",
+        "destination": "v009",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v004",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v014",
+        "destination": "v004",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v009",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "65c960968a5cacb7",
+    "witnesses": [
+      {
+        "source": "v014",
+        "destination": "v009",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v004",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v014",
+        "destination": "v004",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v009",
+        "hits": [
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "e303ccf0046852d0",
+    "witnesses": [
+      {
+        "source": "v014",
+        "destination": "v009",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v004",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v014",
+        "destination": "v004",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v009",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "ad7f5667b3254a80",
+    "witnesses": [
+      {
+        "source": "v014",
+        "destination": "v009",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v004",
+        "hits": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v014",
+        "destination": "v004",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v009",
+        "hits": [
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "5b0df2a59e99c056",
+    "witnesses": [
+      {
+        "source": "v014",
+        "destination": "v009",
+        "hits": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v004",
+        "hits": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "source": "v014",
+        "destination": "v004",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "v016",
+        "destination": "v009",
+        "hits": [
+          0,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "0658ca315c3650f3",
+    "witnesses": []
+  }
+]

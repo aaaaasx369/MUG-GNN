@@ -1,0 +1,4 @@
+split,graphs,avg_nodes,avg_true_edges,avg_observed_edges,graphs_with_unsupported,graphs_with_multiple_origins,true_origin_reachable,observed_origin_reachable,unexpected_observed_edges
+test,75,15.626666666666667,25.653333333333332,18.093333333333334,58,36,1.0,0.6933333333333334,0
+train,350,16.01142857142857,26.53142857142857,18.414285714285715,276,160,1.0,0.6628571428571428,0
+val,75,16.28,26.8,18.786666666666665,53,29,1.0,0.76,0

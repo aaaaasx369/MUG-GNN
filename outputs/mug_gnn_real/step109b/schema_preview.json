@@ -1,0 +1,162 @@
+[
+  {
+    "chain_id": "dev::5ea2d97bc9e77c0009cda36d",
+    "top_level_keys": [
+      "chain_id",
+      "split",
+      "case_id",
+      "claim_values",
+      "page",
+      "num_nodes",
+      "num_edges",
+      "is_verified_revision_chain",
+      "is_propagation_dag",
+      "origin_label",
+      "origin_node_ids",
+      "nodes",
+      "edges"
+    ],
+    "detected_node_location": "root.nodes",
+    "first_node_keys": [
+      "node_id",
+      "revision_id",
+      "parent_revision_id",
+      "timestamp",
+      "pageid",
+      "title",
+      "content_sha256",
+      "matched_evidence",
+      "matched_evidence_count",
+      "review_status",
+      "unsupported_status"
+    ]
+  },
+  {
+    "chain_id": "test::5ed4de07c9e77c000848a180",
+    "top_level_keys": [
+      "chain_id",
+      "split",
+      "case_id",
+      "claim_values",
+      "page",
+      "num_nodes",
+      "num_edges",
+      "is_verified_revision_chain",
+      "is_propagation_dag",
+      "origin_label",
+      "origin_node_ids",
+      "nodes",
+      "edges"
+    ],
+    "detected_node_location": "root.nodes",
+    "first_node_keys": [
+      "node_id",
+      "revision_id",
+      "parent_revision_id",
+      "timestamp",
+      "pageid",
+      "title",
+      "content_sha256",
+      "matched_evidence",
+      "matched_evidence_count",
+      "review_status",
+      "unsupported_status"
+    ]
+  },
+  {
+    "chain_id": "dev::5ece9463c9e77c0008467887",
+    "top_level_keys": [
+      "chain_id",
+      "split",
+      "case_id",
+      "claim_values",
+      "page",
+      "num_nodes",
+      "num_edges",
+      "is_verified_revision_chain",
+      "is_propagation_dag",
+      "origin_label",
+      "origin_node_ids",
+      "nodes",
+      "edges"
+    ],
+    "detected_node_location": "root.nodes",
+    "first_node_keys": [
+      "node_id",
+      "revision_id",
+      "parent_revision_id",
+      "timestamp",
+      "pageid",
+      "title",
+      "content_sha256",
+      "matched_evidence",
+      "matched_evidence_count",
+      "review_status",
+      "unsupported_status"
+    ]
+  },
+  {
+    "chain_id": "dev::5ee3932cc9e77c0008ccb174",
+    "top_level_keys": [
+      "chain_id",
+      "split",
+      "case_id",
+      "claim_values",
+      "page",
+      "num_nodes",
+      "num_edges",
+      "is_verified_revision_chain",
+      "is_propagation_dag",
+      "origin_label",
+      "origin_node_ids",
+      "nodes",
+      "edges"
+    ],
+    "detected_node_location": "root.nodes",
+    "first_node_keys": [
+      "node_id",
+      "revision_id",
+      "parent_revision_id",
+      "timestamp",
+      "pageid",
+      "title",
+      "content_sha256",
+      "matched_evidence",
+      "matched_evidence_count",
+      "review_status",
+      "unsupported_status"
+    ]
+  },
+  {
+    "chain_id": "dev::5eb2988ac9e77c0008d9490a",
+    "top_level_keys": [
+      "chain_id",
+      "split",
+      "case_id",
+      "claim_values",
+      "page",
+      "num_nodes",
+      "num_edges",
+      "is_verified_revision_chain",
+      "is_propagation_dag",
+      "origin_label",
+      "origin_node_ids",
+      "nodes",
+      "edges"
+    ],
+    "detected_node_location": "root.nodes",
+    "first_node_keys": [
+      "node_id",
+      "revision_id",
+      "parent_revision_id",
+      "timestamp",
+      "pageid",
+      "title",
+      "content_sha256",
+      "matched_evidence",
+      "matched_evidence_count",
+      "review_status",
+      "unsupported_status"
+    ]
+  }
+]

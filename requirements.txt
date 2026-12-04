@@ -1,0 +1,13 @@
+# Recorded late-stage research environment
+# Python 3.11
+# Install a compatible CPU PyTorch build separately.
+
+numpy==1.26.4
+pandas==3.0.6
+scipy==1.17.1
+scikit-learn==1.9.1
+networkx==3.6.1
+transformers==4.48.3
+sentence-transformers==3.4.1
+requests==2.34.2
+tqdm==4.70.1

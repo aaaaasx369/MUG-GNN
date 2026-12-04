@@ -1,0 +1,7 @@
+﻿source,target,relation,evidence,verified,propagation_edge
+CLAIM:906862816:INFOBOX_BIRTH_DATE:1973:9,CLAIM:906862816:EARLY_LIFE_BIRTH_YEAR:1988:43,CONTRADICTS,"Same subject and birth-year predicate, conflicting years",1,0
+CLAIM:906862816:LEAD_BIRTH_YEAR:1973:40,CLAIM:906862816:EARLY_LIFE_BIRTH_YEAR:1988:43,CONTRADICTS,"Same subject and birth-year predicate, conflicting years",1,0
+REVISION:906824621,REVISION:906851418,REVISION_PARENT,https://en.wikipedia.org/w/index.php?diff=906851418&oldid=906824621,1,0
+REVISION:906851418,REVISION:906851630,REVISION_PARENT,https://en.wikipedia.org/w/index.php?diff=906851630&oldid=906851418,1,0
+REVISION:906851630,REVISION:906862816,REVISION_PARENT,https://en.wikipedia.org/w/index.php?diff=906862816&oldid=906851630,1,0
+REVISION:906862816,REVISION:906864138,REVISION_PARENT,https://en.wikipedia.org/w/index.php?diff=906864138&oldid=906862816,1,0

@@ -1,0 +1,14 @@
+{
+  "case_id": "544309275141885952",
+  "real_reply_edges": 32,
+  "attributable_text_reuse_edges": 2,
+  "text_reuse_targets": [
+    "544309904992108545",
+    "544311680893583360"
+  ],
+  "claim_dependency_adjudicated": 0,
+  "historical_claim_support_verified": false,
+  "unsupported_origin_gold": 0,
+  "global_first_origin_gold": 0,
+  "interpretation": "Explicit source-attributed textual reuse is observable, but this is not proof that the reused claim was unsupported or that the source tweet was its first origin."
+}

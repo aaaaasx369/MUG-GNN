@@ -1,0 +1,12 @@
+﻿member,compressed_bytes,uncompressed_bytes
+tweet,121861329,121824164
+claim,38138947,38127312
+reply,4648636,4647216
+user,12337077,12333312
+article,342629,342524
+user_follows_user,14637965,14633500
+user_retweeted_tweet,2530959,2530184
+reply_reply_to_tweet,2355284,2354564
+reply_quote_of_tweet,2635525,2634720
+tweet_discusses_claim,339929,339824
+article_discusses_claim,130276,130236

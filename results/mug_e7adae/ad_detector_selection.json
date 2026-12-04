@@ -1,0 +1,5 @@
+{
+  "chosen": "tfidf",
+  "threshold": 0.3,
+  "nli": true
+}

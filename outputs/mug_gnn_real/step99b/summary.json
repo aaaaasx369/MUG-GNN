@@ -1,0 +1,15 @@
+{
+  "experiment": "MUG-GNN Step 99B",
+  "cases_requested": 50,
+  "cases_processed": 50,
+  "metadata_verified_cases": 50,
+  "temporal_evidence_aligned_cases": 48,
+  "verified_temporal_evidence_pairs": 96,
+  "verified_propagation_dags": 0,
+  "verified_first_unsupported_origins": 0,
+  "status_distribution": {
+    "TEMPORAL_EVIDENCE_ALIGNED": 48,
+    "METADATA_ONLY": 2
+  },
+  "important_distinction": "A temporal evidence alignment proves an evidence change associated with a Wikipedia parent-child revision. It does not prove an unsupported mutation or propagation origin."
+}

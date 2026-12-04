@@ -1,0 +1,109 @@
+{
+  "dataset": "MuMiN official raw",
+  "archive": "outputs/mug_gnn_real/step140/mumin.zip",
+  "archive_members": 11,
+  "tables": {
+    "claim": {
+      "found": true,
+      "archive_member": "claim",
+      "uncompressed_bytes": 38127312,
+      "columns": [
+        "id",
+        "keywords",
+        "cluster_keywords",
+        "cluster",
+        "date",
+        "language",
+        "embedding",
+        "label",
+        "reviewers",
+        "small_train_mask",
+        "small_val_mask",
+        "small_test_mask",
+        "medium_train_mask",
+        "medium_val_mask",
+        "medium_test_mask",
+        "large_train_mask",
+        "large_val_mask",
+        "large_test_mask"
+      ],
+      "rows": 12924,
+      "read_status": "READ_OK",
+      "label_counts": {
+        "misinformation": 12252,
+        "factual": 672
+      },
+      "claims_with_reviewers": 12924
+    },
+    "tweet": {
+      "found": true,
+      "archive_member": "tweet",
+      "uncompressed_bytes": 121824164,
+      "columns": [],
+      "rows": null,
+      "read_status": "NOT_READ"
+    },
+    "reply": {
+      "found": true,
+      "archive_member": "reply",
+      "uncompressed_bytes": 4647216,
+      "columns": [],
+      "rows": null,
+      "read_status": "NOT_READ"
+    },
+    "tweet_discusses_claim": {
+      "found": true,
+      "archive_member": "tweet_discusses_claim",
+      "uncompressed_bytes": 339824,
+      "columns": [
+        "src",
+        "tgt",
+        "relevance"
+      ],
+      "rows": 42913,
+      "read_status": "READ_OK",
+      "unique_source_tweets": 26190,
+      "unique_claims": 13196
+    },
+    "reply_reply_to_tweet": {
+      "found": true,
+      "archive_member": "reply_reply_to_tweet",
+      "uncompressed_bytes": 2354564,
+      "columns": [
+        "src",
+        "tgt",
+        "relevance"
+      ],
+      "rows": 414834,
+      "read_status": "READ_OK",
+      "unique_reply_nodes": 414834,
+      "unique_parent_tweets": 18365
+    },
+    "reply_quote_of_tweet": {
+      "found": true,
+      "archive_member": "reply_quote_of_tweet",
+      "uncompressed_bytes": 2634720,
+      "columns": [],
+      "rows": null,
+      "read_status": "NOT_READ"
+    },
+    "article_discusses_claim": {
+      "found": true,
+      "archive_member": "article_discusses_claim",
+      "uncompressed_bytes": 130236,
+      "columns": [],
+      "rows": null,
+      "read_status": "NOT_READ"
+    }
+  },
+  "fact_checked_claim_table_present": true,
+  "tweet_claim_relation_present": true,
+  "reply_tweet_relation_present": true,
+  "reply_reply_relation_members": [],
+  "multi_hop_reply_tree_verified": false,
+  "raw_tweet_text_available": false,
+  "twitter_rehydration_required": true,
+  "nonroot_origin_gold_available": false,
+  "overall_status": "PARTIAL_DATA_ONLY",
+  "next_gate": "Need original text, timestamps, and complete verified conversational dependencies before origin gold."
+}

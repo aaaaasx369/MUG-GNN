@@ -1,0 +1,6 @@
+method,runs,mean_f1,std_f1,mean_event_exact,mean_graph_exact
+complete_temporal,1,1.0,0.0,1.0,1.0
+earliest_carrier,1,1.0,0.0,1.0,1.0
+learned_top3,1,1.0,0.0,1.0,1.0
+oracle_true,1,1.0,0.0,1.0,1.0
+random_budget,30,0.9132191857963223,0.02647552706089734,0.8236111111111111,0.8044444444444444

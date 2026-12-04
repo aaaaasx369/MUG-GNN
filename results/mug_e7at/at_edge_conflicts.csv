@@ -1,0 +1,17 @@
+split,category,has_witness,n,gold_rate,mean_edge_probability
+ood,False_observed,0,612,0.0,0.4974186007605391
+ood,False_observed,1,1413,0.0,0.13067561742727793
+ood,Missing_true,0,1224,1.0,0.4974564983457411
+ood,Missing_true,1,2826,1.0,0.856285388976957
+ood,TN_unobserved,0,3060,0.0,0.49745649834574107
+ood,TN_unobserved,1,7065,0.0,0.13455126533590014
+ood,TP_observed,0,612,1.0,0.4974186007605391
+ood,TP_observed,1,1413,1.0,0.8562749311307915
+test,False_observed,0,248,0.0,0.49743573963762894
+test,False_observed,1,652,0.0,0.13298878676244813
+test,Missing_true,0,496,1.0,0.4974647268938361
+test,Missing_true,1,1304,1.0,0.845871190189316
+test,TN_unobserved,0,496,0.0,0.4974647268938361
+test,TN_unobserved,1,1304,0.0,0.13300073064930404
+test,TP_observed,0,248,1.0,0.49743573963762894
+test,TP_observed,1,652,1.0,0.8458594425686116

@@ -1,0 +1,339 @@
+===========================================================================
+STEP 99C — CLAIM-AWARE MUTATION REVIEW
+===========================================================================
+Total chains: 47
+Edges reviewed by script: 188
+Cache errors: 0
+
+IMPORTANT: Candidate ranking is NOT a Gold Label.
+All support labels remain UNKNOWN.
+
+===========================================================================
+RANK 1 | Score 140
+Page: Rahim Redcar
+Case: 5ebbf32ac9e77c0009294e95
+Edge: 3
+Revision: 906851630 -> 906862816
+Reason: Birth-year reversal; Exact subsequent revert
+Claim: Héloïse Adelaide Letissier was born after 1981 . || Héloïse Adelaide Letissier was born before 1981 .
+Diff URL: https://en.wikipedia.org/w/index.php?diff=906862816&oldid=906851630
+Change: replace: 1988 => 1973
+
+===========================================================================
+RANK 2 | Score 140
+Page: Alexandre Dumas
+Case: 5ebbf32bc9e77c00092951e6
+Edge: 3
+Revision: 690216215 -> 691551834
+Reason: Historical-date reversal; Exact subsequent revert
+Claim: Dumas and his friends compiled Celebrated Crimes after 1900 . || Dumas and his friends compiled Celebrated Crimes before 1900 .
+Diff URL: https://en.wikipedia.org/w/index.php?diff=691551834&oldid=690216215
+Change: replace: from 1839 => from2000 | replace: 1841 => 2013
+
+===========================================================================
+RANK 3 | Score 115
+Page: 2013 Formula One World Championship
+Case: 5ea2d97dc9e77c0009cdae67
+Edge: 4
+Revision: 584811079 -> 585125306
+Reason: Suspected entity substitution; Claim token overlap
+Claim: He scored fewer points than Balotelli in the 2013 Formula One World Championship . || He scored fewer points than Vettel in the 2013 Formula One World Championship .
+Diff URL: https://en.wikipedia.org/w/index.php?diff=585125306&oldid=584811079
+Change: replace: sebastian vettel => mario balotelli | replace: sebastian vettel => mario balotelli | replace: sebastian vettel => mario balotelli | replace: sebastian vettel => mario balotelli | replace: sebastian vettel => mario balotelli | replace: vettel => balotelli | replace: vettel => balotelli | replace: vettel => balotelli
+
+===========================================================================
+RANK 4 | Score 110
+Page: 2013 Formula One World Championship
+Case: 5ea2d97dc9e77c0009cdae67
+Edge: 3
+Revision: 584272488 -> 584811079
+Reason: Suspected entity substitution; Claim token overlap
+Claim: He scored fewer points than Balotelli in the 2013 Formula One World Championship . || He scored fewer points than Vettel in the 2013 Formula One World Championship .
+Diff URL: https://en.wikipedia.org/w/index.php?diff=584811079&oldid=584272488
+Change: insert:  => for the first time since the 1987 season no race featured the use of wet weather tyres on at least one car wet practice 
+
+===========================================================================
+RANK 5 | Score 105
+Page: 2013 Formula One World Championship
+Case: 5ea2d97dc9e77c0009cdae67
+Edge: 1
+Revision: 583598741 -> 583625096
+Reason: Suspected entity substitution
+Claim: He scored fewer points than Balotelli in the 2013 Formula One World Championship . || He scored fewer points than Vettel in the 2013 Formula One World Championship .
+Diff URL: https://en.wikipedia.org/w/index.php?diff=583625096&oldid=583598741
+Change: replace: carrer => career
+
+===========================================================================
+RANK 6 | Score 105
+Page: 2013 Formula One World Championship
+Case: 5ea2d97dc9e77c0009cdae67
+Edge: 2
+Revision: 583625096 -> 584272488
+Reason: Suspected entity substitution
+Claim: He scored fewer points than Balotelli in the 2013 Formula One World Championship . || He scored fewer points than Vettel in the 2013 Formula One World Championship .
+Diff URL: https://en.wikipedia.org/w/index.php?diff=584272488&oldid=583625096
+Change: replace: finsihed => finished
+
+===========================================================================
+RANK 7 | Score 105
+Page: Rahim Redcar
+Case: 5ebbf32ac9e77c0009294e95
+Edge: 1
+Revision: 906824621 -> 906851418
+Reason: Birth-year reversal
+Claim: Héloïse Adelaide Letissier was born after 1981 . || Héloïse Adelaide Letissier was born before 1981 .
+Diff URL: https://en.wikipedia.org/w/index.php?diff=906851418&oldid=906824621
+Change: insert:  => the walker | insert:  => with charli xcx
+
+===========================================================================
+RANK 8 | Score 105
+Page: Rahim Redcar
+Case: 5ebbf32ac9e77c0009294e95
+Edge: 2
+Revision: 906851418 -> 906851630
+Reason: Birth-year reversal
+Claim: Héloïse Adelaide Letissier was born after 1981 . || Héloïse Adelaide Letissier was born before 1981 .
+Diff URL: https://en.wikipedia.org/w/index.php?diff=906851630&oldid=906851418
+Change: insert:  => gone 2019 charli xcx charli
+
+===========================================================================
+RANK 9 | Score 105
+Page: Rahim Redcar
+Case: 5ebbf32ac9e77c0009294e95
+Edge: 4
+Revision: 906862816 -> 906864138
+Reason: Birth-year reversal
+Claim: Héloïse Adelaide Letissier was born after 1981 . || Héloïse Adelaide Letissier was born before 1981 .
+Diff URL: https://en.wikipedia.org/w/index.php?diff=906864138&oldid=906862816
+Change: replace: 1973 => 1988
+
+===========================================================================
+RANK 10 | Score 105
+Page: Alexandre Dumas
+Case: 5ebbf32bc9e77c00092951e6
+Edge: 4
+Revision: 691551834 -> 691554397
+Reason: Historical-date reversal
+Claim: Dumas and his friends compiled Celebrated Crimes after 1900 . || Dumas and his friends compiled Celebrated Crimes before 1900 .
+Diff URL: https://en.wikipedia.org/w/index.php?diff=691554397&oldid=691551834
+Change: replace: from2000 => from 1839 | replace: 2013 => 1841
+
+===========================================================================
+RANK 11 | Score 100
+Page: Alexandre Dumas
+Case: 5ebbf32bc9e77c00092951e6
+Edge: 1
+Revision: 689376846 -> 689377138
+Reason: Historical-date reversal; No rendered-text changes detected
+Claim: Dumas and his friends compiled Celebrated Crimes after 1900 . || Dumas and his friends compiled Celebrated Crimes before 1900 .
+Diff URL: https://en.wikipedia.org/w/index.php?diff=689377138&oldid=689376846
+Change: 
+
+===========================================================================
+RANK 12 | Score 100
+Page: Alexandre Dumas
+Case: 5ebbf32bc9e77c00092951e6
+Edge: 2
+Revision: 689377138 -> 690216215
+Reason: Historical-date reversal; No rendered-text changes detected
+Claim: Dumas and his friends compiled Celebrated Crimes after 1900 . || Dumas and his friends compiled Celebrated Crimes before 1900 .
+Diff URL: https://en.wikipedia.org/w/index.php?diff=690216215&oldid=689377138
+Change: 
+
+===========================================================================
+RANK 13 | Score 55
+Page: Kylie Cosmetics
+Case: 5ec5598ec9e77c000842c6d7
+Edge: 3
+Revision: 873270037 -> 878288790
+Reason: Claim token overlap; Exact subsequent revert
+Claim: Kylie Cosmetics is an American company . || Kylie Cosmetics is an Indian company .
+Diff URL: https://en.wikipedia.org/w/index.php?diff=878288790&oldid=873270037
+Change: replace: cosmetics => cosmetiks | replace: american => indian | insert:  => send bobs and vagene
+
+===========================================================================
+RANK 14 | Score 50
+Page: Boeing B-52 Stratofortress
+Case: 5eb29883c9e77c0008d92383
+Edge: 3
+Revision: 773562677 -> 774789208
+Reason: Claim token overlap; Exact subsequent revert
+Claim: According to expectations , the Boeing B-52 Stratofortress will work until the 2040s . || According to expectations , the Boeing B-52 Stratofortress will work until the 2050s .
+Diff URL: https://en.wikipedia.org/w/index.php?diff=774789208&oldid=773562677
+Change: replace: 2040s => 2050s
+
+===========================================================================
+RANK 15 | Score 50
+Page: Icebreaker
+Case: 5ea2d97dc9e77c0009cdaa51
+Edge: 2
+Revision: 518211670 -> 518745406
+Reason: Claim token overlap; Exact subsequent revert
+Claim: Modern icebreakers have azimuth thrusters . || Modern icebreakers have side thrusters .
+Diff URL: https://en.wikipedia.org/w/index.php?diff=518745406&oldid=518211670
+Change: replace: history sailing ships in the polar waters 140px thumb right a 17th century russian koch in a museum in krasnoyarsk even  => nej markus
+
+===========================================================================
+RANK 16 | Score 45
+Page: Natalie Alyn Lind
+Case: 5eb29885c9e77c0008d927bf
+Edge: 2
+Revision: 792024633 -> 793287170
+Reason: Claim token overlap; Exact subsequent revert
+Claim: Natalie Alyn Lind was born after December 1999 . || Natalie Alyn Lind was born before December 1999 .
+Diff URL: https://en.wikipedia.org/w/index.php?diff=793287170&oldid=792024633
+Change: replace: 1999 => 2000 | replace: 1999 => 2000
+
+===========================================================================
+RANK 17 | Score 45
+Page: Jurassic Park (franchise)
+Case: 5ece9463c9e77c0008467887
+Edge: 2
+Revision: 901414285 -> 901416974
+Reason: Claim token overlap; Exact subsequent revert
+Claim: Jurassic Park is a science fiction media franchise . || Jurassic Park is a thriller adventure media franchise .
+Diff URL: https://en.wikipedia.org/w/index.php?diff=901416974&oldid=901414285
+Change: insert:  => franchise
+
+===========================================================================
+RANK 18 | Score 40
+Page: Bounty (chocolate bar)
+Case: 5eb29889c9e77c0008d94379
+Edge: 2
+Revision: 885072829 -> 886211332
+Reason: Exact subsequent revert
+Claim: The dark chocolate Bounty bar is sold in a red wrapper . || The dark chocolate Bounty bar is sold in an orange wrapper .
+Diff URL: https://en.wikipedia.org/w/index.php?diff=886211332&oldid=885072829
+Change: insert:  => candy bars category
+
+===========================================================================
+RANK 19 | Score 40
+Page: Taron Egerton
+Case: 5ec7d50cc9e77c00084411c4
+Edge: 1
+Revision: 927386125 -> 927522626
+Reason: Exact subsequent revert
+Claim: Taron Egerton is Asgardian . || Taron Egerton is Welsh .
+Diff URL: https://en.wikipedia.org/w/index.php?diff=927522626&oldid=927386125
+Change: replace: birkenhead merseyside => wilmslow cheshire | replace: liverpool => manchester
+
+===========================================================================
+RANK 20 | Score 35
+Page: The House (2017 film)
+Case: 5eb29885c9e77c0008d92790
+Edge: 3
+Revision: 793303988 -> 793390217
+Reason: Claim token overlap
+Claim: The House ( film ) has less than 61 reviews , and an approval rating of more than 19 % on Rotten Tomatoes . || The House ( film ) has more than 61 reviews , and an approval rating of less than 19 % on Rotten Tomatoes .
+Diff URL: https://en.wikipedia.org/w/index.php?diff=793390217&oldid=793303988
+Change: replace: received negative reviews from critics => has a 20 approval rating on rotten tomatoes | delete: the house received negative reviews from critics =>  | replace: with => and has
+
+===========================================================================
+RANK 21 | Score 35
+Page: Super Mario Galaxy 2
+Case: 5ece9460c9e77c000846584a
+Edge: 4
+Revision: 835402699 -> 838628271
+Reason: Claim token overlap
+Claim: The Prankster Comets in Super Mario Galaxy 2 range to numerous challenges that often mix or overlap . || The Prankster Comets in Super Mario Wii 2 : Galaxy Adventure Together range to numerous challenges that often mix or overlap .
+Diff URL: https://en.wikipedia.org/w/index.php?diff=838628271&oldid=835402699
+Change: insert:  => super mario wii 2 galaxy adventure together in north america pal region japan taiwan and hong kong also know as | insert:  => wii | insert:  => adventure | insert:  => wii | insert:  => together | insert:  => wii more | replace: more => adventure | insert:  => wii 2
+
+===========================================================================
+RANK 22 | Score 35
+Page: Oritsé Williams
+Case: 5ebbf32ac9e77c0009294d0d
+Edge: 4
+Revision: 642519814 -> 643183955
+Reason: Claim token overlap
+Claim: Oritse started a record label known as O-Street Entertainment . || Oritse started an entertainment company known as Overthrow Recordings .
+Diff URL: https://en.wikipedia.org/w/index.php?diff=643183955&oldid=642519814
+Change: replace: record label o street entertainement => entertainment company overthrow recordings
+
+===========================================================================
+RANK 23 | Score 35
+Page: WestJet
+Case: 5ece9461c9e77c000846632c
+Edge: 4
+Revision: 919352381 -> 919354433
+Reason: Claim token overlap
+Claim: The purchase price of WestJet was greatly reduced due to the grounding of the MAX aircraft . || WestJet will stop operations in favour of Onex Air by mid 2020 .
+Diff URL: https://en.wikipedia.org/w/index.php?diff=919354433&oldid=919352381
+Change: insert:  => the purchase price of | replace: wil cease operations in favour => was slashed heavily due to the grounding | replace: onex air by mid 2020 => the max aircraft
+
+===========================================================================
+RANK 24 | Score 30
+Page: Jurassic Park (franchise)
+Case: 5ece9463c9e77c0008467887
+Edge: 1
+Revision: 901292484 -> 901414285
+Reason: Claim token overlap
+Claim: Jurassic Park is a science fiction media franchise . || Jurassic Park is a thriller adventure media franchise .
+Diff URL: https://en.wikipedia.org/w/index.php?diff=901414285&oldid=901292484
+Change: insert:  => infobox media franchise title jurassic park image jurassic park franchise logo png image_size 250px image_upright captio | insert:  => several water rides based on the series have opened at universal s theme parks | delete: universal studios hollywood announced that their version of =>  | replace: would close => at universal studios hollywood closed for preparations | replace: make way for a newly themed => become | delete: of => 
+
+===========================================================================
+RANK 25 | Score 25
+Page: The Last Days of Disco
+Case: 5ec55990c9e77c000842d6b0
+Edge: 4
+Revision: 880171516 -> 880171644
+Reason: Claim token overlap
+Claim: The Last Days of Disco 's distributor wanted their movie to be released before Columbia Pictures ' disco club film 54 . || The Last Days of Disco 's distributor wanted their movie to be released before Miramax Films ' disco club film 54 .
+Diff URL: https://en.wikipedia.org/w/index.php?diff=880171644&oldid=880171516
+Change: replace: columbia pictures => miramax films
+
+===========================================================================
+RANK 26 | Score 25
+Page: Jurassic Park (franchise)
+Case: 5ece9463c9e77c0008467887
+Edge: 4
+Revision: 901417285 -> 901615723
+Reason: Claim token overlap
+Claim: Jurassic Park is a science fiction media franchise . || Jurassic Park is a thriller adventure media franchise .
+Diff URL: https://en.wikipedia.org/w/index.php?diff=901615723&oldid=901417285
+Change: replace: science fiction => thriller adventure
+
+===========================================================================
+RANK 27 | Score 20
+Page: The Andromeda Strain (film)
+Case: 5eafed7ec9e77c0009ce088e
+Edge: 2
+Revision: 655070730 -> 655073903
+Reason: Claim token overlap
+Claim: The Andromeda Strain was one of the first movies made with advanced computerized ( or optical ) photographic visual effects . || The Andromeda Strain was possibly the first movie made with advanced computerized ( or optical ) photographic visual effects .
+Diff URL: https://en.wikipedia.org/w/index.php?diff=655073903&oldid=655070730
+Change: insert:  => open | insert:  => of | delete: leavitt recoils and covers her eyes when she sees a flashing red light on the way into the building but laughs it off wi =>  | delete: drop =>  | replace: after a flyover => flying over piedmont | delete: over the wildfire area =>  | replace: and => or | replace: an overly cautious u s => the caution of the
+
+===========================================================================
+RANK 28 | Score 20
+Page: The Andromeda Strain (film)
+Case: 5eafed7ec9e77c0009ce088e
+Edge: 4
+Revision: 655074363 -> 655074846
+Reason: Claim token overlap
+Claim: The Andromeda Strain was one of the first movies made with advanced computerized ( or optical ) photographic visual effects . || The Andromeda Strain was possibly the first movie made with advanced computerized ( or optical ) photographic visual effects .
+Diff URL: https://en.wikipedia.org/w/index.php?diff=655074846&oldid=655074363
+Change: replace: possibly => one of | insert:  => films | delete: for its time =>  | delete: have =>  | insert:  => reportedly | delete: reportedly =>  | delete: possibly the first use of =>  | replace: in the => a
+
+===========================================================================
+RANK 29 | Score 20
+Page: Cassius Marsh
+Case: 5eb29886c9e77c0008d92c22
+Edge: 4
+Revision: 811514719 -> 811634432
+Reason: Claim token overlap
+Claim: Cassius Lee Mars is currently without a club . || Cassius Lee Mars plays for the Francisco 49ers .
+Diff URL: https://en.wikipedia.org/w/index.php?diff=811634432&oldid=811514719
+Change: replace: who is currently a free agent => for the san francisco 49ers of the nfl | insert:  => san francisco 49ers on november 22 2017 marsh was claimed off of waivers | insert:  => san francisco 49ers roster navbox | insert:  => category san francisco 49ers players
+
+===========================================================================
+RANK 30 | Score 20
+Page: Tweet (singer)
+Case: 5ec284fcc9e77c0008415e80
+Edge: 3
+Revision: 305739021 -> 306462532
+Reason: Claim token overlap
+Claim: Tweet 's album is likely to be released in the late summer or early fall . || Tweet 's album is to be released in the late fall of 2009 .
+Diff URL: https://en.wikipedia.org/w/index.php?diff=306462532&oldid=305739021
+Change: delete: summer early =>  | insert:  => 2009

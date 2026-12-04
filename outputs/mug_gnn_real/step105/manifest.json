@@ -1,0 +1,522 @@
+[
+  {
+    "seed": 17,
+    "fold": 1,
+    "train_case_ids": [
+      "dev::5ea2d97dc9e77c0009cdae67",
+      "dev::5eb29885c9e77c0008d927bf",
+      "dev::5ebbf32ac9e77c0009294e95",
+      "dev::5ece9463c9e77c0008467887",
+      "test::5ea2d97dc9e77c0009cdaa51",
+      "test::5ec7d50cc9e77c00084411c4"
+    ],
+    "validation_case_ids": [
+      "dev::5eb29883c9e77c0008d92383",
+      "dev::5ec5598ec9e77c000842c6d7"
+    ],
+    "test_case_ids": [
+      "dev::5eb29889c9e77c0008d94379",
+      "test::5ebbf32bc9e77c00092951e6"
+    ],
+    "train_graph_modes": [
+      "CLEAN",
+      "NO_GRAPH",
+      "ATTACK_A"
+    ],
+    "train_evidence_modes": [
+      "CLEAN",
+      "MISSING",
+      "PARTIAL_SPOOF"
+    ],
+    "test_graph_modes": [
+      "CLEAN",
+      "NO_GRAPH",
+      "ATTACK_A",
+      "ATTACK_B_UNSEEN",
+      "IDENTICAL_OBSERVATION"
+    ],
+    "test_evidence_modes": [
+      "CLEAN",
+      "MISSING",
+      "PARTIAL_SPOOF",
+      "FULL_SPOOF_UNSEEN"
+    ],
+    "validation_thresholds": {
+      "M0_TEXT": 1.000001,
+      "M1_GRAPH": 1.000001,
+      "M2_EVIDENCE": 0.5478456616401672,
+      "M3_FIXED_50": 0.6087613701820374,
+      "M4_RELIABILITY_GATE": 0.6218411326408386,
+      "M5_EDGE_TRUST_GNN": 0.5524451732635498,
+      "ORACLE_EXPERT_BOUND": 0.36090269684791565
+    }
+  },
+  {
+    "seed": 17,
+    "fold": 2,
+    "train_case_ids": [
+      "dev::5ea2d97dc9e77c0009cdae67",
+      "dev::5eb29889c9e77c0008d94379",
+      "dev::5ebbf32ac9e77c0009294e95",
+      "test::5ea2d97dc9e77c0009cdaa51",
+      "test::5ebbf32bc9e77c00092951e6",
+      "test::5ec7d50cc9e77c00084411c4"
+    ],
+    "validation_case_ids": [
+      "dev::5eb29885c9e77c0008d927bf",
+      "dev::5ece9463c9e77c0008467887"
+    ],
+    "test_case_ids": [
+      "dev::5eb29883c9e77c0008d92383",
+      "dev::5ec5598ec9e77c000842c6d7"
+    ],
+    "train_graph_modes": [
+      "CLEAN",
+      "NO_GRAPH",
+      "ATTACK_A"
+    ],
+    "train_evidence_modes": [
+      "CLEAN",
+      "MISSING",
+      "PARTIAL_SPOOF"
+    ],
+    "test_graph_modes": [
+      "CLEAN",
+      "NO_GRAPH",
+      "ATTACK_A",
+      "ATTACK_B_UNSEEN",
+      "IDENTICAL_OBSERVATION"
+    ],
+    "test_evidence_modes": [
+      "CLEAN",
+      "MISSING",
+      "PARTIAL_SPOOF",
+      "FULL_SPOOF_UNSEEN"
+    ],
+    "validation_thresholds": {
+      "M0_TEXT": 1.000001,
+      "M1_GRAPH": 1.000001,
+      "M2_EVIDENCE": 0.6428946852684021,
+      "M3_FIXED_50": 0.5921823978424072,
+      "M4_RELIABILITY_GATE": 0.5976607203483582,
+      "M5_EDGE_TRUST_GNN": 0.6043998599052429,
+      "ORACLE_EXPERT_BOUND": 0.4999590516090393
+    }
+  },
+  {
+    "seed": 17,
+    "fold": 3,
+    "train_case_ids": [
+      "dev::5ea2d97dc9e77c0009cdae67",
+      "dev::5eb29883c9e77c0008d92383",
+      "dev::5eb29889c9e77c0008d94379",
+      "dev::5ec5598ec9e77c000842c6d7",
+      "test::5ea2d97dc9e77c0009cdaa51",
+      "test::5ebbf32bc9e77c00092951e6"
+    ],
+    "validation_case_ids": [
+      "dev::5ebbf32ac9e77c0009294e95",
+      "test::5ec7d50cc9e77c00084411c4"
+    ],
+    "test_case_ids": [
+      "dev::5eb29885c9e77c0008d927bf",
+      "dev::5ece9463c9e77c0008467887"
+    ],
+    "train_graph_modes": [
+      "CLEAN",
+      "NO_GRAPH",
+      "ATTACK_A"
+    ],
+    "train_evidence_modes": [
+      "CLEAN",
+      "MISSING",
+      "PARTIAL_SPOOF"
+    ],
+    "test_graph_modes": [
+      "CLEAN",
+      "NO_GRAPH",
+      "ATTACK_A",
+      "ATTACK_B_UNSEEN",
+      "IDENTICAL_OBSERVATION"
+    ],
+    "test_evidence_modes": [
+      "CLEAN",
+      "MISSING",
+      "PARTIAL_SPOOF",
+      "FULL_SPOOF_UNSEEN"
+    ],
+    "validation_thresholds": {
+      "M0_TEXT": 1.000001,
+      "M1_GRAPH": 1.000001,
+      "M2_EVIDENCE": 0.44596514105796814,
+      "M3_FIXED_50": 0.6249982714653015,
+      "M4_RELIABILITY_GATE": 0.5383787155151367,
+      "M5_EDGE_TRUST_GNN": 0.5440332293510437,
+      "ORACLE_EXPERT_BOUND": 0.44596514105796814
+    }
+  },
+  {
+    "seed": 17,
+    "fold": 4,
+    "train_case_ids": [
+      "dev::5eb29883c9e77c0008d92383",
+      "dev::5eb29885c9e77c0008d927bf",
+      "dev::5eb29889c9e77c0008d94379",
+      "dev::5ec5598ec9e77c000842c6d7",
+      "dev::5ece9463c9e77c0008467887",
+      "test::5ebbf32bc9e77c00092951e6"
+    ],
+    "validation_case_ids": [
+      "dev::5ea2d97dc9e77c0009cdae67",
+      "test::5ea2d97dc9e77c0009cdaa51"
+    ],
+    "test_case_ids": [
+      "dev::5ebbf32ac9e77c0009294e95",
+      "test::5ec7d50cc9e77c00084411c4"
+    ],
+    "train_graph_modes": [
+      "CLEAN",
+      "NO_GRAPH",
+      "ATTACK_A"
+    ],
+    "train_evidence_modes": [
+      "CLEAN",
+      "MISSING",
+      "PARTIAL_SPOOF"
+    ],
+    "test_graph_modes": [
+      "CLEAN",
+      "NO_GRAPH",
+      "ATTACK_A",
+      "ATTACK_B_UNSEEN",
+      "IDENTICAL_OBSERVATION"
+    ],
+    "test_evidence_modes": [
+      "CLEAN",
+      "MISSING",
+      "PARTIAL_SPOOF",
+      "FULL_SPOOF_UNSEEN"
+    ],
+    "validation_thresholds": {
+      "M0_TEXT": 1.000001,
+      "M1_GRAPH": 1.000001,
+      "M2_EVIDENCE": 0.5048313736915588,
+      "M3_FIXED_50": 0.5784309506416321,
+      "M4_RELIABILITY_GATE": 0.5893427133560181,
+      "M5_EDGE_TRUST_GNN": 0.5465196371078491,
+      "ORACLE_EXPERT_BOUND": 0.41889864206314087
+    }
+  },
+  {
+    "seed": 17,
+    "fold": 5,
+    "train_case_ids": [
+      "dev::5eb29883c9e77c0008d92383",
+      "dev::5eb29885c9e77c0008d927bf",
+      "dev::5ebbf32ac9e77c0009294e95",
+      "dev::5ec5598ec9e77c000842c6d7",
+      "dev::5ece9463c9e77c0008467887",
+      "test::5ec7d50cc9e77c00084411c4"
+    ],
+    "validation_case_ids": [
+      "dev::5eb29889c9e77c0008d94379",
+      "test::5ebbf32bc9e77c00092951e6"
+    ],
+    "test_case_ids": [
+      "dev::5ea2d97dc9e77c0009cdae67",
+      "test::5ea2d97dc9e77c0009cdaa51"
+    ],
+    "train_graph_modes": [
+      "CLEAN",
+      "NO_GRAPH",
+      "ATTACK_A"
+    ],
+    "train_evidence_modes": [
+      "CLEAN",
+      "MISSING",
+      "PARTIAL_SPOOF"
+    ],
+    "test_graph_modes": [
+      "CLEAN",
+      "NO_GRAPH",
+      "ATTACK_A",
+      "ATTACK_B_UNSEEN",
+      "IDENTICAL_OBSERVATION"
+    ],
+    "test_evidence_modes": [
+      "CLEAN",
+      "MISSING",
+      "PARTIAL_SPOOF",
+      "FULL_SPOOF_UNSEEN"
+    ],
+    "validation_thresholds": {
+      "M0_TEXT": 1.000001,
+      "M1_GRAPH": 1.000001,
+      "M2_EVIDENCE": 0.5576034188270569,
+      "M3_FIXED_50": 0.6086628437042236,
+      "M4_RELIABILITY_GATE": 0.6134109497070312,
+      "M5_EDGE_TRUST_GNN": 0.5470963716506958,
+      "ORACLE_EXPERT_BOUND": 0.41124385595321655
+    }
+  },
+  {
+    "seed": 42,
+    "fold": 1,
+    "train_case_ids": [
+      "dev::5ea2d97dc9e77c0009cdae67",
+      "dev::5eb29885c9e77c0008d927bf",
+      "dev::5ec5598ec9e77c000842c6d7",
+      "dev::5ece9463c9e77c0008467887",
+      "test::5ea2d97dc9e77c0009cdaa51",
+      "test::5ec7d50cc9e77c00084411c4"
+    ],
+    "validation_case_ids": [
+      "dev::5eb29883c9e77c0008d92383",
+      "dev::5eb29889c9e77c0008d94379"
+    ],
+    "test_case_ids": [
+      "dev::5ebbf32ac9e77c0009294e95",
+      "test::5ebbf32bc9e77c00092951e6"
+    ],
+    "train_graph_modes": [
+      "CLEAN",
+      "NO_GRAPH",
+      "ATTACK_A"
+    ],
+    "train_evidence_modes": [
+      "CLEAN",
+      "MISSING",
+      "PARTIAL_SPOOF"
+    ],
+    "test_graph_modes": [
+      "CLEAN",
+      "NO_GRAPH",
+      "ATTACK_A",
+      "ATTACK_B_UNSEEN",
+      "IDENTICAL_OBSERVATION"
+    ],
+    "test_evidence_modes": [
+      "CLEAN",
+      "MISSING",
+      "PARTIAL_SPOOF",
+      "FULL_SPOOF_UNSEEN"
+    ],
+    "validation_thresholds": {
+      "M0_TEXT": 1.000001,
+      "M1_GRAPH": 1.000001,
+      "M2_EVIDENCE": 0.5398502349853516,
+      "M3_FIXED_50": 0.7142302393913269,
+      "M4_RELIABILITY_GATE": 0.6212537288665771,
+      "M5_EDGE_TRUST_GNN": 0.5605854392051697,
+      "ORACLE_EXPERT_BOUND": 0.4725998640060425
+    }
+  },
+  {
+    "seed": 42,
+    "fold": 2,
+    "train_case_ids": [
+      "dev::5ea2d97dc9e77c0009cdae67",
+      "dev::5ebbf32ac9e77c0009294e95",
+      "dev::5ece9463c9e77c0008467887",
+      "test::5ea2d97dc9e77c0009cdaa51",
+      "test::5ebbf32bc9e77c00092951e6",
+      "test::5ec7d50cc9e77c00084411c4"
+    ],
+    "validation_case_ids": [
+      "dev::5eb29885c9e77c0008d927bf",
+      "dev::5ec5598ec9e77c000842c6d7"
+    ],
+    "test_case_ids": [
+      "dev::5eb29883c9e77c0008d92383",
+      "dev::5eb29889c9e77c0008d94379"
+    ],
+    "train_graph_modes": [
+      "CLEAN",
+      "NO_GRAPH",
+      "ATTACK_A"
+    ],
+    "train_evidence_modes": [
+      "CLEAN",
+      "MISSING",
+      "PARTIAL_SPOOF"
+    ],
+    "test_graph_modes": [
+      "CLEAN",
+      "NO_GRAPH",
+      "ATTACK_A",
+      "ATTACK_B_UNSEEN",
+      "IDENTICAL_OBSERVATION"
+    ],
+    "test_evidence_modes": [
+      "CLEAN",
+      "MISSING",
+      "PARTIAL_SPOOF",
+      "FULL_SPOOF_UNSEEN"
+    ],
+    "validation_thresholds": {
+      "M0_TEXT": 1.000001,
+      "M1_GRAPH": 1.000001,
+      "M2_EVIDENCE": 0.6385490298271179,
+      "M3_FIXED_50": 0.6326791644096375,
+      "M4_RELIABILITY_GATE": 0.5911175608634949,
+      "M5_EDGE_TRUST_GNN": 0.5432734489440918,
+      "ORACLE_EXPERT_BOUND": 0.4660934805870056
+    }
+  },
+  {
+    "seed": 42,
+    "fold": 3,
+    "train_case_ids": [
+      "dev::5eb29883c9e77c0008d92383",
+      "dev::5eb29889c9e77c0008d94379",
+      "dev::5ebbf32ac9e77c0009294e95",
+      "test::5ea2d97dc9e77c0009cdaa51",
+      "test::5ebbf32bc9e77c00092951e6",
+      "test::5ec7d50cc9e77c00084411c4"
+    ],
+    "validation_case_ids": [
+      "dev::5ea2d97dc9e77c0009cdae67",
+      "dev::5ece9463c9e77c0008467887"
+    ],
+    "test_case_ids": [
+      "dev::5eb29885c9e77c0008d927bf",
+      "dev::5ec5598ec9e77c000842c6d7"
+    ],
+    "train_graph_modes": [
+      "CLEAN",
+      "NO_GRAPH",
+      "ATTACK_A"
+    ],
+    "train_evidence_modes": [
+      "CLEAN",
+      "MISSING",
+      "PARTIAL_SPOOF"
+    ],
+    "test_graph_modes": [
+      "CLEAN",
+      "NO_GRAPH",
+      "ATTACK_A",
+      "ATTACK_B_UNSEEN",
+      "IDENTICAL_OBSERVATION"
+    ],
+    "test_evidence_modes": [
+      "CLEAN",
+      "MISSING",
+      "PARTIAL_SPOOF",
+      "FULL_SPOOF_UNSEEN"
+    ],
+    "validation_thresholds": {
+      "M0_TEXT": 1.000001,
+      "M1_GRAPH": 1.000001,
+      "M2_EVIDENCE": 0.6625410914421082,
+      "M3_FIXED_50": 0.6378351449966431,
+      "M4_RELIABILITY_GATE": 0.6383395195007324,
+      "M5_EDGE_TRUST_GNN": 0.630975604057312,
+      "ORACLE_EXPERT_BOUND": 0.39893639087677
+    }
+  },
+  {
+    "seed": 42,
+    "fold": 4,
+    "train_case_ids": [
+      "dev::5eb29883c9e77c0008d92383",
+      "dev::5eb29885c9e77c0008d927bf",
+      "dev::5eb29889c9e77c0008d94379",
+      "dev::5ebbf32ac9e77c0009294e95",
+      "dev::5ec5598ec9e77c000842c6d7",
+      "test::5ebbf32bc9e77c00092951e6"
+    ],
+    "validation_case_ids": [
+      "test::5ea2d97dc9e77c0009cdaa51",
+      "test::5ec7d50cc9e77c00084411c4"
+    ],
+    "test_case_ids": [
+      "dev::5ea2d97dc9e77c0009cdae67",
+      "dev::5ece9463c9e77c0008467887"
+    ],
+    "train_graph_modes": [
+      "CLEAN",
+      "NO_GRAPH",
+      "ATTACK_A"
+    ],
+    "train_evidence_modes": [
+      "CLEAN",
+      "MISSING",
+      "PARTIAL_SPOOF"
+    ],
+    "test_graph_modes": [
+      "CLEAN",
+      "NO_GRAPH",
+      "ATTACK_A",
+      "ATTACK_B_UNSEEN",
+      "IDENTICAL_OBSERVATION"
+    ],
+    "test_evidence_modes": [
+      "CLEAN",
+      "MISSING",
+      "PARTIAL_SPOOF",
+      "FULL_SPOOF_UNSEEN"
+    ],
+    "validation_thresholds": {
+      "M0_TEXT": 1.000001,
+      "M1_GRAPH": 1.000001,
+      "M2_EVIDENCE": 0.7540010213851929,
+      "M3_FIXED_50": 0.5889235734939575,
+      "M4_RELIABILITY_GATE": 0.6593131422996521,
+      "M5_EDGE_TRUST_GNN": 0.678612232208252,
+      "ORACLE_EXPERT_BOUND": 0.4349851608276367
+    }
+  },
+  {
+    "seed": 42,
+    "fold": 5,
+    "train_case_ids": [
+      "dev::5ea2d97dc9e77c0009cdae67",
+      "dev::5eb29883c9e77c0008d92383",
+      "dev::5eb29885c9e77c0008d927bf",
+      "dev::5eb29889c9e77c0008d94379",
+      "dev::5ec5598ec9e77c000842c6d7",
+      "dev::5ece9463c9e77c0008467887"
+    ],
+    "validation_case_ids": [
+      "dev::5ebbf32ac9e77c0009294e95",
+      "test::5ebbf32bc9e77c00092951e6"
+    ],
+    "test_case_ids": [
+      "test::5ea2d97dc9e77c0009cdaa51",
+      "test::5ec7d50cc9e77c00084411c4"
+    ],
+    "train_graph_modes": [
+      "CLEAN",
+      "NO_GRAPH",
+      "ATTACK_A"
+    ],
+    "train_evidence_modes": [
+      "CLEAN",
+      "MISSING",
+      "PARTIAL_SPOOF"
+    ],
+    "test_graph_modes": [
+      "CLEAN",
+      "NO_GRAPH",
+      "ATTACK_A",
+      "ATTACK_B_UNSEEN",
+      "IDENTICAL_OBSERVATION"
+    ],
+    "test_evidence_modes": [
+      "CLEAN",
+      "MISSING",
+      "PARTIAL_SPOOF",
+      "FULL_SPOOF_UNSEEN"
+    ],
+    "validation_thresholds": {
+      "M0_TEXT": 1.000001,
+      "M1_GRAPH": 1.000001,
+      "M2_EVIDENCE": 0.6299604177474976,
+      "M3_FIXED_50": 0.6183243989944458,
+      "M4_RELIABILITY_GATE": 0.6491484045982361,
+      "M5_EDGE_TRUST_GNN": 0.652214527130127,
+      "ORACLE_EXPERT_BOUND": 0.38066112995147705
+    }
+  }
+]

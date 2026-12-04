@@ -1,0 +1,10 @@
+{
+  "input_chains": 47,
+  "extractable_chains": 47,
+  "transitions": 188,
+  "transitions_with_comparable_text": 0,
+  "detected_text_changes": 0,
+  "verified_unsupported_origins": 0,
+  "verified_real_propagation_dags": 0,
+  "automatic_gold_assignment": false
+}

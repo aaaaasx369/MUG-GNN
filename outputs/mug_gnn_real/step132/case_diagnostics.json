@@ -1,0 +1,28 @@
+{
+  "P002_GERMANWINGS": {
+    "real_nodes": 21,
+    "real_reply_edges": 20,
+    "root_id": "581293286268129280",
+    "root_time_utc": "2015-03-27T03:14:54Z",
+    "root_text": "GERMAN NEWS: Co-Pilot of Germanwings Airbus Was MUSLIM CONVERT. Can any muslim be trusted near an airplane now?",
+    "priority_nodes": 6,
+    "non_root_origin_gold": 0,
+    "verified_origin_gold": 0,
+    "allow_no_observed_origin": true,
+    "claim_transmission_verified": 0,
+    "observed_first_origin": "UNKNOWN"
+  },
+  "P003_BANKSY": {
+    "real_nodes": 22,
+    "real_reply_edges": 21,
+    "root_id": "553152395371630592",
+    "root_time_utc": "2015-01-08T11:33:02Z",
+    "root_text": "This widely shared cartoon about the #CharlieHebdo attack is actually by @LucilleClerc and not #Banksy http://t.co/HxKI8pefcU",
+    "priority_nodes": 5,
+    "non_root_origin_gold": 0,
+    "verified_origin_gold": 0,
+    "allow_no_observed_origin": true,
+    "claim_transmission_verified": 0,
+    "observed_first_origin": "UNKNOWN"
+  }
+}

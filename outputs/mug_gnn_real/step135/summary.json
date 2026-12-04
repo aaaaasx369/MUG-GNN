@@ -1,0 +1,24 @@
+{
+  "scope": "existing",
+  "threads_available": 35,
+  "threads_analyzed": 34,
+  "threads_failed": 1,
+  "real_nodes_analyzed": 1290,
+  "real_edges_analyzed": 1256,
+  "nonroot_claim_fragments": 984,
+  "nonroot_novelty_candidates": 836,
+  "assertive_novel_nonroot_candidates": 353,
+  "shortlisted_review_tasks": 40,
+  "shortlist_distinct_threads": 17,
+  "shortlist_distinct_events": 5,
+  "verified_nonroot_unsupported_origins": 0,
+  "verified_global_origins": 0,
+  "graph_necessity_demonstrated": false,
+  "limitations": [
+    "Novelty is lexical and may miss paraphrases.",
+    "Fragments may contain multiple claims.",
+    "A novel assertion is not necessarily false.",
+    "PHEME False applies at the thread level.",
+    "Every first-origin label requires independent review."
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "source_step150_cases": 704,
+  "source_families": 176,
+  "source_threads": 30,
+  "events": 7,
+  "generated_cases": 3992,
+  "conditions": {
+    "LOCAL": 1408,
+    "CROSS_ONE": 1408,
+    "CROSS_OTHER": 1176
+  },
+  "rules": {
+    "ANY": 1996,
+    "ALL_TWO": 1996
+  },
+  "origin_counts": {
+    "0": 822,
+    "2": 2172,
+    "1": 998
+  },
+  "gold_changing_counterfactual_pairs": 646,
+  "cases_with_propagation": 2153,
+  "reply_topology_preserved": true,
+  "reference_edges_controlled": true,
+  "natural_language_templates_controlled": true,
+  "natural_real_world_origin_gold": false,
+  "mutation_types": [
+    "NUMERIC",
+    "TEMPORAL",
+    "LOCATION",
+    "ENTITY",
+    "STATUS"
+  ],
+  "protocol": "event_type_template",
+  "smoke": false,
+  "models": [
+    "NodeText",
+    "ParentText",
+    "PathGRU",
+    "EvidenceGRU",
+    "EvidenceTransformer",
+    "EdgeGNN_2",
+    "EdgeGNN_4",
+    "EdgeGNN_6"
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "epochs": 40,
+  "completed_folds": 7,
+  "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+  "frozen_encoder": true,
+  "artificial_role_as_model_input": false,
+  "gold_as_model_input": false,
+  "scenario_as_model_input": false,
+  "mutation_type_as_model_input": false,
+  "rule_supplied_as_natural_language": true,
+  "test_parameter_selection": false,
+  "pretraining_data_overlap": "UNKNOWN",
+  "evidence_gru_receives_cross_paths": true,
+  "transformer_receives_cross_paths": true,
+  "original_reply_graph_preserved": true,
+  "injected_reference_edges": true,
+  "independent_real_world_gold": false,
+  "prediction_rows": 115536,
+  "node_prediction_rows": 5119896,
+  "fold_details": [
+    {
+      "fold": 0,
+      "test_event": "charliehebdo",
+      "train_cases": 3544,
+      "test_cases": 448,
+      "heldout_type": "NUMERIC",
+      "heldout_rule": null,
+      "train_templates": "train",
+      "test_templates": "unseen",
+      "thread_overlap": 0,
+      "family_overlap": 0
+    },
+    {
+      "fold": 1,
+      "test_event": "ebola-essien",
+      "train_cases": 3920,
+      "test_cases": 72,
+      "heldout_type": "TEMPORAL",
+      "heldout_rule": null,
+      "train_templates": "train",
+      "test_templates": "unseen",
+      "thread_overlap": 0,
+      "family_overlap": 0
+    },
+    {
+      "fold": 2,
+      "test_event": "ferguson",
+      "train_cases": 2392,
+      "test_cases": 1600,
+      "heldout_type": "LOCATION",
+      "heldout_rule": null,
+      "train_templates": "train",
+      "test_templates": "unseen",
+      "thread_overlap": 0,
+      "family_overlap": 0
+    },
+    {
+      "fold": 3,
+      "test_event": "germanwings-crash",
+      "train_cases": 3744,
+      "test_cases": 248,
+      "heldout_type": "ENTITY",
+      "heldout_rule": null,
+      "train_templates": "train",
+      "test_templates": "unseen",
+      "thread_overlap": 0,
+      "family_overlap": 0
+    },
+    {
+      "fold": 4,
+      "test_event": "ottawashooting",
+      "train_cases": 3272,
+      "test_cases": 720,
+      "heldout_type": "STATUS",
+      "heldout_rule": null,
+      "train_templates": "train",
+      "test_templates": "unseen",
+      "thread_overlap": 0,
+      "family_overlap": 0
+    },
+    {
+      "fold": 5,
+      "test_event": "prince-toronto",
+      "train_cases": 3912,
+      "test_cases": 80,
+      "heldout_type": "NUMERIC",
+      "heldout_rule": null,
+      "train_templates": "train",
+      "test_templates": "unseen",
+      "thread_overlap": 0,
+      "family_overlap": 0
+    },
+    {
+      "fold": 6,
+      "test_event": "sydneysiege",
+      "train_cases": 3168,
+      "test_cases": 824,
+      "heldout_type": "TEMPORAL",
+      "heldout_rule": null,
+      "train_templates": "train",
+      "test_templates": "unseen",
+      "thread_overlap": 0,
+      "family_overlap": 0
+    }
+  ]
+}

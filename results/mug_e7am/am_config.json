@@ -1,0 +1,16 @@
+{
+  "version": "v7_e7am",
+  "seed": 1109,
+  "families": 300,
+  "cases_per_family": 7,
+  "text_time_pair_exact_upper_bound": 0.5,
+  "split_family_counts": {
+    "train": 210,
+    "val": 45,
+    "test": 45
+  },
+  "symbolic_support_oracle": true,
+  "real_world_semantics_validated": false,
+  "graph_necessity_beyond_controlled_setting_proven": false,
+  "dataset_hash": "d1f43c7b45f942fa8c645dd8c14f23d7867d994c0e8a57d48c87617e753c6938"
+}

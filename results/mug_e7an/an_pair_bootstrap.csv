@@ -1,0 +1,7 @@
+split,comparison,pairs,delta_both_correct,ci_low,ci_high
+val,GraphSearch - TextTemporal,45,1,1,1
+val,GraphSearch - DegreeOnly,45,1,1,1
+val,GraphSearch - GraphSearchShuffled,45,1,1,1
+test,GraphSearch - TextTemporal,45,1,1,1
+test,GraphSearch - DegreeOnly,45,1,1,1
+test,GraphSearch - GraphSearchShuffled,45,1,1,1

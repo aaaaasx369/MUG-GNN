@@ -1,0 +1,3 @@
+﻿source_tweet_id,target_tweet_id,relation,evidence,observed_reply_parent,direct_reply_to_root,textual_reuse_verified,claim_transmission_verified,unsupported_claim_gold
+544309275141885952,544309904992108545,EXPLICIT_TEXT_REUSE,"Good thing Australia has strict gun laws. ""@RT_com: Approximately 50 hostages may be held captive at #Lindt café http://t.co/1RFsbJWl7h”",544309275141885952,1,1,0,UNKNOWN
+544309275141885952,544311680893583360,EXPLICIT_TEXT_REUSE,"Via ""@RT_com: Approximately 50 hostages may be held captive at #Lindt café –  http://t.co/Zc86kcYoH3 #sydneysiege http://t.co/WrxP2c3FoC""",544309275141885952,1,1,0,UNKNOWN

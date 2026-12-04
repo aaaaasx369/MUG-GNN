@@ -1,0 +1,81 @@
+method,seed,strategy,config,val_nonempty_exact,val_edge_f1
+independent_mlp,11,threshold,"{""strategy"": ""threshold"", ""threshold"": 0.9174347910881046, ""cap"": 5}",0.24734982332155478,0.4238921001926782
+independent_mlp,11,fixed_topk,"{""strategy"": ""fixed_topk"", ""threshold"": 0.43837717473506926, ""cap"": 1}",0.24381625441696114,0.38911290322580644
+independent_mlp,11,relative,"{""strategy"": ""relative"", ""threshold"": 0.43837717473506926, ""cap"": 5, ""ratio"": 0.97}",0.2791519434628975,0.46880570409982175
+independent_mlp,11,gap,"{""strategy"": ""gap"", ""threshold"": 0.43837717473506926, ""cap"": 5, ""gap"": 0.05}",0.2826855123674912,0.49553208773354995
+independent_mlp,22,threshold,"{""strategy"": ""threshold"", ""threshold"": 0.40559400057792666, ""cap"": 1}",0.24734982332155478,0.3895582329317269
+independent_mlp,22,fixed_topk,"{""strategy"": ""fixed_topk"", ""threshold"": 0.40559400057792666, ""cap"": 1}",0.24734982332155478,0.3895582329317269
+independent_mlp,22,relative,"{""strategy"": ""relative"", ""threshold"": 0.742383560299874, ""cap"": 5, ""ratio"": 0.97}",0.27208480565371024,0.47335140018066846
+independent_mlp,22,gap,"{""strategy"": ""gap"", ""threshold"": 0.742383560299874, ""cap"": 5, ""gap"": 0.02}",0.26855123674911663,0.4706959706959707
+independent_mlp,33,threshold,"{""strategy"": ""threshold"", ""threshold"": 0.8039832976460459, ""cap"": 3}",0.24381625441696114,0.494641384995878
+independent_mlp,33,fixed_topk,"{""strategy"": ""fixed_topk"", ""threshold"": 0.6091212322711951, ""cap"": 1}",0.24028268551236748,0.3947100712105799
+independent_mlp,33,relative,"{""strategy"": ""relative"", ""threshold"": 0.6091212322711951, ""cap"": 4, ""ratio"": 0.97}",0.2756183745583039,0.4724689165186501
+independent_mlp,33,gap,"{""strategy"": ""gap"", ""threshold"": 0.6091212322711951, ""cap"": 3, ""gap"": 0.05}",0.2791519434628975,0.49101796407185627
+independent_mlp,44,threshold,"{""strategy"": ""threshold"", ""threshold"": 0.4004378983527425, ""cap"": 1}",0.24381625441696114,0.3939393939393939
+independent_mlp,44,fixed_topk,"{""strategy"": ""fixed_topk"", ""threshold"": 0.4004378983527425, ""cap"": 1}",0.24381625441696114,0.3939393939393939
+independent_mlp,44,relative,"{""strategy"": ""relative"", ""threshold"": 0.4004378983527425, ""cap"": 5, ""ratio"": 0.97}",0.2791519434628975,0.47909407665505227
+independent_mlp,44,gap,"{""strategy"": ""gap"", ""threshold"": 0.4004378983527425, ""cap"": 5, ""gap"": 0.02}",0.2756183745583039,0.4702750665483585
+independent_mlp,55,threshold,"{""strategy"": ""threshold"", ""threshold"": 0.9379143176078799, ""cap"": 4}",0.24381625441696114,0.41941747572815535
+independent_mlp,55,fixed_topk,"{""strategy"": ""fixed_topk"", ""threshold"": 0.4898347245752816, ""cap"": 1}",0.24028268551236748,0.38911290322580644
+independent_mlp,55,relative,"{""strategy"": ""relative"", ""threshold"": 0.6182403590679169, ""cap"": 5, ""ratio"": 0.97}",0.2756183745583039,0.47867711053089645
+independent_mlp,55,gap,"{""strategy"": ""gap"", ""threshold"": 0.6182403590679169, ""cap"": 5, ""gap"": 0.02}",0.27208480565371024,0.47493403693931396
+parameter_matched_mlp,11,threshold,"{""strategy"": ""threshold"", ""threshold"": 0.9203819403648379, ""cap"": 5}",0.254416961130742,0.43888354186718
+parameter_matched_mlp,11,fixed_topk,"{""strategy"": ""fixed_topk"", ""threshold"": 0.47759507745504376, ""cap"": 1}",0.24381625441696114,0.39311043566362713
+parameter_matched_mlp,11,relative,"{""strategy"": ""relative"", ""threshold"": 0.47759507745504376, ""cap"": 5, ""ratio"": 0.97}",0.2826855123674912,0.4802804557405784
+parameter_matched_mlp,11,gap,"{""strategy"": ""gap"", ""threshold"": 0.47759507745504376, ""cap"": 3, ""gap"": 0.05}",0.2826855123674912,0.4945878434637802
+parameter_matched_mlp,22,threshold,"{""strategy"": ""threshold"", ""threshold"": 0.4303382359445095, ""cap"": 1}",0.24381625441696114,0.39307535641547864
+parameter_matched_mlp,22,fixed_topk,"{""strategy"": ""fixed_topk"", ""threshold"": 0.4303382359445095, ""cap"": 1}",0.24381625441696114,0.39307535641547864
+parameter_matched_mlp,22,relative,"{""strategy"": ""relative"", ""threshold"": 0.4303382359445095, ""cap"": 5, ""ratio"": 0.9}",0.2756183745583039,0.49539748953974894
+parameter_matched_mlp,22,gap,"{""strategy"": ""gap"", ""threshold"": 0.4303382359445095, ""cap"": 5, ""gap"": 0.05}",0.2826855123674912,0.4800693240901213
+parameter_matched_mlp,33,threshold,"{""strategy"": ""threshold"", ""threshold"": 0.9523804278373719, ""cap"": 3}",0.24381625441696114,0.4165029469548134
+parameter_matched_mlp,33,fixed_topk,"{""strategy"": ""fixed_topk"", ""threshold"": 0.4675618290305139, ""cap"": 1}",0.24381625441696114,0.3951612903225806
+parameter_matched_mlp,33,relative,"{""strategy"": ""relative"", ""threshold"": 0.4675618290305139, ""cap"": 4, ""ratio"": 0.97}",0.2791519434628975,0.47157190635451507
+parameter_matched_mlp,33,gap,"{""strategy"": ""gap"", ""threshold"": 0.4675618290305139, ""cap"": 4, ""gap"": 0.02}",0.2791519434628975,0.47058823529411764
+parameter_matched_mlp,44,threshold,"{""strategy"": ""threshold"", ""threshold"": 0.3197195534706119, ""cap"": 1}",0.24734982332155478,0.3975782038345106
+parameter_matched_mlp,44,fixed_topk,"{""strategy"": ""fixed_topk"", ""threshold"": 0.3197195534706119, ""cap"": 1}",0.24734982332155478,0.3975782038345106
+parameter_matched_mlp,44,relative,"{""strategy"": ""relative"", ""threshold"": 0.3197195534706119, ""cap"": 5, ""ratio"": 0.97}",0.2756183745583039,0.4551223934723481
+parameter_matched_mlp,44,gap,"{""strategy"": ""gap"", ""threshold"": 0.3197195534706119, ""cap"": 5, ""gap"": 0.05}",0.2791519434628975,0.4781144781144781
+parameter_matched_mlp,55,threshold,"{""strategy"": ""threshold"", ""threshold"": 0.8603170623779296, ""cap"": 3}",0.24381625441696114,0.4871111111111111
+parameter_matched_mlp,55,fixed_topk,"{""strategy"": ""fixed_topk"", ""threshold"": 0.41109621322155004, ""cap"": 1}",0.24381625441696114,0.39191919191919194
+parameter_matched_mlp,55,relative,"{""strategy"": ""relative"", ""threshold"": 0.41109621322155004, ""cap"": 5, ""ratio"": 0.97}",0.2756183745583039,0.47007042253521125
+parameter_matched_mlp,55,gap,"{""strategy"": ""gap"", ""threshold"": 0.580741917788983, ""cap"": 5, ""gap"": 0.02}",0.27208480565371024,0.4657039711191336
+real_graph_gnn,11,threshold,"{""strategy"": ""threshold"", ""threshold"": 0.9226253242492676, ""cap"": 5}",0.26148409893992935,0.4465832531280077
+real_graph_gnn,11,fixed_topk,"{""strategy"": ""fixed_topk"", ""threshold"": 0.6117027462124828, ""cap"": 1}",0.24381625441696114,0.38703140830800403
+real_graph_gnn,11,relative,"{""strategy"": ""relative"", ""threshold"": 0.6117027462124828, ""cap"": 5, ""ratio"": 0.97}",0.2826855123674912,0.47619047619047616
+real_graph_gnn,11,gap,"{""strategy"": ""gap"", ""threshold"": 0.6117027462124828, ""cap"": 5, ""gap"": 0.05}",0.27208480565371024,0.5
+real_graph_gnn,22,threshold,"{""strategy"": ""threshold"", ""threshold"": 0.9413995375633241, ""cap"": 2}",0.2508833922261484,0.4264264264264264
+real_graph_gnn,22,fixed_topk,"{""strategy"": ""fixed_topk"", ""threshold"": 0.8042200896739959, ""cap"": 1}",0.24381625441696114,0.38075742067553736
+real_graph_gnn,22,relative,"{""strategy"": ""relative"", ""threshold"": 0.8042200896739959, ""cap"": 5, ""ratio"": 0.97}",0.2826855123674912,0.4797979797979798
+real_graph_gnn,22,gap,"{""strategy"": ""gap"", ""threshold"": 0.8042200896739959, ""cap"": 2, ""gap"": 0.02}",0.2791519434628975,0.46111619396157366
+real_graph_gnn,33,threshold,"{""strategy"": ""threshold"", ""threshold"": 0.5566428542137145, ""cap"": 1}",0.24734982332155478,0.3806646525679758
+real_graph_gnn,33,fixed_topk,"{""strategy"": ""fixed_topk"", ""threshold"": 0.5566428542137145, ""cap"": 1}",0.24734982332155478,0.3806646525679758
+real_graph_gnn,33,relative,"{""strategy"": ""relative"", ""threshold"": 0.5566428542137145, ""cap"": 2, ""ratio"": 0.97}",0.2791519434628975,0.4717314487632509
+real_graph_gnn,33,gap,"{""strategy"": ""gap"", ""threshold"": 0.5566428542137145, ""cap"": 2, ""gap"": 0.02}",0.2791519434628975,0.4587488667271079
+real_graph_gnn,44,threshold,"{""strategy"": ""threshold"", ""threshold"": 0.9342746853828431, ""cap"": 3}",0.26148409893992935,0.44011684518013633
+real_graph_gnn,44,fixed_topk,"{""strategy"": ""fixed_topk"", ""threshold"": 0.5189690642058848, ""cap"": 1}",0.24734982332155478,0.3834510595358224
+real_graph_gnn,44,relative,"{""strategy"": ""relative"", ""threshold"": 0.5189690642058848, ""cap"": 2, ""ratio"": 0.97}",0.2756183745583039,0.45347786811201446
+real_graph_gnn,44,gap,"{""strategy"": ""gap"", ""threshold"": 0.5189690642058848, ""cap"": 3, ""gap"": 0.02}",0.2756183745583039,0.4561717352415027
+real_graph_gnn,55,threshold,"{""strategy"": ""threshold"", ""threshold"": 0.9307052965164185, ""cap"": 5}",0.2508833922261484,0.4408084696823869
+real_graph_gnn,55,fixed_topk,"{""strategy"": ""fixed_topk"", ""threshold"": 0.5371173186302185, ""cap"": 1}",0.24734982332155478,0.38422649140546006
+real_graph_gnn,55,relative,"{""strategy"": ""relative"", ""threshold"": 0.5371173186302185, ""cap"": 5, ""ratio"": 0.97}",0.2756183745583039,0.46823324630113144
+real_graph_gnn,55,gap,"{""strategy"": ""gap"", ""threshold"": 0.5371173186302185, ""cap"": 4, ""gap"": 0.02}",0.27208480565371024,0.4687224669603524
+shuffled_graph_gnn,11,threshold,"{""strategy"": ""threshold"", ""threshold"": 0.5764439516067505, ""cap"": 1}",0.24734982332155478,0.3935091277890467
+shuffled_graph_gnn,11,fixed_topk,"{""strategy"": ""fixed_topk"", ""threshold"": 0.5764439516067505, ""cap"": 1}",0.24734982332155478,0.3935091277890467
+shuffled_graph_gnn,11,relative,"{""strategy"": ""relative"", ""threshold"": 0.5764439516067505, ""cap"": 4, ""ratio"": 0.97}",0.26855123674911663,0.4868651488616462
+shuffled_graph_gnn,11,gap,"{""strategy"": ""gap"", ""threshold"": 0.5764439516067505, ""cap"": 4, ""gap"": 0.05}",0.2756183745583039,0.500402252614642
+shuffled_graph_gnn,22,threshold,"{""strategy"": ""threshold"", ""threshold"": 0.9444361095428468, ""cap"": 4}",0.254416961130742,0.45472061657032753
+shuffled_graph_gnn,22,fixed_topk,"{""strategy"": ""fixed_topk"", ""threshold"": 0.5502825930714607, ""cap"": 1}",0.24028268551236748,0.38832997987927564
+shuffled_graph_gnn,22,relative,"{""strategy"": ""relative"", ""threshold"": 0.5502825930714607, ""cap"": 5, ""ratio"": 0.97}",0.2862190812720848,0.4914383561643836
+shuffled_graph_gnn,22,gap,"{""strategy"": ""gap"", ""threshold"": 0.5502825930714607, ""cap"": 5, ""gap"": 0.02}",0.2756183745583039,0.4826989619377163
+shuffled_graph_gnn,33,threshold,"{""strategy"": ""threshold"", ""threshold"": 0.6666388586759567, ""cap"": 1}",0.2508833922261484,0.37777777777777777
+shuffled_graph_gnn,33,fixed_topk,"{""strategy"": ""fixed_topk"", ""threshold"": 0.6666388586759567, ""cap"": 1}",0.2508833922261484,0.37777777777777777
+shuffled_graph_gnn,33,relative,"{""strategy"": ""relative"", ""threshold"": 0.6666388586759567, ""cap"": 4, ""ratio"": 0.97}",0.2756183745583039,0.49081803005008345
+shuffled_graph_gnn,33,gap,"{""strategy"": ""gap"", ""threshold"": 0.6666388586759567, ""cap"": 4, ""gap"": 0.02}",0.2791519434628975,0.4791843670348343
+shuffled_graph_gnn,44,threshold,"{""strategy"": ""threshold"", ""threshold"": 0.4595632711648945, ""cap"": 1}",0.24381625441696114,0.378
+shuffled_graph_gnn,44,fixed_topk,"{""strategy"": ""fixed_topk"", ""threshold"": 0.4595632711648945, ""cap"": 1}",0.24381625441696114,0.378
+shuffled_graph_gnn,44,relative,"{""strategy"": ""relative"", ""threshold"": 0.5158943269252779, ""cap"": 4, ""ratio"": 0.97}",0.26855123674911663,0.47619047619047616
+shuffled_graph_gnn,44,gap,"{""strategy"": ""gap"", ""threshold"": 0.5158943269252779, ""cap"": 5, ""gap"": 0.02}",0.26501766784452296,0.4641638225255973
+shuffled_graph_gnn,55,threshold,"{""strategy"": ""threshold"", ""threshold"": 0.4467230284214021, ""cap"": 1}",0.24734982332155478,0.3787575150300601
+shuffled_graph_gnn,55,fixed_topk,"{""strategy"": ""fixed_topk"", ""threshold"": 0.4467230284214021, ""cap"": 1}",0.24734982332155478,0.3787575150300601
+shuffled_graph_gnn,55,relative,"{""strategy"": ""relative"", ""threshold"": 0.4467230284214021, ""cap"": 5, ""ratio"": 0.97}",0.26855123674911663,0.4745762711864407
+shuffled_graph_gnn,55,gap,"{""strategy"": ""gap"", ""threshold"": 0.4467230284214021, ""cap"": 5, ""gap"": 0.02}",0.27208480565371024,0.459552495697074

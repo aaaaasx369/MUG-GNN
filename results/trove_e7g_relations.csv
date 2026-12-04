@@ -1,0 +1,9 @@
+method,relation,gold_links,found_at_5,recall_at_5
+independent_mlp,Compression,403,209,0.5186104218362283
+independent_mlp,Inference,161,77,0.4782608695652174
+independent_mlp,Negation,15,3,0.2
+independent_mlp,Quotation,201,193,0.9601990049751243
+candidate_gnn,Compression,403,206,0.511166253101737
+candidate_gnn,Inference,161,76,0.4720496894409938
+candidate_gnn,Negation,15,4,0.26666666666666666
+candidate_gnn,Quotation,201,193,0.9601990049751243

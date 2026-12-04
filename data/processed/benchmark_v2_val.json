@@ -1,0 +1,4681 @@
+[
+  {
+    "graph_id": "graph_0042",
+    "target": "v10",
+    "claims": [
+      {
+        "id": "v0",
+        "text": "The company may experience revenue growth.",
+        "time": 1,
+        "true_parents": [],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v1",
+        "text": "The company may experience revenue growth.",
+        "time": 2,
+        "true_parents": [],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v2",
+        "text": "The company may experience revenue growth.",
+        "time": 3,
+        "true_parents": [
+          "v1"
+        ],
+        "introduced_events": [
+          "event_0042_02"
+        ],
+        "inherited_events": [],
+        "active_events": [
+          "event_0042_02"
+        ],
+        "local_mutation": 1,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v3",
+        "text": "The company may experience revenue growth.",
+        "time": 4,
+        "true_parents": [
+          "v1"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v4",
+        "text": "The company may experience revenue growth.",
+        "time": 5,
+        "true_parents": [
+          "v1",
+          "v3"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v5",
+        "text": "The company may experience revenue growth.",
+        "time": 6,
+        "true_parents": [
+          "v3"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v6",
+        "text": "The company may experience revenue growth.",
+        "time": 7,
+        "true_parents": [
+          "v1",
+          "v2"
+        ],
+        "introduced_events": [],
+        "inherited_events": [
+          "event_0042_02"
+        ],
+        "active_events": [
+          "event_0042_02"
+        ],
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v7",
+        "text": "The company may experience revenue growth.",
+        "time": 8,
+        "true_parents": [
+          "v3"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v8",
+        "text": "The company may experience revenue growth.",
+        "time": 9,
+        "true_parents": [
+          "v3"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v9",
+        "text": "The company may experience revenue growth.",
+        "time": 10,
+        "true_parents": [
+          "v0",
+          "v4"
+        ],
+        "introduced_events": [
+          "event_0042_09"
+        ],
+        "inherited_events": [],
+        "active_events": [
+          "event_0042_09"
+        ],
+        "local_mutation": 1,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v10",
+        "text": "The company may experience revenue growth.",
+        "time": 11,
+        "true_parents": [
+          "v6",
+          "v9"
+        ],
+        "introduced_events": [],
+        "inherited_events": [
+          "event_0042_02",
+          "event_0042_09"
+        ],
+        "active_events": [
+          "event_0042_02",
+          "event_0042_09"
+        ],
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      }
+    ],
+    "events": {
+      "event_0042_02": {
+        "event_id": "event_0042_02",
+        "origin": "v2",
+        "type": "NUMERIC",
+        "description": "An unsupported numerical forecast is introduced."
+      },
+      "event_0042_09": {
+        "event_id": "event_0042_09",
+        "origin": "v9",
+        "type": "MODALITY",
+        "description": "A tentative prediction becomes a definite claim."
+      }
+    },
+    "true_edges": [
+      [
+        "v0",
+        "v9"
+      ],
+      [
+        "v1",
+        "v2"
+      ],
+      [
+        "v1",
+        "v3"
+      ],
+      [
+        "v1",
+        "v4"
+      ],
+      [
+        "v1",
+        "v6"
+      ],
+      [
+        "v2",
+        "v6"
+      ],
+      [
+        "v3",
+        "v4"
+      ],
+      [
+        "v3",
+        "v5"
+      ],
+      [
+        "v3",
+        "v7"
+      ],
+      [
+        "v3",
+        "v8"
+      ],
+      [
+        "v4",
+        "v9"
+      ],
+      [
+        "v6",
+        "v10"
+      ],
+      [
+        "v9",
+        "v10"
+      ]
+    ],
+    "observed_edges": [
+      [
+        "v0",
+        "v9"
+      ],
+      [
+        "v1",
+        "v2"
+      ],
+      [
+        "v1",
+        "v4"
+      ],
+      [
+        "v2",
+        "v6"
+      ],
+      [
+        "v3",
+        "v4"
+      ],
+      [
+        "v3",
+        "v5"
+      ],
+      [
+        "v3",
+        "v7"
+      ],
+      [
+        "v3",
+        "v8"
+      ],
+      [
+        "v9",
+        "v10"
+      ]
+    ],
+    "target_events": [
+      "event_0042_02",
+      "event_0042_09"
+    ],
+    "first_mutation_ground_truth": {
+      "event_0042_02": "v2",
+      "event_0042_09": "v9"
+    }
+  },
+  {
+    "graph_id": "graph_0038",
+    "target": "v7",
+    "claims": [
+      {
+        "id": "v0",
+        "text": "The company may experience revenue growth.",
+        "time": 1,
+        "true_parents": [],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v1",
+        "text": "The company may experience revenue growth.",
+        "time": 2,
+        "true_parents": [],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v2",
+        "text": "The company may experience revenue growth.",
+        "time": 3,
+        "true_parents": [
+          "v0",
+          "v1"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v3",
+        "text": "The company may experience revenue growth.",
+        "time": 4,
+        "true_parents": [
+          "v0",
+          "v2"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v4",
+        "text": "The company may experience revenue growth.",
+        "time": 5,
+        "true_parents": [
+          "v2",
+          "v3"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v5",
+        "text": "The company may experience revenue growth.",
+        "time": 6,
+        "true_parents": [
+          "v2",
+          "v3",
+          "v4"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v6",
+        "text": "The company may experience revenue growth.",
+        "time": 7,
+        "true_parents": [
+          "v3",
+          "v4"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v7",
+        "text": "The company may experience revenue growth.",
+        "time": 8,
+        "true_parents": [
+          "v1",
+          "v6"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      }
+    ],
+    "events": {},
+    "true_edges": [
+      [
+        "v0",
+        "v2"
+      ],
+      [
+        "v0",
+        "v3"
+      ],
+      [
+        "v1",
+        "v2"
+      ],
+      [
+        "v1",
+        "v7"
+      ],
+      [
+        "v2",
+        "v3"
+      ],
+      [
+        "v2",
+        "v4"
+      ],
+      [
+        "v2",
+        "v5"
+      ],
+      [
+        "v3",
+        "v4"
+      ],
+      [
+        "v3",
+        "v5"
+      ],
+      [
+        "v3",
+        "v6"
+      ],
+      [
+        "v4",
+        "v5"
+      ],
+      [
+        "v4",
+        "v6"
+      ],
+      [
+        "v6",
+        "v7"
+      ]
+    ],
+    "observed_edges": [
+      [
+        "v0",
+        "v2"
+      ],
+      [
+        "v0",
+        "v3"
+      ],
+      [
+        "v1",
+        "v7"
+      ],
+      [
+        "v2",
+        "v3"
+      ],
+      [
+        "v2",
+        "v5"
+      ],
+      [
+        "v3",
+        "v5"
+      ],
+      [
+        "v3",
+        "v6"
+      ],
+      [
+        "v4",
+        "v5"
+      ],
+      [
+        "v4",
+        "v6"
+      ],
+      [
+        "v6",
+        "v7"
+      ]
+    ],
+    "target_events": [],
+    "first_mutation_ground_truth": {}
+  },
+  {
+    "graph_id": "graph_0074",
+    "target": "v13",
+    "claims": [
+      {
+        "id": "v0",
+        "text": "The company may experience revenue growth.",
+        "time": 1,
+        "true_parents": [],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v1",
+        "text": "The company may experience revenue growth.",
+        "time": 2,
+        "true_parents": [],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v2",
+        "text": "The company may experience revenue growth.",
+        "time": 3,
+        "true_parents": [
+          "v1"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v3",
+        "text": "The company may experience revenue growth.",
+        "time": 4,
+        "true_parents": [
+          "v0",
+          "v1",
+          "v2"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v4",
+        "text": "The company may experience revenue growth.",
+        "time": 5,
+        "true_parents": [
+          "v2"
+        ],
+        "introduced_events": [
+          "event_0074_04"
+        ],
+        "inherited_events": [],
+        "active_events": [
+          "event_0074_04"
+        ],
+        "local_mutation": 1,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v5",
+        "text": "The company may experience revenue growth.",
+        "time": 6,
+        "true_parents": [
+          "v2",
+          "v4"
+        ],
+        "introduced_events": [
+          "event_0074_05"
+        ],
+        "inherited_events": [
+          "event_0074_04"
+        ],
+        "active_events": [
+          "event_0074_04",
+          "event_0074_05"
+        ],
+        "local_mutation": 1,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v6",
+        "text": "The company may experience revenue growth.",
+        "time": 7,
+        "true_parents": [
+          "v1",
+          "v4"
+        ],
+        "introduced_events": [
+          "event_0074_06"
+        ],
+        "inherited_events": [
+          "event_0074_04"
+        ],
+        "active_events": [
+          "event_0074_04",
+          "event_0074_06"
+        ],
+        "local_mutation": 1,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v7",
+        "text": "The company may experience revenue growth.",
+        "time": 8,
+        "true_parents": [
+          "v4"
+        ],
+        "introduced_events": [
+          "event_0074_07"
+        ],
+        "inherited_events": [
+          "event_0074_04"
+        ],
+        "active_events": [
+          "event_0074_04",
+          "event_0074_07"
+        ],
+        "local_mutation": 1,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v8",
+        "text": "The company may experience revenue growth.",
+        "time": 9,
+        "true_parents": [
+          "v5",
+          "v7"
+        ],
+        "introduced_events": [],
+        "inherited_events": [
+          "event_0074_04",
+          "event_0074_05",
+          "event_0074_07"
+        ],
+        "active_events": [
+          "event_0074_04",
+          "event_0074_05",
+          "event_0074_07"
+        ],
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v9",
+        "text": "The company may experience revenue growth.",
+        "time": 10,
+        "true_parents": [
+          "v2"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v10",
+        "text": "The company may experience revenue growth.",
+        "time": 11,
+        "true_parents": [
+          "v1",
+          "v5"
+        ],
+        "introduced_events": [
+          "event_0074_10"
+        ],
+        "inherited_events": [
+          "event_0074_04",
+          "event_0074_05"
+        ],
+        "active_events": [
+          "event_0074_04",
+          "event_0074_05",
+          "event_0074_10"
+        ],
+        "local_mutation": 1,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v11",
+        "text": "The company may experience revenue growth.",
+        "time": 12,
+        "true_parents": [
+          "v7",
+          "v8"
+        ],
+        "introduced_events": [],
+        "inherited_events": [
+          "event_0074_04",
+          "event_0074_05",
+          "event_0074_07"
+        ],
+        "active_events": [
+          "event_0074_04",
+          "event_0074_05",
+          "event_0074_07"
+        ],
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v12",
+        "text": "The company may experience revenue growth.",
+        "time": 13,
+        "true_parents": [
+          "v10",
+          "v6"
+        ],
+        "introduced_events": [
+          "event_0074_12"
+        ],
+        "inherited_events": [
+          "event_0074_04",
+          "event_0074_05",
+          "event_0074_06",
+          "event_0074_10"
+        ],
+        "active_events": [
+          "event_0074_04",
+          "event_0074_05",
+          "event_0074_06",
+          "event_0074_10",
+          "event_0074_12"
+        ],
+        "local_mutation": 1,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v13",
+        "text": "The company may experience revenue growth.",
+        "time": 14,
+        "true_parents": [
+          "v4",
+          "v8"
+        ],
+        "introduced_events": [
+          "event_0074_13"
+        ],
+        "inherited_events": [
+          "event_0074_04",
+          "event_0074_05",
+          "event_0074_07"
+        ],
+        "active_events": [
+          "event_0074_04",
+          "event_0074_05",
+          "event_0074_07",
+          "event_0074_13"
+        ],
+        "local_mutation": 1,
+        "inherited_unsupported": 1
+      }
+    ],
+    "events": {
+      "event_0074_04": {
+        "event_id": "event_0074_04",
+        "origin": "v4",
+        "type": "NUMERIC",
+        "description": "An unsupported numerical forecast is introduced."
+      },
+      "event_0074_05": {
+        "event_id": "event_0074_05",
+        "origin": "v5",
+        "type": "NUMERIC",
+        "description": "An unsupported numerical forecast is introduced."
+      },
+      "event_0074_06": {
+        "event_id": "event_0074_06",
+        "origin": "v6",
+        "type": "NUMERIC",
+        "description": "An unsupported numerical forecast is introduced."
+      },
+      "event_0074_07": {
+        "event_id": "event_0074_07",
+        "origin": "v7",
+        "type": "NUMERIC",
+        "description": "An unsupported numerical forecast is introduced."
+      },
+      "event_0074_10": {
+        "event_id": "event_0074_10",
+        "origin": "v10",
+        "type": "NUMERIC",
+        "description": "An unsupported numerical forecast is introduced."
+      },
+      "event_0074_12": {
+        "event_id": "event_0074_12",
+        "origin": "v12",
+        "type": "CAUSAL",
+        "description": "An unsupported causal relationship is asserted."
+      },
+      "event_0074_13": {
+        "event_id": "event_0074_13",
+        "origin": "v13",
+        "type": "MODALITY",
+        "description": "A tentative prediction becomes a definite claim."
+      }
+    },
+    "true_edges": [
+      [
+        "v0",
+        "v3"
+      ],
+      [
+        "v1",
+        "v2"
+      ],
+      [
+        "v1",
+        "v3"
+      ],
+      [
+        "v1",
+        "v6"
+      ],
+      [
+        "v1",
+        "v10"
+      ],
+      [
+        "v2",
+        "v3"
+      ],
+      [
+        "v2",
+        "v4"
+      ],
+      [
+        "v2",
+        "v5"
+      ],
+      [
+        "v2",
+        "v9"
+      ],
+      [
+        "v4",
+        "v5"
+      ],
+      [
+        "v4",
+        "v6"
+      ],
+      [
+        "v4",
+        "v7"
+      ],
+      [
+        "v4",
+        "v13"
+      ],
+      [
+        "v5",
+        "v8"
+      ],
+      [
+        "v5",
+        "v10"
+      ],
+      [
+        "v6",
+        "v12"
+      ],
+      [
+        "v7",
+        "v8"
+      ],
+      [
+        "v7",
+        "v11"
+      ],
+      [
+        "v8",
+        "v11"
+      ],
+      [
+        "v8",
+        "v13"
+      ],
+      [
+        "v10",
+        "v12"
+      ]
+    ],
+    "observed_edges": [
+      [
+        "v1",
+        "v2"
+      ],
+      [
+        "v1",
+        "v3"
+      ],
+      [
+        "v1",
+        "v6"
+      ],
+      [
+        "v1",
+        "v10"
+      ],
+      [
+        "v2",
+        "v3"
+      ],
+      [
+        "v2",
+        "v5"
+      ],
+      [
+        "v2",
+        "v9"
+      ],
+      [
+        "v4",
+        "v6"
+      ],
+      [
+        "v4",
+        "v7"
+      ],
+      [
+        "v4",
+        "v13"
+      ],
+      [
+        "v5",
+        "v8"
+      ],
+      [
+        "v5",
+        "v10"
+      ],
+      [
+        "v6",
+        "v12"
+      ],
+      [
+        "v7",
+        "v8"
+      ],
+      [
+        "v8",
+        "v13"
+      ],
+      [
+        "v10",
+        "v12"
+      ]
+    ],
+    "target_events": [
+      "event_0074_04",
+      "event_0074_05",
+      "event_0074_07",
+      "event_0074_13"
+    ],
+    "first_mutation_ground_truth": {
+      "event_0074_04": "v4",
+      "event_0074_05": "v5",
+      "event_0074_07": "v7",
+      "event_0074_13": "v13"
+    }
+  },
+  {
+    "graph_id": "graph_0077",
+    "target": "v13",
+    "claims": [
+      {
+        "id": "v0",
+        "text": "The company may experience revenue growth.",
+        "time": 1,
+        "true_parents": [],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v1",
+        "text": "The company may experience revenue growth.",
+        "time": 2,
+        "true_parents": [],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v2",
+        "text": "The company may experience revenue growth.",
+        "time": 3,
+        "true_parents": [
+          "v0",
+          "v1"
+        ],
+        "introduced_events": [
+          "event_0077_02"
+        ],
+        "inherited_events": [],
+        "active_events": [
+          "event_0077_02"
+        ],
+        "local_mutation": 1,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v3",
+        "text": "The company may experience revenue growth.",
+        "time": 4,
+        "true_parents": [
+          "v0",
+          "v2"
+        ],
+        "introduced_events": [
+          "event_0077_03"
+        ],
+        "inherited_events": [
+          "event_0077_02"
+        ],
+        "active_events": [
+          "event_0077_02",
+          "event_0077_03"
+        ],
+        "local_mutation": 1,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v4",
+        "text": "The company may experience revenue growth.",
+        "time": 5,
+        "true_parents": [
+          "v0"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v5",
+        "text": "The company may experience revenue growth.",
+        "time": 6,
+        "true_parents": [
+          "v0",
+          "v3"
+        ],
+        "introduced_events": [],
+        "inherited_events": [
+          "event_0077_02",
+          "event_0077_03"
+        ],
+        "active_events": [
+          "event_0077_02",
+          "event_0077_03"
+        ],
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v6",
+        "text": "The company may experience revenue growth.",
+        "time": 7,
+        "true_parents": [
+          "v5"
+        ],
+        "introduced_events": [],
+        "inherited_events": [
+          "event_0077_02",
+          "event_0077_03"
+        ],
+        "active_events": [
+          "event_0077_02",
+          "event_0077_03"
+        ],
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v7",
+        "text": "The company may experience revenue growth.",
+        "time": 8,
+        "true_parents": [
+          "v2",
+          "v5"
+        ],
+        "introduced_events": [
+          "event_0077_07"
+        ],
+        "inherited_events": [
+          "event_0077_02",
+          "event_0077_03"
+        ],
+        "active_events": [
+          "event_0077_02",
+          "event_0077_03",
+          "event_0077_07"
+        ],
+        "local_mutation": 1,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v8",
+        "text": "The company may experience revenue growth.",
+        "time": 9,
+        "true_parents": [
+          "v2"
+        ],
+        "introduced_events": [
+          "event_0077_08"
+        ],
+        "inherited_events": [
+          "event_0077_02"
+        ],
+        "active_events": [
+          "event_0077_02",
+          "event_0077_08"
+        ],
+        "local_mutation": 1,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v9",
+        "text": "The company may experience revenue growth.",
+        "time": 10,
+        "true_parents": [
+          "v3"
+        ],
+        "introduced_events": [],
+        "inherited_events": [
+          "event_0077_02",
+          "event_0077_03"
+        ],
+        "active_events": [
+          "event_0077_02",
+          "event_0077_03"
+        ],
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v10",
+        "text": "The company may experience revenue growth.",
+        "time": 11,
+        "true_parents": [
+          "v3",
+          "v4"
+        ],
+        "introduced_events": [],
+        "inherited_events": [
+          "event_0077_02",
+          "event_0077_03"
+        ],
+        "active_events": [
+          "event_0077_02",
+          "event_0077_03"
+        ],
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v11",
+        "text": "The company may experience revenue growth.",
+        "time": 12,
+        "true_parents": [
+          "v10"
+        ],
+        "introduced_events": [],
+        "inherited_events": [
+          "event_0077_02",
+          "event_0077_03"
+        ],
+        "active_events": [
+          "event_0077_02",
+          "event_0077_03"
+        ],
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v12",
+        "text": "The company may experience revenue growth.",
+        "time": 13,
+        "true_parents": [
+          "v0",
+          "v8"
+        ],
+        "introduced_events": [],
+        "inherited_events": [
+          "event_0077_02",
+          "event_0077_08"
+        ],
+        "active_events": [
+          "event_0077_02",
+          "event_0077_08"
+        ],
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v13",
+        "text": "The company may experience revenue growth.",
+        "time": 14,
+        "true_parents": [
+          "v1",
+          "v8"
+        ],
+        "introduced_events": [],
+        "inherited_events": [
+          "event_0077_02",
+          "event_0077_08"
+        ],
+        "active_events": [
+          "event_0077_02",
+          "event_0077_08"
+        ],
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      }
+    ],
+    "events": {
+      "event_0077_02": {
+        "event_id": "event_0077_02",
+        "origin": "v2",
+        "type": "NUMERIC",
+        "description": "An unsupported numerical forecast is introduced."
+      },
+      "event_0077_03": {
+        "event_id": "event_0077_03",
+        "origin": "v3",
+        "type": "NUMERIC",
+        "description": "An unsupported numerical forecast is introduced."
+      },
+      "event_0077_07": {
+        "event_id": "event_0077_07",
+        "origin": "v7",
+        "type": "CAUSAL",
+        "description": "An unsupported causal relationship is asserted."
+      },
+      "event_0077_08": {
+        "event_id": "event_0077_08",
+        "origin": "v8",
+        "type": "MODALITY",
+        "description": "A tentative prediction becomes a definite claim."
+      }
+    },
+    "true_edges": [
+      [
+        "v0",
+        "v2"
+      ],
+      [
+        "v0",
+        "v3"
+      ],
+      [
+        "v0",
+        "v4"
+      ],
+      [
+        "v0",
+        "v5"
+      ],
+      [
+        "v0",
+        "v12"
+      ],
+      [
+        "v1",
+        "v2"
+      ],
+      [
+        "v1",
+        "v13"
+      ],
+      [
+        "v2",
+        "v3"
+      ],
+      [
+        "v2",
+        "v7"
+      ],
+      [
+        "v2",
+        "v8"
+      ],
+      [
+        "v3",
+        "v5"
+      ],
+      [
+        "v3",
+        "v9"
+      ],
+      [
+        "v3",
+        "v10"
+      ],
+      [
+        "v4",
+        "v10"
+      ],
+      [
+        "v5",
+        "v6"
+      ],
+      [
+        "v5",
+        "v7"
+      ],
+      [
+        "v8",
+        "v12"
+      ],
+      [
+        "v8",
+        "v13"
+      ],
+      [
+        "v10",
+        "v11"
+      ]
+    ],
+    "observed_edges": [
+      [
+        "v0",
+        "v2"
+      ],
+      [
+        "v0",
+        "v3"
+      ],
+      [
+        "v0",
+        "v4"
+      ],
+      [
+        "v0",
+        "v5"
+      ],
+      [
+        "v0",
+        "v12"
+      ],
+      [
+        "v1",
+        "v2"
+      ],
+      [
+        "v2",
+        "v8"
+      ],
+      [
+        "v3",
+        "v5"
+      ],
+      [
+        "v3",
+        "v9"
+      ],
+      [
+        "v4",
+        "v10"
+      ],
+      [
+        "v5",
+        "v6"
+      ],
+      [
+        "v5",
+        "v7"
+      ],
+      [
+        "v8",
+        "v12"
+      ],
+      [
+        "v8",
+        "v13"
+      ],
+      [
+        "v10",
+        "v11"
+      ]
+    ],
+    "target_events": [
+      "event_0077_02",
+      "event_0077_08"
+    ],
+    "first_mutation_ground_truth": {
+      "event_0077_02": "v2",
+      "event_0077_08": "v8"
+    }
+  },
+  {
+    "graph_id": "graph_0004",
+    "target": "v11",
+    "claims": [
+      {
+        "id": "v0",
+        "text": "The company may experience revenue growth.",
+        "time": 1,
+        "true_parents": [],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v1",
+        "text": "The company may experience revenue growth.",
+        "time": 2,
+        "true_parents": [],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v2",
+        "text": "The company may experience revenue growth.",
+        "time": 3,
+        "true_parents": [
+          "v1"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v3",
+        "text": "The company may experience revenue growth.",
+        "time": 4,
+        "true_parents": [
+          "v1"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v4",
+        "text": "The company may experience revenue growth.",
+        "time": 5,
+        "true_parents": [
+          "v0"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v5",
+        "text": "The company may experience revenue growth.",
+        "time": 6,
+        "true_parents": [
+          "v0",
+          "v4"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v6",
+        "text": "The company may experience revenue growth.",
+        "time": 7,
+        "true_parents": [
+          "v4"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v7",
+        "text": "The company may experience revenue growth.",
+        "time": 8,
+        "true_parents": [
+          "v0",
+          "v1"
+        ],
+        "introduced_events": [
+          "event_0004_07"
+        ],
+        "inherited_events": [],
+        "active_events": [
+          "event_0004_07"
+        ],
+        "local_mutation": 1,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v8",
+        "text": "The company may experience revenue growth.",
+        "time": 9,
+        "true_parents": [
+          "v7"
+        ],
+        "introduced_events": [
+          "event_0004_08"
+        ],
+        "inherited_events": [
+          "event_0004_07"
+        ],
+        "active_events": [
+          "event_0004_07",
+          "event_0004_08"
+        ],
+        "local_mutation": 1,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v9",
+        "text": "The company may experience revenue growth.",
+        "time": 10,
+        "true_parents": [
+          "v0",
+          "v6"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v10",
+        "text": "The company may experience revenue growth.",
+        "time": 11,
+        "true_parents": [
+          "v0"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v11",
+        "text": "The company may experience revenue growth.",
+        "time": 12,
+        "true_parents": [
+          "v10",
+          "v4",
+          "v7"
+        ],
+        "introduced_events": [],
+        "inherited_events": [
+          "event_0004_07"
+        ],
+        "active_events": [
+          "event_0004_07"
+        ],
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      }
+    ],
+    "events": {
+      "event_0004_07": {
+        "event_id": "event_0004_07",
+        "origin": "v7",
+        "type": "MODALITY",
+        "description": "A tentative prediction becomes a definite claim."
+      },
+      "event_0004_08": {
+        "event_id": "event_0004_08",
+        "origin": "v8",
+        "type": "NUMERIC",
+        "description": "An unsupported numerical forecast is introduced."
+      }
+    },
+    "true_edges": [
+      [
+        "v0",
+        "v4"
+      ],
+      [
+        "v0",
+        "v5"
+      ],
+      [
+        "v0",
+        "v7"
+      ],
+      [
+        "v0",
+        "v9"
+      ],
+      [
+        "v0",
+        "v10"
+      ],
+      [
+        "v1",
+        "v2"
+      ],
+      [
+        "v1",
+        "v3"
+      ],
+      [
+        "v1",
+        "v7"
+      ],
+      [
+        "v4",
+        "v5"
+      ],
+      [
+        "v4",
+        "v6"
+      ],
+      [
+        "v4",
+        "v11"
+      ],
+      [
+        "v6",
+        "v9"
+      ],
+      [
+        "v7",
+        "v8"
+      ],
+      [
+        "v7",
+        "v11"
+      ],
+      [
+        "v10",
+        "v11"
+      ]
+    ],
+    "observed_edges": [
+      [
+        "v0",
+        "v5"
+      ],
+      [
+        "v0",
+        "v7"
+      ],
+      [
+        "v0",
+        "v9"
+      ],
+      [
+        "v1",
+        "v2"
+      ],
+      [
+        "v4",
+        "v5"
+      ],
+      [
+        "v4",
+        "v6"
+      ],
+      [
+        "v7",
+        "v8"
+      ],
+      [
+        "v10",
+        "v11"
+      ]
+    ],
+    "target_events": [
+      "event_0004_07"
+    ],
+    "first_mutation_ground_truth": {
+      "event_0004_07": "v7"
+    }
+  },
+  {
+    "graph_id": "graph_0044",
+    "target": "v7",
+    "claims": [
+      {
+        "id": "v0",
+        "text": "The company may experience revenue growth.",
+        "time": 1,
+        "true_parents": [],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v1",
+        "text": "The company may experience revenue growth.",
+        "time": 2,
+        "true_parents": [],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v2",
+        "text": "The company may experience revenue growth.",
+        "time": 3,
+        "true_parents": [
+          "v0",
+          "v1"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v3",
+        "text": "The company may experience revenue growth.",
+        "time": 4,
+        "true_parents": [
+          "v1"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v4",
+        "text": "The company may experience revenue growth.",
+        "time": 5,
+        "true_parents": [
+          "v1"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v5",
+        "text": "The company may experience revenue growth.",
+        "time": 6,
+        "true_parents": [
+          "v0",
+          "v3"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v6",
+        "text": "The company may experience revenue growth.",
+        "time": 7,
+        "true_parents": [
+          "v4"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v7",
+        "text": "The company may experience revenue growth.",
+        "time": 8,
+        "true_parents": [
+          "v6"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      }
+    ],
+    "events": {},
+    "true_edges": [
+      [
+        "v0",
+        "v2"
+      ],
+      [
+        "v0",
+        "v5"
+      ],
+      [
+        "v1",
+        "v2"
+      ],
+      [
+        "v1",
+        "v3"
+      ],
+      [
+        "v1",
+        "v4"
+      ],
+      [
+        "v3",
+        "v5"
+      ],
+      [
+        "v4",
+        "v6"
+      ],
+      [
+        "v6",
+        "v7"
+      ]
+    ],
+    "observed_edges": [
+      [
+        "v0",
+        "v2"
+      ],
+      [
+        "v1",
+        "v2"
+      ],
+      [
+        "v1",
+        "v3"
+      ],
+      [
+        "v6",
+        "v7"
+      ]
+    ],
+    "target_events": [],
+    "first_mutation_ground_truth": {}
+  },
+  {
+    "graph_id": "graph_0007",
+    "target": "v7",
+    "claims": [
+      {
+        "id": "v0",
+        "text": "The company may experience revenue growth.",
+        "time": 1,
+        "true_parents": [],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v1",
+        "text": "The company may experience revenue growth.",
+        "time": 2,
+        "true_parents": [],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v2",
+        "text": "The company may experience revenue growth.",
+        "time": 3,
+        "true_parents": [
+          "v1"
+        ],
+        "introduced_events": [
+          "event_0007_02"
+        ],
+        "inherited_events": [],
+        "active_events": [
+          "event_0007_02"
+        ],
+        "local_mutation": 1,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v3",
+        "text": "The company may experience revenue growth.",
+        "time": 4,
+        "true_parents": [
+          "v1"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v4",
+        "text": "The company may experience revenue growth.",
+        "time": 5,
+        "true_parents": [
+          "v3"
+        ],
+        "introduced_events": [
+          "event_0007_04"
+        ],
+        "inherited_events": [],
+        "active_events": [
+          "event_0007_04"
+        ],
+        "local_mutation": 1,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v5",
+        "text": "The company may experience revenue growth.",
+        "time": 6,
+        "true_parents": [
+          "v2"
+        ],
+        "introduced_events": [],
+        "inherited_events": [
+          "event_0007_02"
+        ],
+        "active_events": [
+          "event_0007_02"
+        ],
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v6",
+        "text": "The company may experience revenue growth.",
+        "time": 7,
+        "true_parents": [
+          "v0",
+          "v4"
+        ],
+        "introduced_events": [],
+        "inherited_events": [
+          "event_0007_04"
+        ],
+        "active_events": [
+          "event_0007_04"
+        ],
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v7",
+        "text": "The company may experience revenue growth.",
+        "time": 8,
+        "true_parents": [
+          "v4"
+        ],
+        "introduced_events": [],
+        "inherited_events": [
+          "event_0007_04"
+        ],
+        "active_events": [
+          "event_0007_04"
+        ],
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      }
+    ],
+    "events": {
+      "event_0007_02": {
+        "event_id": "event_0007_02",
+        "origin": "v2",
+        "type": "NUMERIC",
+        "description": "An unsupported numerical forecast is introduced."
+      },
+      "event_0007_04": {
+        "event_id": "event_0007_04",
+        "origin": "v4",
+        "type": "CAUSAL",
+        "description": "An unsupported causal relationship is asserted."
+      }
+    },
+    "true_edges": [
+      [
+        "v0",
+        "v6"
+      ],
+      [
+        "v1",
+        "v2"
+      ],
+      [
+        "v1",
+        "v3"
+      ],
+      [
+        "v2",
+        "v5"
+      ],
+      [
+        "v3",
+        "v4"
+      ],
+      [
+        "v4",
+        "v6"
+      ],
+      [
+        "v4",
+        "v7"
+      ]
+    ],
+    "observed_edges": [
+      [
+        "v1",
+        "v2"
+      ],
+      [
+        "v1",
+        "v3"
+      ],
+      [
+        "v2",
+        "v5"
+      ],
+      [
+        "v3",
+        "v4"
+      ],
+      [
+        "v4",
+        "v6"
+      ]
+    ],
+    "target_events": [
+      "event_0007_04"
+    ],
+    "first_mutation_ground_truth": {
+      "event_0007_04": "v4"
+    }
+  },
+  {
+    "graph_id": "graph_0018",
+    "target": "v12",
+    "claims": [
+      {
+        "id": "v0",
+        "text": "The company may experience revenue growth.",
+        "time": 1,
+        "true_parents": [],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v1",
+        "text": "The company may experience revenue growth.",
+        "time": 2,
+        "true_parents": [],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v2",
+        "text": "The company may experience revenue growth.",
+        "time": 3,
+        "true_parents": [
+          "v0"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v3",
+        "text": "The company may experience revenue growth.",
+        "time": 4,
+        "true_parents": [
+          "v2"
+        ],
+        "introduced_events": [
+          "event_0018_03"
+        ],
+        "inherited_events": [],
+        "active_events": [
+          "event_0018_03"
+        ],
+        "local_mutation": 1,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v4",
+        "text": "The company may experience revenue growth.",
+        "time": 5,
+        "true_parents": [
+          "v2"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v5",
+        "text": "The company may experience revenue growth.",
+        "time": 6,
+        "true_parents": [
+          "v2",
+          "v3"
+        ],
+        "introduced_events": [
+          "event_0018_05"
+        ],
+        "inherited_events": [
+          "event_0018_03"
+        ],
+        "active_events": [
+          "event_0018_03",
+          "event_0018_05"
+        ],
+        "local_mutation": 1,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v6",
+        "text": "The company may experience revenue growth.",
+        "time": 7,
+        "true_parents": [
+          "v0",
+          "v1"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v7",
+        "text": "The company may experience revenue growth.",
+        "time": 8,
+        "true_parents": [
+          "v2",
+          "v4"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v8",
+        "text": "The company may experience revenue growth.",
+        "time": 9,
+        "true_parents": [
+          "v6"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v9",
+        "text": "The company may experience revenue growth.",
+        "time": 10,
+        "true_parents": [
+          "v4",
+          "v7"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v10",
+        "text": "The company may experience revenue growth.",
+        "time": 11,
+        "true_parents": [
+          "v6"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v11",
+        "text": "The company may experience revenue growth.",
+        "time": 12,
+        "true_parents": [
+          "v1",
+          "v3",
+          "v6"
+        ],
+        "introduced_events": [],
+        "inherited_events": [
+          "event_0018_03"
+        ],
+        "active_events": [
+          "event_0018_03"
+        ],
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v12",
+        "text": "The company may experience revenue growth.",
+        "time": 13,
+        "true_parents": [
+          "v4",
+          "v9"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      }
+    ],
+    "events": {
+      "event_0018_03": {
+        "event_id": "event_0018_03",
+        "origin": "v3",
+        "type": "CAUSAL",
+        "description": "An unsupported causal relationship is asserted."
+      },
+      "event_0018_05": {
+        "event_id": "event_0018_05",
+        "origin": "v5",
+        "type": "CAUSAL",
+        "description": "An unsupported causal relationship is asserted."
+      }
+    },
+    "true_edges": [
+      [
+        "v0",
+        "v2"
+      ],
+      [
+        "v0",
+        "v6"
+      ],
+      [
+        "v1",
+        "v6"
+      ],
+      [
+        "v1",
+        "v11"
+      ],
+      [
+        "v2",
+        "v3"
+      ],
+      [
+        "v2",
+        "v4"
+      ],
+      [
+        "v2",
+        "v5"
+      ],
+      [
+        "v2",
+        "v7"
+      ],
+      [
+        "v3",
+        "v5"
+      ],
+      [
+        "v3",
+        "v11"
+      ],
+      [
+        "v4",
+        "v7"
+      ],
+      [
+        "v4",
+        "v9"
+      ],
+      [
+        "v4",
+        "v12"
+      ],
+      [
+        "v6",
+        "v8"
+      ],
+      [
+        "v6",
+        "v10"
+      ],
+      [
+        "v6",
+        "v11"
+      ],
+      [
+        "v7",
+        "v9"
+      ],
+      [
+        "v9",
+        "v12"
+      ]
+    ],
+    "observed_edges": [
+      [
+        "v0",
+        "v6"
+      ],
+      [
+        "v2",
+        "v4"
+      ],
+      [
+        "v2",
+        "v5"
+      ],
+      [
+        "v2",
+        "v7"
+      ],
+      [
+        "v4",
+        "v7"
+      ],
+      [
+        "v4",
+        "v12"
+      ],
+      [
+        "v6",
+        "v10"
+      ],
+      [
+        "v7",
+        "v9"
+      ],
+      [
+        "v9",
+        "v12"
+      ]
+    ],
+    "target_events": [],
+    "first_mutation_ground_truth": {}
+  },
+  {
+    "graph_id": "graph_0023",
+    "target": "v7",
+    "claims": [
+      {
+        "id": "v0",
+        "text": "The company may experience revenue growth.",
+        "time": 1,
+        "true_parents": [],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v1",
+        "text": "The company may experience revenue growth.",
+        "time": 2,
+        "true_parents": [],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v2",
+        "text": "The company may experience revenue growth.",
+        "time": 3,
+        "true_parents": [
+          "v1"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v3",
+        "text": "The company may experience revenue growth.",
+        "time": 4,
+        "true_parents": [
+          "v0",
+          "v1",
+          "v2"
+        ],
+        "introduced_events": [
+          "event_0023_03"
+        ],
+        "inherited_events": [],
+        "active_events": [
+          "event_0023_03"
+        ],
+        "local_mutation": 1,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v4",
+        "text": "The company may experience revenue growth.",
+        "time": 5,
+        "true_parents": [
+          "v1",
+          "v3"
+        ],
+        "introduced_events": [],
+        "inherited_events": [
+          "event_0023_03"
+        ],
+        "active_events": [
+          "event_0023_03"
+        ],
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v5",
+        "text": "The company may experience revenue growth.",
+        "time": 6,
+        "true_parents": [
+          "v0"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v6",
+        "text": "The company may experience revenue growth.",
+        "time": 7,
+        "true_parents": [
+          "v1",
+          "v3",
+          "v4"
+        ],
+        "introduced_events": [],
+        "inherited_events": [
+          "event_0023_03"
+        ],
+        "active_events": [
+          "event_0023_03"
+        ],
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v7",
+        "text": "The company may experience revenue growth.",
+        "time": 8,
+        "true_parents": [
+          "v0",
+          "v2"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      }
+    ],
+    "events": {
+      "event_0023_03": {
+        "event_id": "event_0023_03",
+        "origin": "v3",
+        "type": "MODALITY",
+        "description": "A tentative prediction becomes a definite claim."
+      }
+    },
+    "true_edges": [
+      [
+        "v0",
+        "v3"
+      ],
+      [
+        "v0",
+        "v5"
+      ],
+      [
+        "v0",
+        "v7"
+      ],
+      [
+        "v1",
+        "v2"
+      ],
+      [
+        "v1",
+        "v3"
+      ],
+      [
+        "v1",
+        "v4"
+      ],
+      [
+        "v1",
+        "v6"
+      ],
+      [
+        "v2",
+        "v3"
+      ],
+      [
+        "v2",
+        "v7"
+      ],
+      [
+        "v3",
+        "v4"
+      ],
+      [
+        "v3",
+        "v6"
+      ],
+      [
+        "v4",
+        "v6"
+      ]
+    ],
+    "observed_edges": [
+      [
+        "v0",
+        "v3"
+      ],
+      [
+        "v0",
+        "v5"
+      ],
+      [
+        "v1",
+        "v2"
+      ],
+      [
+        "v1",
+        "v4"
+      ],
+      [
+        "v1",
+        "v6"
+      ],
+      [
+        "v2",
+        "v3"
+      ],
+      [
+        "v2",
+        "v7"
+      ],
+      [
+        "v3",
+        "v4"
+      ],
+      [
+        "v3",
+        "v6"
+      ]
+    ],
+    "target_events": [],
+    "first_mutation_ground_truth": {}
+  },
+  {
+    "graph_id": "graph_0006",
+    "target": "v10",
+    "claims": [
+      {
+        "id": "v0",
+        "text": "The company may experience revenue growth.",
+        "time": 1,
+        "true_parents": [],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v1",
+        "text": "The company may experience revenue growth.",
+        "time": 2,
+        "true_parents": [],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v2",
+        "text": "The company may experience revenue growth.",
+        "time": 3,
+        "true_parents": [
+          "v0",
+          "v1"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v3",
+        "text": "The company may experience revenue growth.",
+        "time": 4,
+        "true_parents": [
+          "v2"
+        ],
+        "introduced_events": [
+          "event_0006_03"
+        ],
+        "inherited_events": [],
+        "active_events": [
+          "event_0006_03"
+        ],
+        "local_mutation": 1,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v4",
+        "text": "The company may experience revenue growth.",
+        "time": 5,
+        "true_parents": [
+          "v0",
+          "v1",
+          "v3"
+        ],
+        "introduced_events": [],
+        "inherited_events": [
+          "event_0006_03"
+        ],
+        "active_events": [
+          "event_0006_03"
+        ],
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v5",
+        "text": "The company may experience revenue growth.",
+        "time": 6,
+        "true_parents": [
+          "v0",
+          "v2"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v6",
+        "text": "The company may experience revenue growth.",
+        "time": 7,
+        "true_parents": [
+          "v0"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v7",
+        "text": "The company may experience revenue growth.",
+        "time": 8,
+        "true_parents": [
+          "v1",
+          "v5",
+          "v6"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v8",
+        "text": "The company may experience revenue growth.",
+        "time": 9,
+        "true_parents": [
+          "v5",
+          "v6"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v9",
+        "text": "The company may experience revenue growth.",
+        "time": 10,
+        "true_parents": [
+          "v2",
+          "v6"
+        ],
+        "introduced_events": [
+          "event_0006_09"
+        ],
+        "inherited_events": [],
+        "active_events": [
+          "event_0006_09"
+        ],
+        "local_mutation": 1,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v10",
+        "text": "The company may experience revenue growth.",
+        "time": 11,
+        "true_parents": [
+          "v2",
+          "v3",
+          "v8"
+        ],
+        "introduced_events": [],
+        "inherited_events": [
+          "event_0006_03"
+        ],
+        "active_events": [
+          "event_0006_03"
+        ],
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      }
+    ],
+    "events": {
+      "event_0006_03": {
+        "event_id": "event_0006_03",
+        "origin": "v3",
+        "type": "CAUSAL",
+        "description": "An unsupported causal relationship is asserted."
+      },
+      "event_0006_09": {
+        "event_id": "event_0006_09",
+        "origin": "v9",
+        "type": "NUMERIC",
+        "description": "An unsupported numerical forecast is introduced."
+      }
+    },
+    "true_edges": [
+      [
+        "v0",
+        "v2"
+      ],
+      [
+        "v0",
+        "v4"
+      ],
+      [
+        "v0",
+        "v5"
+      ],
+      [
+        "v0",
+        "v6"
+      ],
+      [
+        "v1",
+        "v2"
+      ],
+      [
+        "v1",
+        "v4"
+      ],
+      [
+        "v1",
+        "v7"
+      ],
+      [
+        "v2",
+        "v3"
+      ],
+      [
+        "v2",
+        "v5"
+      ],
+      [
+        "v2",
+        "v9"
+      ],
+      [
+        "v2",
+        "v10"
+      ],
+      [
+        "v3",
+        "v4"
+      ],
+      [
+        "v3",
+        "v10"
+      ],
+      [
+        "v5",
+        "v7"
+      ],
+      [
+        "v5",
+        "v8"
+      ],
+      [
+        "v6",
+        "v7"
+      ],
+      [
+        "v6",
+        "v8"
+      ],
+      [
+        "v6",
+        "v9"
+      ],
+      [
+        "v8",
+        "v10"
+      ]
+    ],
+    "observed_edges": [
+      [
+        "v0",
+        "v4"
+      ],
+      [
+        "v0",
+        "v5"
+      ],
+      [
+        "v1",
+        "v2"
+      ],
+      [
+        "v1",
+        "v4"
+      ],
+      [
+        "v1",
+        "v7"
+      ],
+      [
+        "v2",
+        "v3"
+      ],
+      [
+        "v3",
+        "v4"
+      ],
+      [
+        "v3",
+        "v10"
+      ],
+      [
+        "v5",
+        "v7"
+      ],
+      [
+        "v6",
+        "v7"
+      ],
+      [
+        "v6",
+        "v8"
+      ],
+      [
+        "v6",
+        "v9"
+      ],
+      [
+        "v8",
+        "v10"
+      ]
+    ],
+    "target_events": [
+      "event_0006_03"
+    ],
+    "first_mutation_ground_truth": {
+      "event_0006_03": "v3"
+    }
+  },
+  {
+    "graph_id": "graph_0026",
+    "target": "v13",
+    "claims": [
+      {
+        "id": "v0",
+        "text": "The company may experience revenue growth.",
+        "time": 1,
+        "true_parents": [],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v1",
+        "text": "The company may experience revenue growth.",
+        "time": 2,
+        "true_parents": [],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v2",
+        "text": "The company may experience revenue growth.",
+        "time": 3,
+        "true_parents": [
+          "v0",
+          "v1"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v3",
+        "text": "The company may experience revenue growth.",
+        "time": 4,
+        "true_parents": [
+          "v2"
+        ],
+        "introduced_events": [
+          "event_0026_03"
+        ],
+        "inherited_events": [],
+        "active_events": [
+          "event_0026_03"
+        ],
+        "local_mutation": 1,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v4",
+        "text": "The company may experience revenue growth.",
+        "time": 5,
+        "true_parents": [
+          "v2"
+        ],
+        "introduced_events": [
+          "event_0026_04"
+        ],
+        "inherited_events": [],
+        "active_events": [
+          "event_0026_04"
+        ],
+        "local_mutation": 1,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v5",
+        "text": "The company may experience revenue growth.",
+        "time": 6,
+        "true_parents": [
+          "v3"
+        ],
+        "introduced_events": [],
+        "inherited_events": [
+          "event_0026_03"
+        ],
+        "active_events": [
+          "event_0026_03"
+        ],
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v6",
+        "text": "The company may experience revenue growth.",
+        "time": 7,
+        "true_parents": [
+          "v5"
+        ],
+        "introduced_events": [
+          "event_0026_06"
+        ],
+        "inherited_events": [
+          "event_0026_03"
+        ],
+        "active_events": [
+          "event_0026_03",
+          "event_0026_06"
+        ],
+        "local_mutation": 1,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v7",
+        "text": "The company may experience revenue growth.",
+        "time": 8,
+        "true_parents": [
+          "v2",
+          "v3",
+          "v4"
+        ],
+        "introduced_events": [],
+        "inherited_events": [
+          "event_0026_03",
+          "event_0026_04"
+        ],
+        "active_events": [
+          "event_0026_03",
+          "event_0026_04"
+        ],
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v8",
+        "text": "The company may experience revenue growth.",
+        "time": 9,
+        "true_parents": [
+          "v5",
+          "v6"
+        ],
+        "introduced_events": [],
+        "inherited_events": [
+          "event_0026_03",
+          "event_0026_06"
+        ],
+        "active_events": [
+          "event_0026_03",
+          "event_0026_06"
+        ],
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v9",
+        "text": "The company may experience revenue growth.",
+        "time": 10,
+        "true_parents": [
+          "v8"
+        ],
+        "introduced_events": [
+          "event_0026_09"
+        ],
+        "inherited_events": [
+          "event_0026_03",
+          "event_0026_06"
+        ],
+        "active_events": [
+          "event_0026_03",
+          "event_0026_06",
+          "event_0026_09"
+        ],
+        "local_mutation": 1,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v10",
+        "text": "The company may experience revenue growth.",
+        "time": 11,
+        "true_parents": [
+          "v6"
+        ],
+        "introduced_events": [],
+        "inherited_events": [
+          "event_0026_03",
+          "event_0026_06"
+        ],
+        "active_events": [
+          "event_0026_03",
+          "event_0026_06"
+        ],
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v11",
+        "text": "The company may experience revenue growth.",
+        "time": 12,
+        "true_parents": [
+          "v0",
+          "v5"
+        ],
+        "introduced_events": [],
+        "inherited_events": [
+          "event_0026_03"
+        ],
+        "active_events": [
+          "event_0026_03"
+        ],
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v12",
+        "text": "The company may experience revenue growth.",
+        "time": 13,
+        "true_parents": [
+          "v3"
+        ],
+        "introduced_events": [],
+        "inherited_events": [
+          "event_0026_03"
+        ],
+        "active_events": [
+          "event_0026_03"
+        ],
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v13",
+        "text": "The company may experience revenue growth.",
+        "time": 14,
+        "true_parents": [
+          "v12"
+        ],
+        "introduced_events": [
+          "event_0026_13"
+        ],
+        "inherited_events": [
+          "event_0026_03"
+        ],
+        "active_events": [
+          "event_0026_03",
+          "event_0026_13"
+        ],
+        "local_mutation": 1,
+        "inherited_unsupported": 1
+      }
+    ],
+    "events": {
+      "event_0026_03": {
+        "event_id": "event_0026_03",
+        "origin": "v3",
+        "type": "NUMERIC",
+        "description": "An unsupported numerical forecast is introduced."
+      },
+      "event_0026_04": {
+        "event_id": "event_0026_04",
+        "origin": "v4",
+        "type": "MODALITY",
+        "description": "A tentative prediction becomes a definite claim."
+      },
+      "event_0026_06": {
+        "event_id": "event_0026_06",
+        "origin": "v6",
+        "type": "CAUSAL",
+        "description": "An unsupported causal relationship is asserted."
+      },
+      "event_0026_09": {
+        "event_id": "event_0026_09",
+        "origin": "v9",
+        "type": "MODALITY",
+        "description": "A tentative prediction becomes a definite claim."
+      },
+      "event_0026_13": {
+        "event_id": "event_0026_13",
+        "origin": "v13",
+        "type": "NUMERIC",
+        "description": "An unsupported numerical forecast is introduced."
+      }
+    },
+    "true_edges": [
+      [
+        "v0",
+        "v2"
+      ],
+      [
+        "v0",
+        "v11"
+      ],
+      [
+        "v1",
+        "v2"
+      ],
+      [
+        "v2",
+        "v3"
+      ],
+      [
+        "v2",
+        "v4"
+      ],
+      [
+        "v2",
+        "v7"
+      ],
+      [
+        "v3",
+        "v5"
+      ],
+      [
+        "v3",
+        "v7"
+      ],
+      [
+        "v3",
+        "v12"
+      ],
+      [
+        "v4",
+        "v7"
+      ],
+      [
+        "v5",
+        "v6"
+      ],
+      [
+        "v5",
+        "v8"
+      ],
+      [
+        "v5",
+        "v11"
+      ],
+      [
+        "v6",
+        "v8"
+      ],
+      [
+        "v6",
+        "v10"
+      ],
+      [
+        "v8",
+        "v9"
+      ],
+      [
+        "v12",
+        "v13"
+      ]
+    ],
+    "observed_edges": [
+      [
+        "v0",
+        "v2"
+      ],
+      [
+        "v0",
+        "v11"
+      ],
+      [
+        "v1",
+        "v2"
+      ],
+      [
+        "v2",
+        "v4"
+      ],
+      [
+        "v2",
+        "v7"
+      ],
+      [
+        "v3",
+        "v5"
+      ],
+      [
+        "v3",
+        "v12"
+      ],
+      [
+        "v5",
+        "v6"
+      ],
+      [
+        "v5",
+        "v8"
+      ],
+      [
+        "v5",
+        "v11"
+      ],
+      [
+        "v6",
+        "v8"
+      ],
+      [
+        "v6",
+        "v10"
+      ],
+      [
+        "v8",
+        "v9"
+      ],
+      [
+        "v12",
+        "v13"
+      ]
+    ],
+    "target_events": [
+      "event_0026_03",
+      "event_0026_13"
+    ],
+    "first_mutation_ground_truth": {
+      "event_0026_03": "v3",
+      "event_0026_13": "v13"
+    }
+  },
+  {
+    "graph_id": "graph_0071",
+    "target": "v13",
+    "claims": [
+      {
+        "id": "v0",
+        "text": "The company may experience revenue growth.",
+        "time": 1,
+        "true_parents": [],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v1",
+        "text": "The company may experience revenue growth.",
+        "time": 2,
+        "true_parents": [],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v2",
+        "text": "The company may experience revenue growth.",
+        "time": 3,
+        "true_parents": [
+          "v1"
+        ],
+        "introduced_events": [
+          "event_0071_02"
+        ],
+        "inherited_events": [],
+        "active_events": [
+          "event_0071_02"
+        ],
+        "local_mutation": 1,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v3",
+        "text": "The company may experience revenue growth.",
+        "time": 4,
+        "true_parents": [
+          "v0",
+          "v2"
+        ],
+        "introduced_events": [
+          "event_0071_03"
+        ],
+        "inherited_events": [
+          "event_0071_02"
+        ],
+        "active_events": [
+          "event_0071_02",
+          "event_0071_03"
+        ],
+        "local_mutation": 1,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v4",
+        "text": "The company may experience revenue growth.",
+        "time": 5,
+        "true_parents": [
+          "v0",
+          "v2",
+          "v3"
+        ],
+        "introduced_events": [],
+        "inherited_events": [
+          "event_0071_02",
+          "event_0071_03"
+        ],
+        "active_events": [
+          "event_0071_02",
+          "event_0071_03"
+        ],
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v5",
+        "text": "The company may experience revenue growth.",
+        "time": 6,
+        "true_parents": [
+          "v1",
+          "v2"
+        ],
+        "introduced_events": [],
+        "inherited_events": [
+          "event_0071_02"
+        ],
+        "active_events": [
+          "event_0071_02"
+        ],
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v6",
+        "text": "The company may experience revenue growth.",
+        "time": 7,
+        "true_parents": [
+          "v3"
+        ],
+        "introduced_events": [],
+        "inherited_events": [
+          "event_0071_02",
+          "event_0071_03"
+        ],
+        "active_events": [
+          "event_0071_02",
+          "event_0071_03"
+        ],
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v7",
+        "text": "The company may experience revenue growth.",
+        "time": 8,
+        "true_parents": [
+          "v0",
+          "v2",
+          "v5"
+        ],
+        "introduced_events": [],
+        "inherited_events": [
+          "event_0071_02"
+        ],
+        "active_events": [
+          "event_0071_02"
+        ],
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v8",
+        "text": "The company may experience revenue growth.",
+        "time": 9,
+        "true_parents": [
+          "v5"
+        ],
+        "introduced_events": [],
+        "inherited_events": [
+          "event_0071_02"
+        ],
+        "active_events": [
+          "event_0071_02"
+        ],
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v9",
+        "text": "The company may experience revenue growth.",
+        "time": 10,
+        "true_parents": [
+          "v6"
+        ],
+        "introduced_events": [],
+        "inherited_events": [
+          "event_0071_02",
+          "event_0071_03"
+        ],
+        "active_events": [
+          "event_0071_02",
+          "event_0071_03"
+        ],
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v10",
+        "text": "The company may experience revenue growth.",
+        "time": 11,
+        "true_parents": [
+          "v4",
+          "v7"
+        ],
+        "introduced_events": [],
+        "inherited_events": [
+          "event_0071_02",
+          "event_0071_03"
+        ],
+        "active_events": [
+          "event_0071_02",
+          "event_0071_03"
+        ],
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v11",
+        "text": "The company may experience revenue growth.",
+        "time": 12,
+        "true_parents": [
+          "v6",
+          "v7"
+        ],
+        "introduced_events": [],
+        "inherited_events": [
+          "event_0071_02",
+          "event_0071_03"
+        ],
+        "active_events": [
+          "event_0071_02",
+          "event_0071_03"
+        ],
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v12",
+        "text": "The company may experience revenue growth.",
+        "time": 13,
+        "true_parents": [
+          "v1",
+          "v2"
+        ],
+        "introduced_events": [],
+        "inherited_events": [
+          "event_0071_02"
+        ],
+        "active_events": [
+          "event_0071_02"
+        ],
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v13",
+        "text": "The company may experience revenue growth.",
+        "time": 14,
+        "true_parents": [
+          "v11"
+        ],
+        "introduced_events": [],
+        "inherited_events": [
+          "event_0071_02",
+          "event_0071_03"
+        ],
+        "active_events": [
+          "event_0071_02",
+          "event_0071_03"
+        ],
+        "local_mutation": 0,
+        "inherited_unsupported": 1
+      }
+    ],
+    "events": {
+      "event_0071_02": {
+        "event_id": "event_0071_02",
+        "origin": "v2",
+        "type": "NUMERIC",
+        "description": "An unsupported numerical forecast is introduced."
+      },
+      "event_0071_03": {
+        "event_id": "event_0071_03",
+        "origin": "v3",
+        "type": "CAUSAL",
+        "description": "An unsupported causal relationship is asserted."
+      }
+    },
+    "true_edges": [
+      [
+        "v0",
+        "v3"
+      ],
+      [
+        "v0",
+        "v4"
+      ],
+      [
+        "v0",
+        "v7"
+      ],
+      [
+        "v1",
+        "v2"
+      ],
+      [
+        "v1",
+        "v5"
+      ],
+      [
+        "v1",
+        "v12"
+      ],
+      [
+        "v2",
+        "v3"
+      ],
+      [
+        "v2",
+        "v4"
+      ],
+      [
+        "v2",
+        "v5"
+      ],
+      [
+        "v2",
+        "v7"
+      ],
+      [
+        "v2",
+        "v12"
+      ],
+      [
+        "v3",
+        "v4"
+      ],
+      [
+        "v3",
+        "v6"
+      ],
+      [
+        "v4",
+        "v10"
+      ],
+      [
+        "v5",
+        "v7"
+      ],
+      [
+        "v5",
+        "v8"
+      ],
+      [
+        "v6",
+        "v9"
+      ],
+      [
+        "v6",
+        "v11"
+      ],
+      [
+        "v7",
+        "v10"
+      ],
+      [
+        "v7",
+        "v11"
+      ],
+      [
+        "v11",
+        "v13"
+      ]
+    ],
+    "observed_edges": [
+      [
+        "v0",
+        "v3"
+      ],
+      [
+        "v0",
+        "v4"
+      ],
+      [
+        "v0",
+        "v7"
+      ],
+      [
+        "v1",
+        "v2"
+      ],
+      [
+        "v1",
+        "v12"
+      ],
+      [
+        "v2",
+        "v4"
+      ],
+      [
+        "v2",
+        "v5"
+      ],
+      [
+        "v2",
+        "v7"
+      ],
+      [
+        "v2",
+        "v12"
+      ],
+      [
+        "v3",
+        "v6"
+      ],
+      [
+        "v4",
+        "v10"
+      ],
+      [
+        "v5",
+        "v7"
+      ],
+      [
+        "v5",
+        "v8"
+      ],
+      [
+        "v6",
+        "v9"
+      ],
+      [
+        "v6",
+        "v11"
+      ],
+      [
+        "v7",
+        "v10"
+      ],
+      [
+        "v7",
+        "v11"
+      ],
+      [
+        "v11",
+        "v13"
+      ]
+    ],
+    "target_events": [
+      "event_0071_02",
+      "event_0071_03"
+    ],
+    "first_mutation_ground_truth": {
+      "event_0071_02": "v2",
+      "event_0071_03": "v3"
+    }
+  },
+  {
+    "graph_id": "graph_0080",
+    "target": "v8",
+    "claims": [
+      {
+        "id": "v0",
+        "text": "The company may experience revenue growth.",
+        "time": 1,
+        "true_parents": [],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v1",
+        "text": "The company may experience revenue growth.",
+        "time": 2,
+        "true_parents": [],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v2",
+        "text": "The company may experience revenue growth.",
+        "time": 3,
+        "true_parents": [
+          "v0",
+          "v1"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v3",
+        "text": "The company may experience revenue growth.",
+        "time": 4,
+        "true_parents": [
+          "v0"
+        ],
+        "introduced_events": [
+          "event_0080_03"
+        ],
+        "inherited_events": [],
+        "active_events": [
+          "event_0080_03"
+        ],
+        "local_mutation": 1,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v4",
+        "text": "The company may experience revenue growth.",
+        "time": 5,
+        "true_parents": [
+          "v0",
+          "v1"
+        ],
+        "introduced_events": [
+          "event_0080_04"
+        ],
+        "inherited_events": [],
+        "active_events": [
+          "event_0080_04"
+        ],
+        "local_mutation": 1,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v5",
+        "text": "The company may experience revenue growth.",
+        "time": 6,
+        "true_parents": [
+          "v0",
+          "v1"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v6",
+        "text": "The company may experience revenue growth.",
+        "time": 7,
+        "true_parents": [
+          "v2"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v7",
+        "text": "The company may experience revenue growth.",
+        "time": 8,
+        "true_parents": [
+          "v3",
+          "v4",
+          "v6"
+        ],
+        "introduced_events": [
+          "event_0080_07"
+        ],
+        "inherited_events": [
+          "event_0080_03",
+          "event_0080_04"
+        ],
+        "active_events": [
+          "event_0080_03",
+          "event_0080_04",
+          "event_0080_07"
+        ],
+        "local_mutation": 1,
+        "inherited_unsupported": 1
+      },
+      {
+        "id": "v8",
+        "text": "The company may experience revenue growth.",
+        "time": 9,
+        "true_parents": [
+          "v0",
+          "v5",
+          "v6"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      }
+    ],
+    "events": {
+      "event_0080_03": {
+        "event_id": "event_0080_03",
+        "origin": "v3",
+        "type": "NUMERIC",
+        "description": "An unsupported numerical forecast is introduced."
+      },
+      "event_0080_04": {
+        "event_id": "event_0080_04",
+        "origin": "v4",
+        "type": "CAUSAL",
+        "description": "An unsupported causal relationship is asserted."
+      },
+      "event_0080_07": {
+        "event_id": "event_0080_07",
+        "origin": "v7",
+        "type": "MODALITY",
+        "description": "A tentative prediction becomes a definite claim."
+      }
+    },
+    "true_edges": [
+      [
+        "v0",
+        "v2"
+      ],
+      [
+        "v0",
+        "v3"
+      ],
+      [
+        "v0",
+        "v4"
+      ],
+      [
+        "v0",
+        "v5"
+      ],
+      [
+        "v0",
+        "v8"
+      ],
+      [
+        "v1",
+        "v2"
+      ],
+      [
+        "v1",
+        "v4"
+      ],
+      [
+        "v1",
+        "v5"
+      ],
+      [
+        "v2",
+        "v6"
+      ],
+      [
+        "v3",
+        "v7"
+      ],
+      [
+        "v4",
+        "v7"
+      ],
+      [
+        "v5",
+        "v8"
+      ],
+      [
+        "v6",
+        "v7"
+      ],
+      [
+        "v6",
+        "v8"
+      ]
+    ],
+    "observed_edges": [
+      [
+        "v0",
+        "v2"
+      ],
+      [
+        "v0",
+        "v3"
+      ],
+      [
+        "v0",
+        "v5"
+      ],
+      [
+        "v1",
+        "v2"
+      ],
+      [
+        "v1",
+        "v4"
+      ],
+      [
+        "v1",
+        "v5"
+      ],
+      [
+        "v2",
+        "v6"
+      ],
+      [
+        "v4",
+        "v7"
+      ],
+      [
+        "v6",
+        "v8"
+      ]
+    ],
+    "target_events": [],
+    "first_mutation_ground_truth": {}
+  },
+  {
+    "graph_id": "graph_0079",
+    "target": "v11",
+    "claims": [
+      {
+        "id": "v0",
+        "text": "The company may experience revenue growth.",
+        "time": 1,
+        "true_parents": [],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v1",
+        "text": "The company may experience revenue growth.",
+        "time": 2,
+        "true_parents": [],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v2",
+        "text": "The company may experience revenue growth.",
+        "time": 3,
+        "true_parents": [
+          "v0",
+          "v1"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v3",
+        "text": "The company may experience revenue growth.",
+        "time": 4,
+        "true_parents": [
+          "v0",
+          "v1",
+          "v2"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v4",
+        "text": "The company may experience revenue growth.",
+        "time": 5,
+        "true_parents": [
+          "v2"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v5",
+        "text": "The company may experience revenue growth.",
+        "time": 6,
+        "true_parents": [
+          "v0"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v6",
+        "text": "The company may experience revenue growth.",
+        "time": 7,
+        "true_parents": [
+          "v2",
+          "v4"
+        ],
+        "introduced_events": [
+          "event_0079_06"
+        ],
+        "inherited_events": [],
+        "active_events": [
+          "event_0079_06"
+        ],
+        "local_mutation": 1,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v7",
+        "text": "The company may experience revenue growth.",
+        "time": 8,
+        "true_parents": [
+          "v3"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v8",
+        "text": "The company may experience revenue growth.",
+        "time": 9,
+        "true_parents": [
+          "v0",
+          "v2",
+          "v5"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v9",
+        "text": "The company may experience revenue growth.",
+        "time": 10,
+        "true_parents": [
+          "v8"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v10",
+        "text": "The company may experience revenue growth.",
+        "time": 11,
+        "true_parents": [
+          "v4",
+          "v9"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v11",
+        "text": "The company may experience revenue growth.",
+        "time": 12,
+        "true_parents": [
+          "v2",
+          "v9"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      }
+    ],
+    "events": {
+      "event_0079_06": {
+        "event_id": "event_0079_06",
+        "origin": "v6",
+        "type": "MODALITY",
+        "description": "A tentative prediction becomes a definite claim."
+      }
+    },
+    "true_edges": [
+      [
+        "v0",
+        "v2"
+      ],
+      [
+        "v0",
+        "v3"
+      ],
+      [
+        "v0",
+        "v5"
+      ],
+      [
+        "v0",
+        "v8"
+      ],
+      [
+        "v1",
+        "v2"
+      ],
+      [
+        "v1",
+        "v3"
+      ],
+      [
+        "v2",
+        "v3"
+      ],
+      [
+        "v2",
+        "v4"
+      ],
+      [
+        "v2",
+        "v6"
+      ],
+      [
+        "v2",
+        "v8"
+      ],
+      [
+        "v2",
+        "v11"
+      ],
+      [
+        "v3",
+        "v7"
+      ],
+      [
+        "v4",
+        "v6"
+      ],
+      [
+        "v4",
+        "v10"
+      ],
+      [
+        "v5",
+        "v8"
+      ],
+      [
+        "v8",
+        "v9"
+      ],
+      [
+        "v9",
+        "v10"
+      ],
+      [
+        "v9",
+        "v11"
+      ]
+    ],
+    "observed_edges": [
+      [
+        "v0",
+        "v2"
+      ],
+      [
+        "v0",
+        "v3"
+      ],
+      [
+        "v0",
+        "v5"
+      ],
+      [
+        "v0",
+        "v8"
+      ],
+      [
+        "v2",
+        "v4"
+      ],
+      [
+        "v2",
+        "v11"
+      ],
+      [
+        "v3",
+        "v7"
+      ],
+      [
+        "v5",
+        "v8"
+      ],
+      [
+        "v8",
+        "v9"
+      ],
+      [
+        "v9",
+        "v10"
+      ],
+      [
+        "v9",
+        "v11"
+      ]
+    ],
+    "target_events": [],
+    "first_mutation_ground_truth": {}
+  },
+  {
+    "graph_id": "graph_0035",
+    "target": "v11",
+    "claims": [
+      {
+        "id": "v0",
+        "text": "The company may experience revenue growth.",
+        "time": 1,
+        "true_parents": [],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v1",
+        "text": "The company may experience revenue growth.",
+        "time": 2,
+        "true_parents": [],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v2",
+        "text": "The company may experience revenue growth.",
+        "time": 3,
+        "true_parents": [
+          "v0",
+          "v1"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v3",
+        "text": "The company may experience revenue growth.",
+        "time": 4,
+        "true_parents": [
+          "v0",
+          "v2"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v4",
+        "text": "The company may experience revenue growth.",
+        "time": 5,
+        "true_parents": [
+          "v0",
+          "v3"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v5",
+        "text": "The company may experience revenue growth.",
+        "time": 6,
+        "true_parents": [
+          "v2"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v6",
+        "text": "The company may experience revenue growth.",
+        "time": 7,
+        "true_parents": [
+          "v1",
+          "v3"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v7",
+        "text": "The company may experience revenue growth.",
+        "time": 8,
+        "true_parents": [
+          "v4",
+          "v6"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v8",
+        "text": "The company may experience revenue growth.",
+        "time": 9,
+        "true_parents": [
+          "v0",
+          "v1",
+          "v5"
+        ],
+        "introduced_events": [],
+        "inherited_events": [],
+        "active_events": [],
+        "local_mutation": 0,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v9",
+        "text": "The company may experience revenue growth.",
+        "time": 10,
+        "true_parents": [
+          "v5",
+          "v8"
+        ],
+        "introduced_events": [
+          "event_0035_09"
+        ],
+        "inherited_events": [],
+        "active_events": [
+          "event_0035_09"
+        ],
+        "local_mutation": 1,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v10",
+        "text": "The company may experience revenue growth.",
+        "time": 11,
+        "true_parents": [
+          "v6",
+          "v7",
+          "v8"
+        ],
+        "introduced_events": [
+          "event_0035_10"
+        ],
+        "inherited_events": [],
+        "active_events": [
+          "event_0035_10"
+        ],
+        "local_mutation": 1,
+        "inherited_unsupported": 0
+      },
+      {
+        "id": "v11",
+        "text": "The company may experience revenue growth.",
+        "time": 12,
+        "true_parents": [
+          "v2"
+        ],
+        "introduced_events": [
+          "event_0035_11"
+        ],
+        "inherited_events": [],
+        "active_events": [
+          "event_0035_11"
+        ],
+        "local_mutation": 1,
+        "inherited_unsupported": 0
+      }
+    ],
+    "events": {
+      "event_0035_09": {
+        "event_id": "event_0035_09",
+        "origin": "v9",
+        "type": "MODALITY",
+        "description": "A tentative prediction becomes a definite claim."
+      },
+      "event_0035_10": {
+        "event_id": "event_0035_10",
+        "origin": "v10",
+        "type": "NUMERIC",
+        "description": "An unsupported numerical forecast is introduced."
+      },
+      "event_0035_11": {
+        "event_id": "event_0035_11",
+        "origin": "v11",
+        "type": "MODALITY",
+        "description": "A tentative prediction becomes a definite claim."
+      }
+    },
+    "true_edges": [
+      [
+        "v0",
+        "v2"
+      ],
+      [
+        "v0",
+        "v3"
+      ],
+      [
+        "v0",
+        "v4"
+      ],
+      [
+        "v0",
+        "v8"
+      ],
+      [
+        "v1",
+        "v2"
+      ],
+      [
+        "v1",
+        "v6"
+      ],
+      [
+        "v1",
+        "v8"
+      ],
+      [
+        "v2",
+        "v3"
+      ],
+      [
+        "v2",
+        "v5"
+      ],
+      [
+        "v2",
+        "v11"
+      ],
+      [
+        "v3",
+        "v4"
+      ],
+      [
+        "v3",
+        "v6"
+      ],
+      [
+        "v4",
+        "v7"
+      ],
+      [
+        "v5",
+        "v8"
+      ],
+      [
+        "v5",
+        "v9"
+      ],
+      [
+        "v6",
+        "v7"
+      ],
+      [
+        "v6",
+        "v10"
+      ],
+      [
+        "v7",
+        "v10"
+      ],
+      [
+        "v8",
+        "v9"
+      ],
+      [
+        "v8",
+        "v10"
+      ]
+    ],
+    "observed_edges": [
+      [
+        "v0",
+        "v3"
+      ],
+      [
+        "v1",
+        "v6"
+      ],
+      [
+        "v1",
+        "v8"
+      ],
+      [
+        "v2",
+        "v3"
+      ],
+      [
+        "v2",
+        "v5"
+      ],
+      [
+        "v2",
+        "v11"
+      ],
+      [
+        "v4",
+        "v7"
+      ],
+      [
+        "v5",
+        "v8"
+      ],
+      [
+        "v5",
+        "v9"
+      ],
+      [
+        "v6",
+        "v7"
+      ],
+      [
+        "v6",
+        "v10"
+      ],
+      [
+        "v7",
+        "v10"
+      ]
+    ],
+    "target_events": [
+      "event_0035_11"
+    ],
+    "first_mutation_ground_truth": {
+      "event_0035_11": "v11"
+    }
+  }
+]

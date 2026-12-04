@@ -1,0 +1,7 @@
+﻿claim_id,case,anchor_id,canonical_claim,reviewer1,reviewer1_role,reviewer2,reviewer2_role,reviewer1_status,reviewer2_status,reviewer1_first_in_thread,reviewer2_first_in_thread,notes
+F1_FAKE_PHOTOS,FERGUSON,500302889429241856,The robbery-related photographs circulating during the Ferguson incident were fabricated.,,,,,,,,,
+F2_NO_ROBBERY_REPORT,FERGUSON,500302889429241856,No robbery report had been made to the police regarding the convenience store incident.,,,,,,,,,
+F3_RELEASED_VIDEO,FERGUSON,500302378931716096,Police publicly released robbery-related surveillance images or video.,,,,,,,,,
+O1_NO_OFFICIAL_CONFIRM,OTTAWA,524936650087231488,"At the posting time, authorities had not officially confirmed that the gunman was neutralized.",,,,,,,,,
+O2_NEUTRALIZED_REPORTED,OTTAWA,524941900223381504,A report had stated that the gunman was neutralized.,,,,,,,,,
+O3_OTHER_SUSPECTS,OTTAWA,524941900223381504,Other shooting suspects remained at large during the Ottawa incident.,,,,,,,,,

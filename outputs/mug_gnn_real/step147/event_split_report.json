@@ -1,0 +1,54 @@
+{
+  "split_counts": {
+    "train": 147,
+    "dev": 37,
+    "test": 56
+  },
+  "events": {
+    "train": [
+      "charliehebdo",
+      "ebola-essien",
+      "germanwings-crash",
+      "ottawashooting",
+      "prince-toronto",
+      "putinmissing",
+      "sydneysiege"
+    ],
+    "dev": [
+      "ferguson"
+    ],
+    "test": [
+      "afghanistan",
+      "african-american",
+      "ark-park",
+      "barbara-bush",
+      "blm-hurricane",
+      "cape-tornadoes",
+      "clinton-ads",
+      "clinton-florida",
+      "cnn-lies",
+      "fire-ants",
+      "fukushima-dump",
+      "fukushima-falling",
+      "harvey-donations",
+      "immigrants-wildfires",
+      "inflatable-dam",
+      "irma-cat-6",
+      "lawn-tornado",
+      "lightning-river",
+      "mississippi-dry",
+      "nat-geo-footage",
+      "obama-harvey",
+      "osteen-yacht",
+      "pence-sacrifice",
+      "red-cross",
+      "shark-hurricane",
+      "texas-mosque",
+      "virgin-weapons",
+      "wildfires-deduction"
+    ]
+  },
+  "excluded_threads": [],
+  "official_test_preserved": true,
+  "archive_event_group_overlap": 0
+}

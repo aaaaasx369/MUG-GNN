@@ -1,0 +1,20 @@
+{
+  "structures_found": 330,
+  "threads_scanned": 330,
+  "PHEME_false_threads": 53,
+  "PHEME_false_turnaround_threads": 4,
+  "eligible_real_graphs": 32,
+  "full_dossiers_created": 6,
+  "candidate_ids": [
+    "553197863971610624",
+    "581293286268129280",
+    "524964948683005952",
+    "553152395371630592",
+    "524956129017995264",
+    "544310853613281281"
+  ],
+  "scan_errors": 0,
+  "verified_first_unsupported_origin_gold": 0,
+  "verified_claim_transmission_gold": 0,
+  "important": "PHEME_FALSE is a thread-level retrospective label, NOT evidence that its root was unsupported at posting time."
+}

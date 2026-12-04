@@ -1,0 +1,4 @@
+﻿case_id,thread_id,target_tweet_id,target_time_utc,canonical_claim,reviewer1,reviewer1_role,reviewer2,reviewer2_role,reviewer1_support,reviewer2_support,historical_evidence_ids,review_notes
+GW_AUTOPILOT,580325090367315968,581075660690575360,2015-03-26T12:50:08Z,"Flight 4U9525 autopilot selected altitude was changed from 38,000 feet to 100 feet at approximately 09:30:55 UTC.",,,,,,,,
+SYDNEY_EMPLOYEES,544309275141885952,544311985999867905,2014-12-15T02:04:24Z,A company spokesperson reported approximately ten Lindt Cafe employees were present during the Sydney siege.,,,,,,,,
+FERGUSON_BELMAR,500307001629745152,500405555282726912,2014-08-15T22:15:56Z,Police Chief Jon Belmar reported a shot fired in the vehicle and Michael Brown being shot approximately 35 feet from the vehicle.,,,,,,,,

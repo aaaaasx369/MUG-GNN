@@ -1,0 +1,27 @@
+{
+  "case_id": "544309275141885952",
+  "claim_id": "SYDNEY_SIEGE_HOSTAGES_50",
+  "claim": "Approximately 50 hostages were being held at the Lindt Café during the Sydney siege.",
+  "real_nodes": 33,
+  "real_reply_edges": 32,
+  "original_tweet_texts_complete": true,
+  "preannotation_counts": {
+    "REPEAT_50_CANDIDATE": 5,
+    "LOW_RELEVANCE": 26,
+    "RELATED_UNRESOLVED": 1,
+    "CHALLENGE_CANDIDATE": 1
+  },
+  "target_claim_verified": false,
+  "retrospective_evidence_leads": 1,
+  "historical_evidence_verified": false,
+  "claim_transmission_edges_verified": 0,
+  "first_unsupported_origin_gold": false,
+  "global_origin_gold": false,
+  "limits": [
+    "Heuristic suggested roles are not Gold.",
+    "2017 evidence is retrospective to 2014 tweets.",
+    "Root is not assumed to be misinformation origin.",
+    "Reply edges do not automatically transmit claims.",
+    "Claim-level double review is required."
+  ]
+}

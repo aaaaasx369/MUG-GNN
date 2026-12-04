@@ -1,0 +1,7 @@
+{
+  "repository": "Cukeo/dynamic-community-rumor-detection",
+  "files_under_dataset_prefix": 8574,
+  "conversation_structures_found": 330,
+  "selected_structure": "dataset/pheme-rumour-scheme-dataset/threads/de/germanwings-crash/580319406301020160/structure.json",
+  "inventory_complete": true
+}

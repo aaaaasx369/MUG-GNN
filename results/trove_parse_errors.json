@@ -1,0 +1,98 @@
+[
+  {
+    "line": 312,
+    "error": "ValueError('No candidates parsed')"
+  },
+  {
+    "line": 603,
+    "error": "ValueError('No candidates parsed')"
+  },
+  {
+    "line": 655,
+    "error": "ValueError('No candidates parsed')"
+  },
+  {
+    "line": 847,
+    "error": "ValueError('No candidates parsed')"
+  },
+  {
+    "line": 927,
+    "error": "ValueError('No candidates parsed')"
+  },
+  {
+    "line": 1004,
+    "error": "ValueError('No candidates parsed')"
+  },
+  {
+    "line": 1132,
+    "error": "ValueError('No candidates parsed')"
+  },
+  {
+    "line": 1383,
+    "error": "ValueError('No candidates parsed')"
+  },
+  {
+    "line": 1487,
+    "error": "ValueError('No candidates parsed')"
+  },
+  {
+    "line": 1556,
+    "error": "ValueError('No candidates parsed')"
+  },
+  {
+    "line": 1563,
+    "error": "ValueError('No candidates parsed')"
+  },
+  {
+    "line": 1624,
+    "error": "ValueError('No candidates parsed')"
+  },
+  {
+    "line": 1737,
+    "error": "ValueError('No candidates parsed')"
+  },
+  {
+    "line": 1838,
+    "error": "ValueError('No candidates parsed')"
+  },
+  {
+    "line": 1841,
+    "error": "ValueError('No candidates parsed')"
+  },
+  {
+    "line": 1853,
+    "error": "ValueError('No candidates parsed')"
+  },
+  {
+    "line": 1935,
+    "error": "ValueError('No candidates parsed')"
+  },
+  {
+    "line": 1937,
+    "error": "ValueError('No candidates parsed')"
+  },
+  {
+    "line": 2110,
+    "error": "ValueError('No candidates parsed')"
+  },
+  {
+    "line": 2111,
+    "error": "ValueError('No candidates parsed')"
+  },
+  {
+    "line": 2115,
+    "error": "ValueError('No candidates parsed')"
+  },
+  {
+    "line": 2129,
+    "error": "ValueError('No candidates parsed')"
+  },
+  {
+    "line": 2133,
+    "error": "ValueError('No candidates parsed')"
+  },
+  {
+    "line": 2143,
+    "error": "ValueError('No candidates parsed')"
+  }
+]

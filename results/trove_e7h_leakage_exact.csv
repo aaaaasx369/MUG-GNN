@@ -1,0 +1,10 @@
+first_split,second_split,field,first_unique,second_unique,exact_overlap,second_overlap_rate
+train,val,target,1487,310,11,0.035483870967741936
+train,val,gold_source,2463,587,4,0.0068143100511073255
+train,val,all_source,34497,10859,519,0.04779445621143752
+train,test,target,1487,341,29,0.08504398826979472
+train,test,gold_source,2463,674,31,0.04599406528189911
+train,test,all_source,34497,7843,788,0.10047175825576947
+val,test,target,310,341,0,0.0
+val,test,gold_source,587,674,0,0.0
+val,test,all_source,10859,7843,39,0.004972587020272855

@@ -1,0 +1,160 @@
+{
+  "threads": 184,
+  "unique_gold_tasks": 368,
+  "events": 8,
+  "folds": 8,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "models": [
+    "TextTime",
+    "TextTimeParent",
+    "GraphReal",
+    "GraphShuffled"
+  ],
+  "official_test_excluded": true,
+  "event_group_overlap_per_fold": 0,
+  "tfidf_fit": "FOLD_TRAIN_ONLY",
+  "threshold_selection": "DEV_ONLY",
+  "gold_features": false,
+  "stance_features": false,
+  "shuffle_preserves_depth": true,
+  "shuffle_preserves_parent_outdegree": true,
+  "shuffle_preserves_time_order": true,
+  "parent_text_fixed_during_shuffle": true,
+  "task_scope": "RETROSPECTIVE_LOCALIZATION",
+  "evaluation_scope": "EXPLORATORY_EVENT_HELD_OUT",
+  "prediction_rows": 4416,
+  "fold_details": [
+    {
+      "fold": 0,
+      "train_events": [
+        "ferguson",
+        "germanwings-crash",
+        "ottawashooting",
+        "prince-toronto",
+        "putinmissing",
+        "sydneysiege"
+      ],
+      "dev_event": "ebola-essien",
+      "test_event": "charliehebdo",
+      "train_threads": 147,
+      "dev_threads": 2,
+      "test_threads": 35
+    },
+    {
+      "fold": 1,
+      "train_events": [
+        "charliehebdo",
+        "germanwings-crash",
+        "ottawashooting",
+        "prince-toronto",
+        "putinmissing",
+        "sydneysiege"
+      ],
+      "dev_event": "ferguson",
+      "test_event": "ebola-essien",
+      "train_threads": 145,
+      "dev_threads": 37,
+      "test_threads": 2
+    },
+    {
+      "fold": 2,
+      "train_events": [
+        "charliehebdo",
+        "ebola-essien",
+        "ottawashooting",
+        "prince-toronto",
+        "putinmissing",
+        "sydneysiege"
+      ],
+      "dev_event": "germanwings-crash",
+      "test_event": "ferguson",
+      "train_threads": 135,
+      "dev_threads": 12,
+      "test_threads": 37
+    },
+    {
+      "fold": 3,
+      "train_events": [
+        "charliehebdo",
+        "ebola-essien",
+        "ferguson",
+        "prince-toronto",
+        "putinmissing",
+        "sydneysiege"
+      ],
+      "dev_event": "ottawashooting",
+      "test_event": "germanwings-crash",
+      "train_threads": 134,
+      "dev_threads": 38,
+      "test_threads": 12
+    },
+    {
+      "fold": 4,
+      "train_events": [
+        "charliehebdo",
+        "ebola-essien",
+        "ferguson",
+        "germanwings-crash",
+        "putinmissing",
+        "sydneysiege"
+      ],
+      "dev_event": "prince-toronto",
+      "test_event": "ottawashooting",
+      "train_threads": 135,
+      "dev_threads": 11,
+      "test_threads": 38
+    },
+    {
+      "fold": 5,
+      "train_events": [
+        "charliehebdo",
+        "ebola-essien",
+        "ferguson",
+        "germanwings-crash",
+        "ottawashooting",
+        "sydneysiege"
+      ],
+      "dev_event": "putinmissing",
+      "test_event": "prince-toronto",
+      "train_threads": 167,
+      "dev_threads": 6,
+      "test_threads": 11
+    },
+    {
+      "fold": 6,
+      "train_events": [
+        "charliehebdo",
+        "ebola-essien",
+        "ferguson",
+        "germanwings-crash",
+        "ottawashooting",
+        "prince-toronto"
+      ],
+      "dev_event": "sydneysiege",
+      "test_event": "putinmissing",
+      "train_threads": 135,
+      "dev_threads": 43,
+      "test_threads": 6
+    },
+    {
+      "fold": 7,
+      "train_events": [
+        "ebola-essien",
+        "ferguson",
+        "germanwings-crash",
+        "ottawashooting",
+        "prince-toronto",
+        "putinmissing"
+      ],
+      "dev_event": "charliehebdo",
+      "test_event": "sydneysiege",
+      "train_threads": 106,
+      "dev_threads": 35,
+      "test_threads": 43
+    }
+  ]
+}

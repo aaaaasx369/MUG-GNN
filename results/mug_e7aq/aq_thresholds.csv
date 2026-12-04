@@ -1,0 +1,5 @@
+method,threshold,target_risk
+text,0.2952859401702881,0.15
+degree,0.29585567116737366,0.15
+graph_observed,0.9186925888061523,0.15
+graph_predicted,0.5221231579780579,0.15

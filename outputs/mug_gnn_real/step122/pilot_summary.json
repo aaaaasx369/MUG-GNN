@@ -1,0 +1,18 @@
+{
+  "dataset": "PHEME_RUMOUR_SCHEME",
+  "selected_thread_path": "dataset/pheme-rumour-scheme-dataset/threads/de/germanwings-crash/580319406301020160",
+  "real_nodes": 5,
+  "real_reply_edges": 4,
+  "branching_nodes": 1,
+  "tweet_texts_recovered": 5,
+  "observed_roots": 1,
+  "verified_unsupported_gold": 0,
+  "verified_first_unsupported_origin_gold": 0,
+  "verified_claim_transmission_edges": 0,
+  "limitations": [
+    "Reply edges are not necessarily retransmission.",
+    "Observed conversation roots are not necessarily global misinformation origins.",
+    "Tweet-level truth labels require separate adjudication.",
+    "No synthetic nodes or edges were added."
+  ]
+}

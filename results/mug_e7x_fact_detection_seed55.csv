@@ -1,0 +1,56 @@
+graph_id,gold_facts,predicted_facts,correct,seed
+v5_graph_00058,"[""u_demand"", ""u_production""]","[""u_demand"", ""u_production""]",1,55
+v5_graph_00112,"[""u_demand"", ""u_revenue""]","[""u_demand"", ""u_revenue""]",1,55
+v5_graph_00045,"[""u_causal"", ""u_production""]","[""u_causal"", ""u_production""]",1,55
+v5_graph_00469,[],[],1,55
+v5_graph_00095,"[""u_causal"", ""u_demand"", ""u_numeric"", ""u_production"", ""u_revenue"", ""u_sales""]","[""u_causal"", ""u_demand"", ""u_numeric"", ""u_production"", ""u_revenue"", ""u_sales""]",1,55
+v5_graph_00136,"[""u_numeric"", ""u_production"", ""u_revenue"", ""u_sales""]","[""u_numeric"", ""u_production"", ""u_revenue"", ""u_sales""]",1,55
+v5_graph_00066,"[""u_revenue""]","[""u_revenue""]",1,55
+v5_graph_00407,"[""u_demand"", ""u_numeric"", ""u_production"", ""u_revenue""]","[""u_demand"", ""u_numeric"", ""u_production"", ""u_revenue""]",1,55
+v5_graph_00078,"[""u_revenue""]","[""u_revenue""]",1,55
+v5_graph_00122,"[""u_causal"", ""u_demand"", ""u_production""]","[""u_causal"", ""u_demand"", ""u_production""]",1,55
+v5_graph_00358,"[""u_production""]","[""u_production""]",1,55
+v5_graph_00371,"[""u_numeric"", ""u_revenue""]","[""u_numeric"", ""u_revenue""]",1,55
+v5_graph_00176,"[""u_causal"", ""u_revenue""]","[""u_causal"", ""u_revenue""]",1,55
+v5_graph_00321,"[""u_causal"", ""u_demand"", ""u_production""]","[""u_causal"", ""u_demand"", ""u_production""]",1,55
+v5_graph_00474,"[""u_causal"", ""u_demand"", ""u_numeric"", ""u_revenue"", ""u_sales""]","[""u_causal"", ""u_demand"", ""u_numeric"", ""u_revenue"", ""u_sales""]",1,55
+v5_graph_00327,"[""u_causal""]","[""u_causal""]",1,55
+v5_graph_00255,"[""u_demand"", ""u_sales""]","[""u_demand"", ""u_sales""]",1,55
+v5_graph_00435,"[""u_demand"", ""u_numeric"", ""u_sales""]","[""u_demand"", ""u_numeric"", ""u_sales""]",1,55
+v5_graph_00408,"[""u_demand"", ""u_production"", ""u_sales""]","[""u_demand"", ""u_production"", ""u_sales""]",1,55
+v5_graph_00374,"[""u_numeric""]","[""u_numeric""]",1,55
+v5_graph_00362,"[""u_causal"", ""u_numeric"", ""u_production"", ""u_sales""]","[""u_causal"", ""u_numeric"", ""u_production"", ""u_sales""]",1,55
+v5_graph_00495,[],[],1,55
+v5_graph_00295,"[""u_sales""]","[""u_sales""]",1,55
+v5_graph_00083,"[""u_sales""]","[""u_sales""]",1,55
+v5_graph_00275,"[""u_numeric""]","[""u_numeric""]",1,55
+v5_graph_00350,"[""u_causal""]","[""u_causal""]",1,55
+v5_graph_00233,"[""u_revenue"", ""u_sales""]","[""u_revenue"", ""u_sales""]",1,55
+v5_graph_00266,[],[],1,55
+v5_graph_00064,"[""u_sales""]","[""u_sales""]",1,55
+v5_graph_00284,"[""u_revenue""]","[""u_revenue""]",1,55
+v5_graph_00414,[],[],1,55
+v5_graph_00201,[],[],1,55
+v5_graph_00033,"[""u_numeric"", ""u_production"", ""u_revenue"", ""u_sales""]","[""u_numeric"", ""u_production"", ""u_revenue"", ""u_sales""]",1,55
+v5_graph_00231,"[""u_revenue"", ""u_sales""]","[""u_revenue"", ""u_sales""]",1,55
+v5_graph_00286,"[""u_causal""]","[""u_causal""]",1,55
+v5_graph_00168,"[""u_demand"", ""u_numeric""]","[""u_demand"", ""u_numeric""]",1,55
+v5_graph_00024,"[""u_causal"", ""u_numeric"", ""u_production"", ""u_revenue"", ""u_sales""]","[""u_causal"", ""u_numeric"", ""u_production"", ""u_revenue"", ""u_sales""]",1,55
+v5_graph_00338,"[""u_revenue""]","[""u_revenue""]",1,55
+v5_graph_00425,[],[],1,55
+v5_graph_00237,"[""u_revenue""]","[""u_revenue""]",1,55
+v5_graph_00100,"[""u_demand"", ""u_revenue""]","[""u_demand"", ""u_revenue""]",1,55
+v5_graph_00046,"[""u_causal"", ""u_numeric"", ""u_production"", ""u_sales""]","[""u_causal"", ""u_numeric"", ""u_production"", ""u_sales""]",1,55
+v5_graph_00441,"[""u_causal""]","[""u_causal""]",1,55
+v5_graph_00056,"[""u_causal"", ""u_production"", ""u_revenue"", ""u_sales""]","[""u_causal"", ""u_production"", ""u_revenue"", ""u_sales""]",1,55
+v5_graph_00330,[],[],1,55
+v5_graph_00363,"[""u_causal"", ""u_production"", ""u_revenue"", ""u_sales""]","[""u_causal"", ""u_production"", ""u_revenue"", ""u_sales""]",1,55
+v5_graph_00493,[],[],1,55
+v5_graph_00349,[],[],1,55
+v5_graph_00400,[],[],1,55
+v5_graph_00030,"[""u_sales""]","[""u_sales""]",1,55
+v5_graph_00278,"[""u_demand"", ""u_numeric"", ""u_production"", ""u_revenue""]","[""u_demand"", ""u_numeric"", ""u_production"", ""u_revenue""]",1,55
+v5_graph_00174,"[""u_revenue"", ""u_sales""]","[""u_revenue"", ""u_sales""]",1,55
+v5_graph_00042,"[""u_numeric""]","[""u_numeric""]",1,55
+v5_graph_00123,"[""u_demand"", ""u_numeric"", ""u_production"", ""u_revenue""]","[""u_demand"", ""u_numeric"", ""u_production"", ""u_revenue""]",1,55
+v5_graph_00061,[],[],1,55

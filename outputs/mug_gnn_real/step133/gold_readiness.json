@@ -1,0 +1,41 @@
+{
+  "P002_GERMANWINGS": {
+    "real_nodes": 21,
+    "real_reply_edges": 20,
+    "dependency_candidates": {
+      "REPLY_NO_VERIFIED_REUSE": 15,
+      "SHARED_CLAIM_WORDING": 3,
+      "CHALLENGE_CANDIDATE": 2
+    },
+    "observable_text_reuse_edges": 0,
+    "reviewed_node_claim_labels": 0,
+    "verified_contemporaneous_evidence": 0,
+    "first_unsupported_origin_gold": 0,
+    "no_observed_origin_gold": 0,
+    "gold_blockers": [
+      "Node-level claim status unreviewed",
+      "Historical evidence content not verified",
+      "Source independence and temporal eligibility unreviewed",
+      "Full thread first-origin certification absent"
+    ]
+  },
+  "P003_BANKSY": {
+    "real_nodes": 22,
+    "real_reply_edges": 21,
+    "dependency_candidates": {
+      "REPLY_NO_VERIFIED_REUSE": 18,
+      "CHALLENGE_CANDIDATE": 3
+    },
+    "observable_text_reuse_edges": 3,
+    "reviewed_node_claim_labels": 0,
+    "verified_contemporaneous_evidence": 0,
+    "first_unsupported_origin_gold": 0,
+    "no_observed_origin_gold": 0,
+    "gold_blockers": [
+      "Node-level claim status unreviewed",
+      "Historical evidence content not verified",
+      "Source independence and temporal eligibility unreviewed",
+      "Full thread first-origin certification absent"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+model,category,negation_present,hedge_present,multi_fact,instances
+nli_graph_calibrated,FN,1,0,0,3
+nli_graph_calibrated,FN,1,0,1,17
+nli_graph_calibrated,FP,1,0,0,7
+nli_graph_calibrated,FP,1,0,1,14
+nli_graph_calibrated,TN,1,0,0,235
+nli_graph_calibrated,TN,1,0,1,149
+nli_graph_calibrated,TP,1,0,0,25
+nli_graph_calibrated,TP,1,0,1,90
+nli_scoped,FP,1,0,0,9
+nli_scoped,FP,1,0,1,18
+nli_scoped,TN,1,0,0,233
+nli_scoped,TN,1,0,1,145
+nli_scoped,TP,1,0,0,28
+nli_scoped,TP,1,0,1,107

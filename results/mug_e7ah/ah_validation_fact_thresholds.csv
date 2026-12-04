@@ -1,0 +1,7 @@
+fact,validation_threshold
+u_demand,0.95
+u_production,0.95
+u_revenue,0.95
+u_sales,0.95
+u_numeric,0.95
+u_causal,0.95

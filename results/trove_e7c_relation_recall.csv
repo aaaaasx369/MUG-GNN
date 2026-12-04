@@ -1,0 +1,13 @@
+method,relation,gold_links,found_at_5,recall_at_5
+random,Compression,403,10,0.02481389578163772
+random,Inference,161,8,0.049689440993788817
+random,Negation,15,0,0.0
+random,Quotation,201,5,0.024875621890547265
+tfidf,Compression,403,174,0.4317617866004963
+tfidf,Inference,161,59,0.36645962732919257
+tfidf,Negation,15,2,0.13333333333333333
+tfidf,Quotation,201,184,0.9154228855721394
+learned,Compression,403,189,0.46898263027295284
+learned,Inference,161,71,0.4409937888198758
+learned,Negation,15,1,0.06666666666666667
+learned,Quotation,201,188,0.9353233830845771

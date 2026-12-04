@@ -1,0 +1,6 @@
+seed,method,best_epoch,validation_score,checkpoint
+1109,M3E,20,0.7168771238801359,/home/doralin/MUG-GNN/results/mug_evidence_final/checkpoints/M3E_seed1109.pt
+1117,M3E,2,0.5553862887447224,/home/doralin/MUG-GNN/results/mug_evidence_final/checkpoints/M3E_seed1117.pt
+1123,M3E,18,0.7182402687673772,/home/doralin/MUG-GNN/results/mug_evidence_final/checkpoints/M3E_seed1123.pt
+1139,M3E,14,0.7045605498918752,/home/doralin/MUG-GNN/results/mug_evidence_final/checkpoints/M3E_seed1139.pt
+1151,M3E,20,0.7075178920811451,/home/doralin/MUG-GNN/results/mug_evidence_final/checkpoints/M3E_seed1151.pt

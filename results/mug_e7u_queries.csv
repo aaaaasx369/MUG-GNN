@@ -1,0 +1,501 @@
+split,graph_id,query_id,query_text,gold_origin_count
+train,v5_graph_00437,0,Demand may strengthen next year. Revenue may increase next year. Sales may improve next year.,0
+train,v5_graph_00216,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Marketing spending caused the sales increase. Revenue will definitely increase next year.,3
+train,v5_graph_00058,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Demand will definitely strengthen next year. Production will definitely increase next year.,2
+train,v5_graph_00353,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year.,0
+train,v5_graph_00028,0,Demand may strengthen next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase.,1
+train,v5_graph_00222,0,Demand may strengthen next year. Production may increase next year. Production will definitely increase next year. Revenue will definitely increase next year.,2
+train,v5_graph_00417,0,Demand may strengthen next year. Revenue may increase next year. Sales may improve next year. Revenue growth will exceed 40 percent. Sales will definitely improve next year.,2
+train,v5_graph_00341,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase.,1
+train,v5_graph_00290,0,Demand may strengthen next year. Production may increase next year. Sales may improve next year. Demand will definitely strengthen next year.,2
+train,v5_graph_00373,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Demand will definitely strengthen next year. Production will definitely increase next year. Revenue will definitely increase next year.,3
+train,v5_graph_00224,0,Production may increase next year. Sales may improve next year. Demand will definitely strengthen next year. Sales will definitely improve next year.,2
+train,v5_graph_00141,0,Demand may strengthen next year. Revenue may increase next year. Sales may improve next year. Demand will definitely strengthen next year. Revenue will definitely increase next year. Sales will definitely improve next year.,3
+train,v5_graph_00470,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year.,0
+train,v5_graph_00269,0,Demand may strengthen next year. Revenue may increase next year. Marketing spending caused the sales increase. Revenue growth will exceed 40 percent.,2
+train,v5_graph_00467,0,Sales may improve next year. Revenue growth will exceed 40 percent. Sales will definitely improve next year.,2
+train,v5_graph_00385,0,Sales may improve next year. Demand will definitely strengthen next year.,1
+train,v5_graph_00147,0,Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Revenue growth will exceed 40 percent.,3
+train,v5_graph_00131,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Revenue growth will exceed 40 percent.,2
+train,v5_graph_00376,0,Production may increase next year. Revenue may increase next year. Marketing spending caused the sales increase.,1
+train,v5_graph_00281,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Demand will definitely strengthen next year. Revenue will definitely increase next year.,2
+train,v5_graph_00112,0,Production may increase next year. Sales may improve next year. Demand will definitely strengthen next year. Revenue will definitely increase next year.,2
+train,v5_graph_00460,0,Sales may improve next year. Demand will definitely strengthen next year.,1
+train,v5_graph_00466,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Production will definitely increase next year.,1
+train,v5_graph_00274,0,Demand may strengthen next year. Production may increase next year. Revenue growth will exceed 40 percent. Production will definitely increase next year.,2
+train,v5_graph_00172,0,Demand may strengthen next year. Revenue may increase next year. Sales may improve next year. Revenue growth will exceed 40 percent. Production will definitely increase next year.,2
+train,v5_graph_00045,0,Production may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Production will definitely increase next year.,2
+train,v5_graph_00206,0,Production may increase next year. Sales may improve next year. Revenue growth will exceed 40 percent.,1
+train,v5_graph_00316,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Marketing spending caused the sales increase. Demand will definitely strengthen next year. Revenue growth will exceed 40 percent. Sales will definitely improve next year.,4
+train,v5_graph_00032,0,Demand will definitely strengthen next year.,1
+train,v5_graph_00469,0,Revenue may increase next year.,0
+train,v5_graph_00011,0,Demand may strengthen next year. Revenue may increase next year. Sales may improve next year.,0
+train,v5_graph_00099,0,Production may increase next year. Sales may improve next year. Demand will definitely strengthen next year. Revenue growth will exceed 40 percent. Production will definitely increase next year. Revenue will definitely increase next year. Sales will definitely improve next year.,5
+train,v5_graph_00135,0,Revenue may increase next year. Sales may improve next year. Revenue growth will exceed 40 percent.,1
+train,v5_graph_00426,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year.,0
+train,v5_graph_00096,0,Demand may strengthen next year. Revenue may increase next year. Demand will definitely strengthen next year.,1
+train,v5_graph_00370,0,Production may increase next year. Sales may improve next year.,0
+train,v5_graph_00186,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Revenue growth will exceed 40 percent. Production will definitely increase next year. Revenue will definitely increase next year.,3
+train,v5_graph_00095,0,Production may increase next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Demand will definitely strengthen next year. Revenue growth will exceed 40 percent. Production will definitely increase next year. Revenue will definitely increase next year. Sales will definitely improve next year.,7
+train,v5_graph_00006,0,Revenue may increase next year. Revenue will definitely increase next year. Sales will definitely improve next year.,2
+train,v5_graph_00440,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year.,0
+train,v5_graph_00463,0,Production may increase next year.,0
+train,v5_graph_00219,0,Production may increase next year. Revenue may increase next year. Revenue growth will exceed 40 percent. Revenue will definitely increase next year.,2
+train,v5_graph_00152,0,Sales may improve next year. Revenue growth will exceed 40 percent. Production will definitely increase next year. Sales will definitely improve next year.,3
+train,v5_graph_00086,0,Production may increase next year. Revenue may increase next year. Sales may improve next year.,0
+train,v5_graph_00166,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year.,0
+train,v5_graph_00454,0,Demand may strengthen next year. Production may increase next year.,0
+train,v5_graph_00136,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Revenue growth will exceed 40 percent. Production will definitely increase next year. Revenue will definitely increase next year. Sales will definitely improve next year.,4
+train,v5_graph_00036,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Production will definitely increase next year. Sales will definitely improve next year.,2
+train,v5_graph_00384,0,Production may increase next year. Revenue may increase next year. Sales may improve next year. Revenue growth will exceed 40 percent. Revenue will definitely increase next year.,2
+train,v5_graph_00106,0,Production may increase next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Demand will definitely strengthen next year. Revenue will definitely increase next year. Sales will definitely improve next year.,4
+train,v5_graph_00382,0,Demand may strengthen next year. Production may increase next year. Sales will definitely improve next year.,1
+train,v5_graph_00225,0,Production may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Revenue growth will exceed 40 percent.,2
+train,v5_graph_00121,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Demand will definitely strengthen next year.,1
+train,v5_graph_00146,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Demand will definitely strengthen next year. Production will definitely increase next year. Sales will definitely improve next year.,3
+train,v5_graph_00335,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year.,0
+train,v5_graph_00182,0,Revenue may increase next year. Marketing spending caused the sales increase. Revenue growth will exceed 40 percent.,2
+train,v5_graph_00072,0,Demand may strengthen next year. Production may increase next year. Sales may improve next year.,0
+train,v5_graph_00179,0,Revenue may increase next year. Sales may improve next year. Production will definitely increase next year.,1
+train,v5_graph_00066,0,Demand may strengthen next year. Production may increase next year. Revenue will definitely increase next year.,1
+train,v5_graph_00218,0,Demand may strengthen next year. Revenue may increase next year. Revenue growth will exceed 40 percent. Production will definitely increase next year. Revenue will definitely increase next year. Sales will definitely improve next year.,5
+train,v5_graph_00125,0,Demand may strengthen next year. Production may increase next year. Marketing spending caused the sales increase. Demand will definitely strengthen next year. Revenue growth will exceed 40 percent. Sales will definitely improve next year.,4
+train,v5_graph_00380,0,Demand may strengthen next year. Revenue may increase next year. Sales may improve next year.,0
+train,v5_graph_00191,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Production will definitely increase next year. Sales will definitely improve next year.,5
+train,v5_graph_00407,0,Demand may strengthen next year. Sales may improve next year. Demand will definitely strengthen next year. Revenue growth will exceed 40 percent. Production will definitely increase next year. Revenue will definitely increase next year.,4
+train,v5_graph_00244,0,Demand may strengthen next year. Revenue may increase next year. Sales may improve next year. Production will definitely increase next year.,1
+train,v5_graph_00238,0,Production may increase next year. Revenue may increase next year. Sales may improve next year.,0
+train,v5_graph_00213,0,Demand may strengthen next year. Production may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Production will definitely increase next year.,2
+train,v5_graph_00314,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Revenue growth will exceed 40 percent. Sales will definitely improve next year.,2
+train,v5_graph_00212,0,Production may increase next year. Sales may improve next year. Revenue growth will exceed 40 percent.,1
+train,v5_graph_00195,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Demand will definitely strengthen next year.,1
+train,v5_graph_00104,0,Production may increase next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Demand will definitely strengthen next year.,2
+train,v5_graph_00320,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Revenue growth will exceed 40 percent.,1
+train,v5_graph_00422,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year.,0
+train,v5_graph_00473,0,Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Production will definitely increase next year.,2
+train,v5_graph_00261,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase.,1
+train,v5_graph_00421,0,Production may increase next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase.,1
+train,v5_graph_00130,0,Demand may strengthen next year. Revenue may increase next year. Sales may improve next year. Revenue growth will exceed 40 percent. Production will definitely increase next year.,2
+train,v5_graph_00306,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Sales will definitely improve next year.,2
+train,v5_graph_00118,0,Demand may strengthen next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Demand will definitely strengthen next year. Production will definitely increase next year.,3
+train,v5_graph_00301,0,Demand may strengthen next year. Production may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Demand will definitely strengthen next year. Revenue will definitely increase next year.,3
+train,v5_graph_00396,0,Production may increase next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Revenue growth will exceed 40 percent. Production will definitely increase next year.,3
+train,v5_graph_00158,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Demand will definitely strengthen next year.,2
+train,v5_graph_00128,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase.,1
+train,v5_graph_00142,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year.,0
+train,v5_graph_00485,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Revenue growth will exceed 40 percent. Production will definitely increase next year.,2
+train,v5_graph_00333,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Marketing spending caused the sales increase. Sales will definitely improve next year.,2
+train,v5_graph_00431,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Revenue will definitely increase next year.,1
+train,v5_graph_00089,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Revenue will definitely increase next year.,1
+train,v5_graph_00336,0,Demand may strengthen next year. Production may increase next year. Sales may improve next year.,0
+train,v5_graph_00031,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year.,0
+train,v5_graph_00035,0,Demand may strengthen next year. Production may increase next year.,0
+train,v5_graph_00342,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year.,0
+train,v5_graph_00364,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Marketing spending caused the sales increase. Sales will definitely improve next year.,2
+train,v5_graph_00170,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year.,0
+train,v5_graph_00294,0,Production may increase next year. Revenue may increase next year. Demand will definitely strengthen next year.,1
+train,v5_graph_00246,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Revenue will definitely increase next year. Sales will definitely improve next year.,2
+train,v5_graph_00416,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Demand will definitely strengthen next year.,2
+train,v5_graph_00023,0,Demand may strengthen next year. Revenue may increase next year. Sales may improve next year. Revenue growth will exceed 40 percent. Production will definitely increase next year. Revenue will definitely increase next year.,3
+train,v5_graph_00328,0,Demand may strengthen next year. Revenue may increase next year. Sales may improve next year. Sales will definitely improve next year.,1
+train,v5_graph_00368,0,Demand may strengthen next year. Sales may improve next year. Marketing spending caused the sales increase. Demand will definitely strengthen next year.,2
+train,v5_graph_00022,0,Production may increase next year. Revenue may increase next year. Sales may improve next year. Production will definitely increase next year. Sales will definitely improve next year.,2
+train,v5_graph_00062,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year.,0
+train,v5_graph_00251,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Demand will definitely strengthen next year. Sales will definitely improve next year.,4
+train,v5_graph_00200,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Demand will definitely strengthen next year. Sales will definitely improve next year.,2
+train,v5_graph_00427,0,Demand may strengthen next year. Revenue may increase next year. Sales may improve next year. Revenue will definitely increase next year.,1
+train,v5_graph_00326,0,Demand may strengthen next year. Revenue may increase next year. Production will definitely increase next year.,1
+train,v5_graph_00145,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Demand will definitely strengthen next year. Revenue growth will exceed 40 percent. Production will definitely increase next year. Sales will definitely improve next year.,5
+train,v5_graph_00409,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year.,0
+train,v5_graph_00014,0,Demand may strengthen next year. Production may increase next year. Sales may improve next year. Demand will definitely strengthen next year.,1
+train,v5_graph_00446,0,Demand may strengthen next year. Revenue may increase next year. Sales may improve next year. Demand will definitely strengthen next year.,2
+train,v5_graph_00114,0,Demand may strengthen next year. Sales may improve next year. Demand will definitely strengthen next year. Production will definitely increase next year.,2
+train,v5_graph_00078,0,Demand may strengthen next year. Production may increase next year. Revenue will definitely increase next year.,1
+train,v5_graph_00060,0,Revenue may increase next year. Marketing spending caused the sales increase. Revenue growth will exceed 40 percent. Revenue will definitely increase next year.,4
+train,v5_graph_00297,0,Production may increase next year. Sales may improve next year. Demand will definitely strengthen next year.,1
+train,v5_graph_00405,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Production will definitely increase next year.,1
+train,v5_graph_00122,0,Production may increase next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Demand will definitely strengthen next year. Production will definitely increase next year.,3
+train,v5_graph_00410,0,Production may increase next year. Revenue may increase next year. Sales may improve next year.,0
+train,v5_graph_00358,0,Demand may strengthen next year. Production may increase next year. Production will definitely increase next year.,1
+train,v5_graph_00403,0,Demand may strengthen next year. Revenue may increase next year. Sales may improve next year.,0
+train,v5_graph_00332,0,Production may increase next year. Demand will definitely strengthen next year. Sales will definitely improve next year.,2
+train,v5_graph_00010,0,Production may increase next year. Revenue may increase next year.,0
+train,v5_graph_00492,0,Demand may strengthen next year. Revenue may increase next year. Sales may improve next year. Revenue will definitely increase next year. Sales will definitely improve next year.,3
+train,v5_graph_00475,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase.,1
+train,v5_graph_00257,0,Production may increase next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Revenue growth will exceed 40 percent. Sales will definitely improve next year.,3
+train,v5_graph_00429,0,Production may increase next year. Revenue may increase next year. Sales may improve next year. Revenue growth will exceed 40 percent. Production will definitely increase next year. Revenue will definitely increase next year. Sales will definitely improve next year.,4
+train,v5_graph_00388,0,Demand may strengthen next year. Production may increase next year. Sales may improve next year. Demand will definitely strengthen next year.,1
+train,v5_graph_00001,0,Demand may strengthen next year. Revenue may increase next year.,0
+train,v5_graph_00065,0,Demand may strengthen next year. Sales may improve next year. Production will definitely increase next year.,1
+train,v5_graph_00081,0,Demand may strengthen next year. Production may increase next year.,0
+train,v5_graph_00235,0,Production may increase next year. Demand will definitely strengthen next year. Sales will definitely improve next year.,2
+train,v5_graph_00444,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Revenue will definitely increase next year.,2
+train,v5_graph_00361,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Demand will definitely strengthen next year. Revenue growth will exceed 40 percent. Production will definitely increase next year. Revenue will definitely increase next year. Sales will definitely improve next year.,6
+train,v5_graph_00038,0,Production may increase next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase.,1
+train,v5_graph_00101,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Demand will definitely strengthen next year. Revenue growth will exceed 40 percent.,2
+train,v5_graph_00150,0,Demand may strengthen next year. Production may increase next year. Revenue growth will exceed 40 percent.,1
+train,v5_graph_00401,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year.,0
+train,v5_graph_00157,0,Production may increase next year. Sales may improve next year. Revenue growth will exceed 40 percent. Revenue will definitely increase next year. Sales will definitely improve next year.,3
+train,v5_graph_00052,0,Demand may strengthen next year. Production may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Production will definitely increase next year.,2
+train,v5_graph_00455,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Revenue will definitely increase next year.,1
+train,v5_graph_00163,0,Revenue may increase next year. Marketing spending caused the sales increase.,1
+train,v5_graph_00367,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Production will definitely increase next year.,1
+train,v5_graph_00366,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Revenue will definitely increase next year. Sales will definitely improve next year.,3
+train,v5_graph_00215,0,Sales may improve next year. Revenue will definitely increase next year. Sales will definitely improve next year.,2
+train,v5_graph_00334,0,Demand may strengthen next year. Revenue may increase next year. Demand will definitely strengthen next year. Sales will definitely improve next year.,2
+train,v5_graph_00448,0,Demand may strengthen next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Demand will definitely strengthen next year. Sales will definitely improve next year.,3
+train,v5_graph_00406,0,Demand may strengthen next year. Sales may improve next year.,0
+train,v5_graph_00044,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales will definitely improve next year.,1
+train,v5_graph_00263,0,Demand may strengthen next year. Sales may improve next year. Marketing spending caused the sales increase.,1
+train,v5_graph_00436,0,Production may increase next year. Revenue may increase next year. Sales may improve next year. Revenue will definitely increase next year.,1
+train,v5_graph_00442,0,Demand may strengthen next year. Revenue may increase next year. Demand will definitely strengthen next year.,1
+train,v5_graph_00371,0,Demand may strengthen next year. Revenue may increase next year. Revenue growth will exceed 40 percent. Revenue will definitely increase next year.,2
+train,v5_graph_00456,0,Production may increase next year. Revenue may increase next year. Revenue will definitely increase next year.,1
+train,v5_graph_00165,0,Demand may strengthen next year. Revenue may increase next year. Sales may improve next year.,0
+train,v5_graph_00185,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Marketing spending caused the sales increase. Revenue growth will exceed 40 percent.,2
+train,v5_graph_00068,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Production will definitely increase next year. Revenue will definitely increase next year.,3
+train,v5_graph_00491,0,Revenue may increase next year. Sales may improve next year. Revenue growth will exceed 40 percent.,1
+train,v5_graph_00154,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Revenue growth will exceed 40 percent. Sales will definitely improve next year.,2
+train,v5_graph_00176,0,Demand may strengthen next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Revenue will definitely increase next year.,2
+train,v5_graph_00245,0,Demand may strengthen next year. Production may increase next year. Sales may improve next year. Revenue growth will exceed 40 percent. Production will definitely increase next year.,2
+train,v5_graph_00457,0,Demand may strengthen next year. Revenue may increase next year. Sales will definitely improve next year.,1
+train,v5_graph_00329,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Revenue growth will exceed 40 percent. Revenue will definitely increase next year.,3
+train,v5_graph_00018,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Demand will definitely strengthen next year. Production will definitely increase next year.,2
+train,v5_graph_00321,0,Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Demand will definitely strengthen next year. Production will definitely increase next year.,3
+train,v5_graph_00287,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Revenue will definitely increase next year.,1
+train,v5_graph_00138,0,Demand may strengthen next year. Revenue may increase next year. Sales may improve next year.,0
+train,v5_graph_00303,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Sales will definitely improve next year.,1
+train,v5_graph_00494,0,Demand may strengthen next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Production will definitely increase next year.,2
+train,v5_graph_00474,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Demand will definitely strengthen next year. Revenue growth will exceed 40 percent. Revenue will definitely increase next year. Sales will definitely improve next year.,5
+train,v5_graph_00423,0,Production may increase next year. Revenue may increase next year. Sales may improve next year.,0
+train,v5_graph_00453,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Marketing spending caused the sales increase. Revenue will definitely increase next year.,2
+train,v5_graph_00360,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Revenue will definitely increase next year.,1
+train,v5_graph_00076,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year.,0
+train,v5_graph_00071,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year.,0
+train,v5_graph_00420,0,Demand may strengthen next year. Production may increase next year. Sales may improve next year. Revenue growth will exceed 40 percent. Production will definitely increase next year.,2
+train,v5_graph_00097,0,Production may increase next year. Revenue may increase next year. Sales may improve next year.,0
+train,v5_graph_00461,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Demand will definitely strengthen next year. Revenue will definitely increase next year. Sales will definitely improve next year.,4
+train,v5_graph_00084,0,Demand may strengthen next year. Revenue may increase next year. Sales may improve next year. Sales will definitely improve next year.,1
+train,v5_graph_00327,0,Marketing spending caused the sales increase.,1
+train,v5_graph_00255,0,Demand may strengthen next year. Sales may improve next year. Demand will definitely strengthen next year. Sales will definitely improve next year.,3
+train,v5_graph_00013,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Demand will definitely strengthen next year.,1
+train,v5_graph_00435,0,Production may increase next year. Revenue may increase next year. Sales may improve next year. Demand will definitely strengthen next year. Revenue growth will exceed 40 percent. Sales will definitely improve next year.,3
+train,v5_graph_00313,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year.,0
+train,v5_graph_00408,0,Demand may strengthen next year. Revenue may increase next year. Sales may improve next year. Demand will definitely strengthen next year. Production will definitely increase next year. Sales will definitely improve next year.,3
+train,v5_graph_00091,0,Production may increase next year. Sales may improve next year. Demand will definitely strengthen next year. Revenue will definitely increase next year. Sales will definitely improve next year.,3
+train,v5_graph_00399,0,Demand may strengthen next year. Revenue may increase next year. Sales may improve next year. Demand will definitely strengthen next year. Revenue growth will exceed 40 percent. Production will definitely increase next year.,4
+train,v5_graph_00374,0,Sales may improve next year. Revenue growth will exceed 40 percent.,1
+train,v5_graph_00155,0,Demand may strengthen next year. Sales may improve next year. Revenue growth will exceed 40 percent.,1
+train,v5_graph_00110,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year.,0
+train,v5_graph_00362,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Revenue growth will exceed 40 percent. Production will definitely increase next year. Sales will definitely improve next year.,4
+train,v5_graph_00019,0,Demand may strengthen next year. Production may increase next year. Sales may improve next year. Production will definitely increase next year.,1
+train,v5_graph_00322,0,Demand will definitely strengthen next year.,1
+train,v5_graph_00471,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year.,0
+train,v5_graph_00395,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Production will definitely increase next year. Revenue will definitely increase next year.,2
+train,v5_graph_00398,0,Demand may strengthen next year. Production may increase next year. Sales may improve next year. Revenue growth will exceed 40 percent.,1
+train,v5_graph_00205,0,Demand may strengthen next year. Revenue may increase next year. Sales may improve next year. Revenue growth will exceed 40 percent.,1
+train,v5_graph_00495,0,Demand may strengthen next year.,0
+train,v5_graph_00428,0,Demand may strengthen next year. Revenue may increase next year. Sales may improve next year. Production will definitely increase next year.,1
+train,v5_graph_00295,0,Demand may strengthen next year. Production may increase next year. Sales may improve next year. Sales will definitely improve next year.,1
+train,v5_graph_00478,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Demand will definitely strengthen next year. Revenue growth will exceed 40 percent.,2
+train,v5_graph_00002,0,Demand may strengthen next year. Production may increase next year. Sales may improve next year. Production will definitely increase next year.,1
+train,v5_graph_00387,0,Production may increase next year. Revenue may increase next year. Sales may improve next year.,0
+train,v5_graph_00178,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year.,0
+train,v5_graph_00270,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year.,0
+train,v5_graph_00083,0,Demand may strengthen next year. Production may increase next year. Sales may improve next year. Sales will definitely improve next year.,1
+train,v5_graph_00074,0,Production may increase next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Revenue growth will exceed 40 percent.,2
+train,v5_graph_00167,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase.,1
+train,v5_graph_00254,0,Revenue may increase next year. Sales may improve next year. Production will definitely increase next year. Revenue will definitely increase next year.,2
+train,v5_graph_00077,0,Demand may strengthen next year. Revenue may increase next year.,0
+train,v5_graph_00319,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year.,0
+train,v5_graph_00220,0,Revenue may increase next year. Demand will definitely strengthen next year. Revenue will definitely increase next year. Sales will definitely improve next year.,3
+train,v5_graph_00379,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales will definitely improve next year.,1
+train,v5_graph_00192,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Revenue will definitely increase next year.,1
+train,v5_graph_00296,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year.,0
+train,v5_graph_00105,0,Demand may strengthen next year. Revenue may increase next year. Marketing spending caused the sales increase.,1
+train,v5_graph_00430,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year.,0
+train,v5_graph_00267,0,Demand may strengthen next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Production will definitely increase next year.,2
+train,v5_graph_00232,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year.,0
+train,v5_graph_00392,0,Production may increase next year. Revenue may increase next year. Sales may improve next year. Revenue growth will exceed 40 percent. Sales will definitely improve next year.,2
+train,v5_graph_00057,0,Demand may strengthen next year. Production may increase next year. Demand will definitely strengthen next year. Revenue growth will exceed 40 percent.,2
+train,v5_graph_00393,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year.,0
+train,v5_graph_00009,0,Demand may strengthen next year. Revenue may increase next year. Sales may improve next year. Demand will definitely strengthen next year. Revenue growth will exceed 40 percent.,3
+train,v5_graph_00355,0,Production may increase next year. Sales may improve next year. Demand will definitely strengthen next year. Sales will definitely improve next year.,2
+train,v5_graph_00055,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Revenue will definitely increase next year.,1
+train,v5_graph_00043,0,Demand may strengthen next year. Revenue may increase next year. Sales may improve next year. Demand will definitely strengthen next year. Revenue growth will exceed 40 percent.,2
+train,v5_graph_00418,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Demand will definitely strengthen next year. Production will definitely increase next year.,3
+train,v5_graph_00389,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Revenue growth will exceed 40 percent.,1
+train,v5_graph_00275,0,Demand may strengthen next year. Revenue growth will exceed 40 percent.,1
+train,v5_graph_00207,0,Demand may strengthen next year. Revenue may increase next year. Sales may improve next year. Sales will definitely improve next year.,1
+train,v5_graph_00242,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase.,1
+train,v5_graph_00465,0,Demand may strengthen next year. Sales may improve next year.,0
+train,v5_graph_00350,0,Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase.,1
+train,v5_graph_00037,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Sales will definitely improve next year.,1
+train,v5_graph_00233,0,Demand may strengthen next year. Production may increase next year. Sales may improve next year. Revenue will definitely increase next year. Sales will definitely improve next year.,2
+train,v5_graph_00315,0,Demand may strengthen next year. Revenue may increase next year. Sales may improve next year. Demand will definitely strengthen next year.,1
+train,v5_graph_00487,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Demand will definitely strengthen next year.,1
+train,v5_graph_00252,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Revenue growth will exceed 40 percent.,1
+train,v5_graph_00288,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year.,0
+train,v5_graph_00120,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year.,0
+train,v5_graph_00070,0,Marketing spending caused the sales increase. Revenue growth will exceed 40 percent. Sales will definitely improve next year.,3
+train,v5_graph_00088,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Demand will definitely strengthen next year.,2
+train,v5_graph_00266,0,Revenue may increase next year. Sales may improve next year.,0
+train,v5_graph_00161,0,Production may increase next year. Revenue may increase next year. Sales may improve next year. Demand will definitely strengthen next year.,1
+train,v5_graph_00348,0,Demand may strengthen next year. Revenue may increase next year. Sales may improve next year. Production will definitely increase next year.,1
+train,v5_graph_00247,0,Demand may strengthen next year. Production may increase next year. Sales may improve next year.,0
+train,v5_graph_00129,0,Demand may strengthen next year. Revenue may increase next year. Sales may improve next year. Production will definitely increase next year.,1
+train,v5_graph_00323,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Demand will definitely strengthen next year.,1
+train,v5_graph_00073,0,Demand may strengthen next year. Revenue may increase next year. Sales may improve next year. Demand will definitely strengthen next year. Production will definitely increase next year.,2
+train,v5_graph_00015,0,Production may increase next year. Revenue may increase next year. Sales may improve next year. Revenue will definitely increase next year.,1
+train,v5_graph_00253,0,Demand may strengthen next year. Revenue may increase next year. Sales may improve next year. Revenue growth will exceed 40 percent.,1
+train,v5_graph_00304,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Sales will definitely improve next year.,1
+train,v5_graph_00325,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Revenue growth will exceed 40 percent.,1
+train,v5_graph_00228,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Sales will definitely improve next year.,1
+train,v5_graph_00117,0,Production may increase next year. Sales may improve next year. Revenue growth will exceed 40 percent.,1
+train,v5_graph_00375,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Revenue growth will exceed 40 percent. Revenue will definitely increase next year. Sales will definitely improve next year.,5
+train,v5_graph_00445,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Demand will definitely strengthen next year.,2
+train,v5_graph_00412,0,Demand may strengthen next year. Production may increase next year. Sales may improve next year. Demand will definitely strengthen next year. Revenue growth will exceed 40 percent.,2
+train,v5_graph_00468,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year.,0
+train,v5_graph_00064,0,Demand may strengthen next year. Production may increase next year. Sales may improve next year. Sales will definitely improve next year.,1
+train,v5_graph_00007,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Demand will definitely strengthen next year.,1
+train,v5_graph_00284,0,Demand may strengthen next year. Production may increase next year. Revenue will definitely increase next year.,1
+train,v5_graph_00369,0,Demand may strengthen next year. Production may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Production will definitely increase next year.,2
+train,v5_graph_00331,0,Demand may strengthen next year. Revenue may increase next year. Sales may improve next year.,0
+train,v5_graph_00239,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Production will definitely increase next year.,2
+train,v5_graph_00450,0,Production may increase next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase.,1
+train,v5_graph_00414,0,Demand may strengthen next year.,0
+train,v5_graph_00063,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Revenue growth will exceed 40 percent.,2
+train,v5_graph_00197,0,Production may increase next year. Revenue may increase next year. Sales may improve next year. Sales will definitely improve next year.,1
+train,v5_graph_00490,0,Demand may strengthen next year. Sales may improve next year.,0
+train,v5_graph_00221,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Revenue growth will exceed 40 percent. Revenue will definitely increase next year.,2
+train,v5_graph_00201,0,Revenue may increase next year. Sales may improve next year.,0
+train,v5_graph_00447,0,Production may increase next year. Revenue may increase next year. Sales may improve next year. Revenue growth will exceed 40 percent. Revenue will definitely increase next year.,2
+train,v5_graph_00279,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year.,0
+train,v5_graph_00229,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year.,0
+train,v5_graph_00149,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year.,0
+train,v5_graph_00439,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Revenue will definitely increase next year. Sales will definitely improve next year.,2
+train,v5_graph_00033,0,Demand may strengthen next year. Production may increase next year. Sales may improve next year. Revenue growth will exceed 40 percent. Production will definitely increase next year. Revenue will definitely increase next year. Sales will definitely improve next year.,4
+train,v5_graph_00231,0,Revenue may increase next year. Sales may improve next year. Revenue will definitely increase next year. Sales will definitely improve next year.,2
+train,v5_graph_00180,0,Production may increase next year. Revenue may increase next year. Marketing spending caused the sales increase. Demand will definitely strengthen next year. Production will definitely increase next year.,3
+train,v5_graph_00082,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Production will definitely increase next year.,2
+train,v5_graph_00285,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Production will definitely increase next year. Revenue will definitely increase next year.,2
+train,v5_graph_00127,0,Demand may strengthen next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Revenue growth will exceed 40 percent. Revenue will definitely increase next year.,3
+train,v5_graph_00202,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Revenue will definitely increase next year.,1
+train,v5_graph_00415,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales will definitely improve next year.,1
+train,v5_graph_00210,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year.,0
+train,v5_graph_00041,0,Demand may strengthen next year. Production may increase next year. Demand will definitely strengthen next year. Sales will definitely improve next year.,2
+train,v5_graph_00151,0,Demand may strengthen next year. Production may increase next year. Sales may improve next year. Revenue growth will exceed 40 percent. Production will definitely increase next year. Sales will definitely improve next year.,3
+train,v5_graph_00113,0,Production may increase next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Revenue will definitely increase next year. Sales will definitely improve next year.,3
+train,v5_graph_00259,0,Demand may strengthen next year. Production may increase next year. Sales may improve next year. Demand will definitely strengthen next year. Production will definitely increase next year. Sales will definitely improve next year.,3
+train,v5_graph_00124,0,Demand may strengthen next year. Revenue may increase next year. Sales may improve next year. Demand will definitely strengthen next year. Revenue will definitely increase next year. Sales will definitely improve next year.,3
+train,v5_graph_00211,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Demand will definitely strengthen next year.,1
+train,v5_graph_00300,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Revenue growth will exceed 40 percent.,1
+train,v5_graph_00256,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year.,0
+train,v5_graph_00156,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year.,0
+train,v5_graph_00317,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Marketing spending caused the sales increase. Revenue will definitely increase next year. Sales will definitely improve next year.,4
+train,v5_graph_00265,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Marketing spending caused the sales increase. Revenue growth will exceed 40 percent.,2
+train,v5_graph_00489,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Revenue growth will exceed 40 percent.,2
+train,v5_graph_00262,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Revenue will definitely increase next year.,1
+train,v5_graph_00159,0,Production may increase next year. Revenue may increase next year. Marketing spending caused the sales increase. Demand will definitely strengthen next year. Revenue will definitely increase next year.,3
+train,v5_graph_00169,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Revenue growth will exceed 40 percent. Sales will definitely improve next year.,2
+train,v5_graph_00026,0,Sales may improve next year. Marketing spending caused the sales increase. Revenue growth will exceed 40 percent. Production will definitely increase next year. Revenue will definitely increase next year.,4
+train,v5_graph_00482,0,Production may increase next year. Revenue may increase next year. Sales may improve next year. Demand will definitely strengthen next year. Sales will definitely improve next year.,3
+train,v5_graph_00276,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year.,0
+train,v5_graph_00003,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Demand will definitely strengthen next year. Revenue will definitely increase next year.,2
+train,v5_graph_00476,0,Revenue may increase next year. Sales may improve next year. Production will definitely increase next year.,1
+train,v5_graph_00359,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Revenue growth will exceed 40 percent. Revenue will definitely increase next year. Sales will definitely improve next year.,3
+train,v5_graph_00008,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Production will definitely increase next year. Sales will definitely improve next year.,3
+train,v5_graph_00282,0,Demand will definitely strengthen next year. Sales will definitely improve next year.,2
+train,v5_graph_00352,0,Sales may improve next year. Revenue growth will exceed 40 percent. Production will definitely increase next year. Sales will definitely improve next year.,3
+train,v5_graph_00291,0,Demand may strengthen next year. Revenue may increase next year. Sales may improve next year. Revenue will definitely increase next year.,1
+train,v5_graph_00286,0,Demand may strengthen next year. Marketing spending caused the sales increase.,1
+train,v5_graph_00189,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Demand will definitely strengthen next year. Revenue will definitely increase next year. Sales will definitely improve next year.,4
+train,v5_graph_00479,0,Production may increase next year. Revenue may increase next year. Sales may improve next year. Revenue will definitely increase next year.,1
+train,v5_graph_00020,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Demand will definitely strengthen next year. Revenue growth will exceed 40 percent. Production will definitely increase next year.,3
+train,v5_graph_00102,0,Production may increase next year. Revenue growth will exceed 40 percent.,1
+train,v5_graph_00234,0,Demand may strengthen next year. Production may increase next year. Sales may improve next year.,0
+train,v5_graph_00356,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase.,1
+train,v5_graph_00226,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Sales will definitely improve next year.,1
+train,v5_graph_00309,0,Sales may improve next year. Revenue growth will exceed 40 percent. Revenue will definitely increase next year.,2
+train,v5_graph_00107,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Demand will definitely strengthen next year. Sales will definitely improve next year.,2
+train,v5_graph_00481,0,Demand may strengthen next year. Revenue may increase next year. Sales may improve next year.,0
+train,v5_graph_00272,0,Demand may strengthen next year. Production may increase next year. Revenue growth will exceed 40 percent.,1
+train,v5_graph_00144,0,Demand may strengthen next year. Revenue may increase next year. Sales may improve next year.,0
+train,v5_graph_00137,0,Demand may strengthen next year. Revenue may increase next year. Marketing spending caused the sales increase. Revenue growth will exceed 40 percent.,2
+train,v5_graph_00402,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Revenue growth will exceed 40 percent.,2
+train,v5_graph_00344,0,Production may increase next year. Sales may improve next year. Revenue growth will exceed 40 percent.,1
+train,v5_graph_00209,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Revenue growth will exceed 40 percent. Production will definitely increase next year.,2
+train,v5_graph_00497,0,Production may increase next year. Production will definitely increase next year.,1
+train,v5_graph_00133,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Sales will definitely improve next year.,1
+train,v5_graph_00000,0,Revenue may increase next year. Sales may improve next year. Revenue growth will exceed 40 percent. Sales will definitely improve next year.,2
+train,v5_graph_00016,0,Production may increase next year. Revenue may increase next year. Sales may improve next year. Demand will definitely strengthen next year.,1
+train,v5_graph_00391,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Revenue will definitely increase next year.,1
+train,v5_graph_00311,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Demand will definitely strengthen next year.,1
+train,v5_graph_00240,0,Production may increase next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Revenue growth will exceed 40 percent. Sales will definitely improve next year.,3
+train,v5_graph_00168,0,Demand may strengthen next year. Sales may improve next year. Demand will definitely strengthen next year. Revenue growth will exceed 40 percent.,3
+train,v5_graph_00024,0,Production may increase next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Revenue growth will exceed 40 percent. Production will definitely increase next year. Revenue will definitely increase next year. Sales will definitely improve next year.,5
+train,v5_graph_00241,0,Production may increase next year. Revenue may increase next year. Marketing spending caused the sales increase. Revenue growth will exceed 40 percent.,2
+train,v5_graph_00390,0,Demand may strengthen next year. Production may increase next year. Sales may improve next year.,0
+train,v5_graph_00486,0,Production may increase next year. Revenue may increase next year. Sales will definitely improve next year.,1
+train,v5_graph_00075,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Revenue growth will exceed 40 percent. Production will definitely increase next year. Revenue will definitely increase next year.,3
+train,v5_graph_00280,0,Revenue may increase next year. Demand will definitely strengthen next year. Production will definitely increase next year.,2
+train,v5_graph_00029,0,Production may increase next year. Revenue may increase next year. Marketing spending caused the sales increase.,1
+train,v5_graph_00496,0,Production may increase next year.,0
+train,v5_graph_00483,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Revenue will definitely increase next year.,2
+train,v5_graph_00302,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Marketing spending caused the sales increase. Demand will definitely strengthen next year.,2
+train,v5_graph_00351,0,Demand may strengthen next year. Revenue will definitely increase next year.,1
+train,v5_graph_00092,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales will definitely improve next year.,1
+train,v5_graph_00004,0,Production may increase next year. Marketing spending caused the sales increase. Production will definitely increase next year.,2
+train,v5_graph_00248,0,Demand may strengthen next year. Production may increase next year. Sales may improve next year. Production will definitely increase next year. Sales will definitely improve next year.,2
+train,v5_graph_00148,0,Demand may strengthen next year. Production may increase next year. Sales may improve next year.,0
+train,v5_graph_00378,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Demand will definitely strengthen next year.,1
+val,v5_graph_00337,0,Production will definitely increase next year. Revenue will definitely increase next year.,2
+val,v5_graph_00103,0,Production may increase next year. Revenue may increase next year. Sales may improve next year. Demand will definitely strengthen next year.,1
+val,v5_graph_00292,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Sales will definitely improve next year.,1
+val,v5_graph_00098,0,Demand may strengthen next year. Production may increase next year. Sales may improve next year. Revenue growth will exceed 40 percent. Production will definitely increase next year.,2
+val,v5_graph_00312,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Demand will definitely strengthen next year. Revenue growth will exceed 40 percent. Production will definitely increase next year. Revenue will definitely increase next year. Sales will definitely improve next year.,6
+val,v5_graph_00177,0,Demand may strengthen next year. Revenue may increase next year. Sales may improve next year.,0
+val,v5_graph_00338,0,Demand may strengthen next year. Production may increase next year. Revenue will definitely increase next year.,1
+val,v5_graph_00386,0,Production may increase next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Production will definitely increase next year. Revenue will definitely increase next year. Sales will definitely improve next year.,4
+val,v5_graph_00243,0,Production may increase next year. Sales may improve next year. Sales will definitely improve next year.,1
+val,v5_graph_00108,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year.,0
+val,v5_graph_00397,0,Production may increase next year. Revenue may increase next year.,0
+val,v5_graph_00021,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year.,0
+val,v5_graph_00425,0,Revenue may increase next year. Sales may improve next year.,0
+val,v5_graph_00237,0,Demand may strengthen next year. Revenue may increase next year. Revenue will definitely increase next year.,1
+val,v5_graph_00498,0,Revenue growth will exceed 40 percent. Revenue will definitely increase next year.,3
+val,v5_graph_00443,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Production will definitely increase next year. Sales will definitely improve next year.,2
+val,v5_graph_00346,0,Demand may strengthen next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Demand will definitely strengthen next year. Revenue growth will exceed 40 percent. Revenue will definitely increase next year.,4
+val,v5_graph_00048,0,Demand may strengthen next year. Revenue may increase next year. Sales may improve next year. Production will definitely increase next year.,1
+val,v5_graph_00340,0,Production may increase next year. Revenue will definitely increase next year.,1
+val,v5_graph_00249,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Revenue growth will exceed 40 percent. Sales will definitely improve next year.,2
+val,v5_graph_00310,0,Demand may strengthen next year. Production may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Production will definitely increase next year.,2
+val,v5_graph_00268,0,Demand may strengthen next year. Production may increase next year. Revenue growth will exceed 40 percent. Revenue will definitely increase next year.,2
+val,v5_graph_00424,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year.,0
+val,v5_graph_00171,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year.,0
+val,v5_graph_00298,0,Production may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Revenue will definitely increase next year.,2
+val,v5_graph_00432,0,Demand may strengthen next year. Marketing spending caused the sales increase. Revenue growth will exceed 40 percent.,2
+val,v5_graph_00090,0,Demand may strengthen next year. Revenue may increase next year. Marketing spending caused the sales increase. Revenue growth will exceed 40 percent. Sales will definitely improve next year.,3
+val,v5_graph_00458,0,Demand may strengthen next year. Sales may improve next year.,0
+val,v5_graph_00054,0,Demand may strengthen next year. Production may increase next year. Sales may improve next year. Production will definitely increase next year.,1
+val,v5_graph_00377,0,Demand may strengthen next year. Revenue may increase next year. Sales may improve next year. Sales will definitely improve next year.,1
+val,v5_graph_00140,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Demand will definitely strengthen next year.,2
+val,v5_graph_00115,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Production will definitely increase next year. Revenue will definitely increase next year.,3
+val,v5_graph_00100,0,Production may increase next year. Sales may improve next year. Demand will definitely strengthen next year. Revenue will definitely increase next year.,2
+val,v5_graph_00477,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Demand will definitely strengthen next year. Production will definitely increase next year. Revenue will definitely increase next year.,3
+val,v5_graph_00462,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Demand will definitely strengthen next year.,1
+val,v5_graph_00094,0,Demand may strengthen next year. Production may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Revenue will definitely increase next year.,2
+val,v5_graph_00046,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Revenue growth will exceed 40 percent. Production will definitely increase next year. Sales will definitely improve next year.,4
+val,v5_graph_00434,0,Production may increase next year. Revenue may increase next year. Sales may improve next year.,0
+val,v5_graph_00343,0,Demand may strengthen next year. Revenue may increase next year. Sales may improve next year.,0
+val,v5_graph_00160,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Demand will definitely strengthen next year.,1
+val,v5_graph_00217,0,Production may increase next year. Revenue may increase next year.,0
+val,v5_graph_00230,0,Demand may strengthen next year. Sales may improve next year. Marketing spending caused the sales increase. Demand will definitely strengthen next year. Production will definitely increase next year. Sales will definitely improve next year.,4
+val,v5_graph_00116,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Demand will definitely strengthen next year. Sales will definitely improve next year.,2
+val,v5_graph_00324,0,Production may increase next year. Sales may improve next year. Revenue growth will exceed 40 percent. Revenue will definitely increase next year.,2
+val,v5_graph_00053,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Revenue growth will exceed 40 percent.,1
+val,v5_graph_00188,0,Production may increase next year. Revenue may increase next year. Sales may improve next year. Sales will definitely improve next year.,1
+val,v5_graph_00441,0,Demand may strengthen next year. Production may increase next year. Sales may improve next year. Marketing spending caused the sales increase.,1
+val,v5_graph_00056,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Production will definitely increase next year. Revenue will definitely increase next year. Sales will definitely improve next year.,4
+val,v5_graph_00277,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year.,0
+val,v5_graph_00383,0,Demand may strengthen next year. Production may increase next year. Sales may improve next year.,0
+val,v5_graph_00204,0,Demand may strengthen next year. Production may increase next year. Sales may improve next year.,0
+val,v5_graph_00452,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Revenue will definitely increase next year.,1
+val,v5_graph_00289,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year.,0
+val,v5_graph_00273,0,Demand may strengthen next year. Production may increase next year. Sales may improve next year.,0
+val,v5_graph_00357,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Revenue growth will exceed 40 percent.,1
+val,v5_graph_00069,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Revenue growth will exceed 40 percent. Sales will definitely improve next year.,2
+val,v5_graph_00173,0,Production may increase next year. Revenue may increase next year. Sales may improve next year.,0
+val,v5_graph_00109,0,Production may increase next year. Revenue may increase next year. Sales may improve next year. Demand will definitely strengthen next year.,1
+val,v5_graph_00208,0,Demand may strengthen next year. Production may increase next year. Sales may improve next year. Revenue growth will exceed 40 percent.,1
+val,v5_graph_00293,0,Demand may strengthen next year. Revenue may increase next year. Marketing spending caused the sales increase.,1
+val,v5_graph_00198,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year.,0
+val,v5_graph_00059,0,Production may increase next year. Revenue may increase next year. Sales may improve next year. Revenue growth will exceed 40 percent. Sales will definitely improve next year.,2
+val,v5_graph_00227,0,Demand may strengthen next year. Production may increase next year. Sales may improve next year.,0
+val,v5_graph_00250,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Demand will definitely strengthen next year.,1
+val,v5_graph_00175,0,Production may increase next year. Revenue may increase next year. Sales may improve next year. Revenue will definitely increase next year.,1
+val,v5_graph_00080,0,Demand may strengthen next year. Production may increase next year. Sales may improve next year. Demand will definitely strengthen next year.,1
+val,v5_graph_00372,0,Demand may strengthen next year. Sales may improve next year.,0
+val,v5_graph_00488,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Revenue growth will exceed 40 percent.,1
+val,v5_graph_00260,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Revenue growth will exceed 40 percent. Sales will definitely improve next year.,2
+val,v5_graph_00039,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Revenue will definitely increase next year.,1
+val,v5_graph_00330,0,Demand may strengthen next year.,0
+val,v5_graph_00345,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year.,0
+val,v5_graph_00164,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Revenue growth will exceed 40 percent. Revenue will definitely increase next year. Sales will definitely improve next year.,4
+val,v5_graph_00027,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Demand will definitely strengthen next year. Production will definitely increase next year. Revenue will definitely increase next year.,4
+val,v5_graph_00339,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Production will definitely increase next year. Sales will definitely improve next year.,3
+test,v5_graph_00438,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Production will definitely increase next year.,1
+test,v5_graph_00363,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Production will definitely increase next year. Revenue will definitely increase next year. Sales will definitely improve next year.,5
+test,v5_graph_00193,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Production will definitely increase next year.,1
+test,v5_graph_00411,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Demand will definitely strengthen next year. Production will definitely increase next year. Revenue will definitely increase next year.,4
+test,v5_graph_00493,0,Sales may improve next year.,0
+test,v5_graph_00349,0,Sales may improve next year.,0
+test,v5_graph_00181,0,Revenue may increase next year. Marketing spending caused the sales increase.,1
+test,v5_graph_00400,0,Demand may strengthen next year.,0
+test,v5_graph_00214,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Revenue will definitely increase next year. Sales will definitely improve next year.,2
+test,v5_graph_00196,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year.,0
+test,v5_graph_00394,0,Demand may strengthen next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Revenue growth will exceed 40 percent. Production will definitely increase next year.,3
+test,v5_graph_00017,0,Revenue growth will exceed 40 percent. Revenue will definitely increase next year.,2
+test,v5_graph_00464,0,Production may increase next year. Sales may improve next year.,0
+test,v5_graph_00459,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Production will definitely increase next year. Sales will definitely improve next year.,2
+test,v5_graph_00119,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year.,0
+test,v5_graph_00085,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year.,0
+test,v5_graph_00307,0,Demand may strengthen next year. Sales may improve next year.,0
+test,v5_graph_00354,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales will definitely improve next year.,1
+test,v5_graph_00258,0,Production may increase next year. Sales may improve next year. Marketing spending caused the sales increase.,1
+test,v5_graph_00030,0,Demand may strengthen next year. Production may increase next year. Sales may improve next year. Sales will definitely improve next year.,1
+test,v5_graph_00153,0,Demand may strengthen next year. Production may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Production will definitely increase next year. Revenue will definitely increase next year.,3
+test,v5_graph_00049,0,Demand may strengthen next year. Production may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Revenue will definitely increase next year.,2
+test,v5_graph_00111,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Production will definitely increase next year.,2
+test,v5_graph_00278,0,Demand may strengthen next year. Sales may improve next year. Demand will definitely strengthen next year. Revenue growth will exceed 40 percent. Production will definitely increase next year. Revenue will definitely increase next year.,4
+test,v5_graph_00087,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Demand will definitely strengthen next year. Sales will definitely improve next year.,2
+test,v5_graph_00183,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Revenue will definitely increase next year.,1
+test,v5_graph_00174,0,Demand may strengthen next year. Production may increase next year. Sales may improve next year. Revenue will definitely increase next year. Sales will definitely improve next year.,2
+test,v5_graph_00079,0,Demand may strengthen next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Demand will definitely strengthen next year. Revenue will definitely increase next year.,3
+test,v5_graph_00404,0,Demand may strengthen next year. Revenue may increase next year. Sales may improve next year. Revenue growth will exceed 40 percent.,1
+test,v5_graph_00051,0,Demand may strengthen next year. Revenue may increase next year. Sales may improve next year. Demand will definitely strengthen next year. Revenue growth will exceed 40 percent. Sales will definitely improve next year.,3
+test,v5_graph_00047,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Sales will definitely improve next year.,1
+test,v5_graph_00472,0,Production may increase next year. Revenue may increase next year. Sales may improve next year. Demand will definitely strengthen next year. Revenue growth will exceed 40 percent. Production will definitely increase next year.,3
+test,v5_graph_00347,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase.,1
+test,v5_graph_00034,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Marketing spending caused the sales increase. Demand will definitely strengthen next year. Production will definitely increase next year. Revenue will definitely increase next year.,4
+test,v5_graph_00042,0,Sales may improve next year. Revenue growth will exceed 40 percent.,1
+test,v5_graph_00499,0,Demand may strengthen next year. Sales may improve next year. Marketing spending caused the sales increase. Demand will definitely strengthen next year.,2
+test,v5_graph_00271,0,Demand may strengthen next year. Revenue may increase next year. Sales may improve next year. Production will definitely increase next year.,1
+test,v5_graph_00126,0,Production may increase next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Sales will definitely improve next year.,2
+test,v5_graph_00419,0,Production may increase next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Production will definitely increase next year.,2
+test,v5_graph_00190,0,Demand may strengthen next year. Production may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Sales will definitely improve next year.,2
+test,v5_graph_00305,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Production will definitely increase next year.,1
+test,v5_graph_00203,0,Demand may strengthen next year. Revenue may increase next year. Sales may improve next year. Production will definitely increase next year. Revenue will definitely increase next year.,3
+test,v5_graph_00050,0,Demand may strengthen next year. Production may increase next year. Sales may improve next year. Demand will definitely strengthen next year. Production will definitely increase next year. Sales will definitely improve next year.,3
+test,v5_graph_00143,0,Production may increase next year. Revenue may increase next year. Production will definitely increase next year.,1
+test,v5_graph_00449,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Revenue growth will exceed 40 percent. Production will definitely increase next year. Sales will definitely improve next year.,3
+test,v5_graph_00025,0,Revenue may increase next year. Sales may improve next year. Revenue growth will exceed 40 percent. Production will definitely increase next year.,2
+test,v5_graph_00123,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Demand will definitely strengthen next year. Revenue growth will exceed 40 percent. Production will definitely increase next year. Revenue will definitely increase next year.,4
+test,v5_graph_00413,0,Demand may strengthen next year. Revenue may increase next year. Sales may improve next year. Production will definitely increase next year. Revenue will definitely increase next year.,2
+test,v5_graph_00194,0,Production may increase next year. Sales may improve next year. Production will definitely increase next year.,1
+test,v5_graph_00067,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year.,0
+test,v5_graph_00132,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Demand will definitely strengthen next year. Revenue growth will exceed 40 percent. Revenue will definitely increase next year.,4
+test,v5_graph_00139,0,Demand may strengthen next year. Sales may improve next year.,0
+test,v5_graph_00162,0,Production may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Revenue growth will exceed 40 percent.,2
+test,v5_graph_00484,0,Demand may strengthen next year. Production may increase next year. Demand will definitely strengthen next year.,1
+test,v5_graph_00318,0,Production may increase next year. Revenue may increase next year. Sales may improve next year.,0
+test,v5_graph_00134,0,Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Production will definitely increase next year. Revenue will definitely increase next year. Sales will definitely improve next year.,4
+test,v5_graph_00061,0,Revenue may increase next year. Sales may improve next year.,0
+test,v5_graph_00299,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Sales will definitely improve next year.,1
+test,v5_graph_00199,0,Demand may strengthen next year. Sales may improve next year.,0
+test,v5_graph_00480,0,Demand may strengthen next year. Revenue may increase next year. Sales may improve next year.,0
+test,v5_graph_00365,0,Demand may strengthen next year. Revenue may increase next year. Sales may improve next year. Demand will definitely strengthen next year. Revenue growth will exceed 40 percent.,2
+test,v5_graph_00040,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Production will definitely increase next year.,2
+test,v5_graph_00187,0,Demand may strengthen next year. Sales may improve next year. Marketing spending caused the sales increase. Revenue growth will exceed 40 percent.,2
+test,v5_graph_00236,0,Demand may strengthen next year. Sales may improve next year.,0
+test,v5_graph_00184,0,Production may increase next year. Revenue growth will exceed 40 percent.,1
+test,v5_graph_00283,0,Production may increase next year. Revenue may increase next year.,0
+test,v5_graph_00433,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Production will definitely increase next year.,1
+test,v5_graph_00381,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Production will definitely increase next year.,2
+test,v5_graph_00005,0,Demand may strengthen next year. Revenue may increase next year. Sales may improve next year. Revenue growth will exceed 40 percent. Production will definitely increase next year.,2
+test,v5_graph_00093,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Production will definitely increase next year.,1
+test,v5_graph_00308,0,Revenue may increase next year. Sales will definitely improve next year.,1
+test,v5_graph_00223,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Marketing spending caused the sales increase. Demand will definitely strengthen next year.,2
+test,v5_graph_00264,0,Demand may strengthen next year. Production may increase next year. Revenue may increase next year. Sales may improve next year. Revenue growth will exceed 40 percent.,1
+test,v5_graph_00451,0,Demand may strengthen next year. Production may increase next year. Sales may improve next year. Production will definitely increase next year. Revenue will definitely increase next year.,3
+test,v5_graph_00012,0,Production may increase next year. Revenue may increase next year. Sales may improve next year.,0

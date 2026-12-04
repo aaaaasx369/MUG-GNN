@@ -1,0 +1,12 @@
+{
+  "case_id": "P001_RAHIM_REDCAR",
+  "cutoff": "2019-07-18T19:43:19Z",
+  "source_queries": 3,
+  "historical_claim_mentions": 4,
+  "api_errors": 0,
+  "verified_claim_support_edges": 0,
+  "verified_claim_transmission_edges": 0,
+  "verified_propagation_origin_gold": 0,
+  "discovery_is_exhaustive": false,
+  "note": "Historical mention candidates are not evidence of transmission. Current URL-index absence cannot prove historical absence."
+}

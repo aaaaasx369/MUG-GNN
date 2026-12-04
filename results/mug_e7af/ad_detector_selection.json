@@ -1,0 +1,5 @@
+{
+  "chosen": "nli_scoped",
+  "threshold": 0.9000000000000001,
+  "nli": true
+}

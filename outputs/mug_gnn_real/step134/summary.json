@@ -1,0 +1,42 @@
+{
+  "P002_GERMANWINGS": {
+    "real_nodes": 21,
+    "real_reply_edges": 20,
+    "text_relation_counts": {
+      "PARTIAL_WORDING_OVERLAP": 2,
+      "NO_SUBSTANTIAL_TEXT_REUSE": 16,
+      "ATTRIBUTED_TEXT_REUSE": 1,
+      "SUBSTANTIAL_TEXT_REUSE": 1
+    },
+    "substantial_text_reuse_edges": 2,
+    "attributed_text_reuse_edges": 1,
+    "stance_candidate_counts": {
+      "ASSERTION_OR_QUESTION_AMBIGUOUS": 3,
+      "OTHER_OR_UNCLEAR": 15,
+      "CHALLENGES_CONVERSION_CANDIDATE": 2,
+      "ASSERTS_OR_QUOTES_CONVERSION": 1
+    },
+    "claim_dependency_gold": 0,
+    "first_unsupported_origin_gold": 0,
+    "causal_transmission_gold": 0
+  },
+  "P003_BANKSY": {
+    "real_nodes": 22,
+    "real_reply_edges": 21,
+    "text_relation_counts": {
+      "NO_SUBSTANTIAL_TEXT_REUSE": 18,
+      "PARTIAL_WORDING_OVERLAP": 1,
+      "ATTRIBUTED_TEXT_REUSE": 2
+    },
+    "substantial_text_reuse_edges": 2,
+    "attributed_text_reuse_edges": 2,
+    "stance_candidate_counts": {
+      "CORRECTS_BANKSY_ATTRIBUTION": 5,
+      "OTHER_OR_UNCLEAR": 16,
+      "QUOTED_CORRECTION_QUESTIONED": 1
+    },
+    "claim_dependency_gold": 0,
+    "first_unsupported_origin_gold": 0,
+    "causal_transmission_gold": 0
+  }
+}

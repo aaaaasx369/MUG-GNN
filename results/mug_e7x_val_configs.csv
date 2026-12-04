@@ -1,0 +1,6 @@
+seed,fact_threshold,origin_threshold,origin_cap,hard_edge_threshold,selective_edge_threshold,selective_origin_gate,selective_max_edges
+11,0.5,0.5,1,0.6,0.5,0.2,1
+22,0.5,0.35,1,0.6,0.5,0.2,1
+33,0.5,0.5,1,0.6,0.5,0.8,1
+44,0.5,0.55,1,0.5499999999999999,0.5,0.2,1
+55,0.5,0.5,1,0.6,0.5,0.2,1

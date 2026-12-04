@@ -1,0 +1,32 @@
+{
+  "original_files_modified": false,
+  "model_retraining": false,
+  "statistical_reproduction_passed": true,
+  "results": [
+    {
+      "file": "final_model_summary.csv",
+      "status": "EXACT_MATCH",
+      "rows": 48
+    },
+    {
+      "file": "paired_statistical_results.csv",
+      "status": "EXACT_MATCH",
+      "rows": 28
+    },
+    {
+      "file": "event_level_results.csv",
+      "status": "EXACT_MATCH",
+      "rows": 336
+    },
+    {
+      "file": "counterfactual_summary.csv",
+      "status": "EXACT_MATCH",
+      "rows": 18
+    },
+    {
+      "file": "generalization_gap.csv",
+      "status": "EXACT_MATCH",
+      "rows": 8
+    }
+  ]
+}

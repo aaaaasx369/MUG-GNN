@@ -1,0 +1,15 @@
+{
+  "real_independent_provenance": false,
+  "verified_real_origin_gold": 0,
+  "simulated_audit_accuracy": 0.85,
+  "audit_availability": 0.8,
+  "common_mode_attack_rate_given_full_spoof": 0.5,
+  "real_text_semantics_used": false,
+  "no_test_label_or_attack_flag_in_policy": true,
+  "policy_hyperparameters_selected_on_validation_only": true,
+  "risk_aware_policy_tuned_on_independent_audit_scenario": true,
+  "common_mode_scenario_is_out_of_distribution": true,
+  "two_audit_sources_are_assumed_independent_except_common_mode": true,
+  "abstentions_not_counted_as_correct": true,
+  "note": "The audit simulator consults synthetic gold only to generate observations. Policy inference never receives gold. This is an information-value simulation, not real provenance verification."
+}

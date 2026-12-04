@@ -1,0 +1,14 @@
+{
+  "real_gold_cases": 0,
+  "trained_gnn": false,
+  "architecture": "Learned linear rankers and logistic mixture gate",
+  "synthetic_graphs": true,
+  "synthetic_evidence": true,
+  "real_text_case_anchors": 10,
+  "train_corruption": "CORRUPT_A",
+  "heldout_corruption": "CORRUPT_B_UNSEEN",
+  "heldout_evidence": "FULL_CORRUPT_UNSEEN",
+  "case_disjoint": true,
+  "condition_labels_used_as_features": false,
+  "gold_used_as_test_features": false
+}

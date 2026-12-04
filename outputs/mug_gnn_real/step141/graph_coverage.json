@@ -1,0 +1,22 @@
+{
+  "claim_labels": {
+    "misinformation": 12252,
+    "factual": 672
+  },
+  "claims_with_reviewer_links": 12924,
+  "linked_claims": 13196,
+  "linked_tweets": 26190,
+  "reply_edges": 414834,
+  "replies_attached_to_claim_tweets": 625815,
+  "claims_with_reply_edges": 10857,
+  "misinformation_claims_with_reply_edges": 10070,
+  "claims_with_at_least_5_reply_edges": 7371,
+  "claims_with_at_least_20_reply_edges": 4179,
+  "tweet_node_id_count": 0,
+  "reply_node_id_count": 0,
+  "tweet_claim_src_ids_present_in_tweet_table": 0,
+  "reply_relation_src_ids_present_in_reply_table": 0,
+  "reply_relation_tgt_ids_present_in_tweet_table": 0,
+  "multi_hop_reply_propagation_verified": false,
+  "first_unsupported_origin_gold": 0
+}
