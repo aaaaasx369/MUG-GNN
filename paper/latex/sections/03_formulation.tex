@@ -1,0 +1,34 @@
+\section{Problem formulation}\label{sec:form}
+\subsection{Observed and latent dependency structures}
+Let $G^*=(\V,\E^*)$ be a hypothetical historical genealogy and $G_o=(\V,\E_o)$ the observed structure. Node $v$ has text $s_v$ and an observed timestamp $t_v$ when available. Candidate dependency edges must respect admissible temporal order, but temporal order alone does not establish provenance. In early controlled experiments $G^*$ is generated and available for evaluation, whereas its observed counterpart can contain missing or corrupted edges. In the later controlled benchmark, the reply structure is given and evidence references are injected explicitly. Write
+\begin{equation}G=(\V,\E_r\cup\E_e),\qquad \E_r\cap\E_e=\varnothing,\end{equation}
+where $\E_r$ is the directed reply structure and $\E_e$ the added evidence references. Reference edges are time-admissible; the constructed graph is acyclic. The root is excluded from the candidate set $C=\V\setminus\{v_0\}$.
+
+Let $A_G(v)$ denote strict ancestors in the combined graph and $A_r(v)$ strict reply ancestors. The benchmark specifies an evidence role and a claim role, a semantic value $z_v$, and a rule requiring $k\in\{1,2\}$ distinct matching evidence nodes. Define
+\begin{align}
+M_G(v)&=\{u\in A_G(v):\operatorname{role}(u)=\mathrm{Evidence},\ z_u=z_v\},\\
+S_G(v)&=\ind\{|M_G(v)|\ge k\},\\
+U_G&=\{v\in C:\operatorname{role}(v)=\mathrm{Claim},\ S_G(v)=0\}.
+\end{align}
+These roles and values are generator-side quantities in the natural-language experiment and are not fed as structured features to those learned models. Counting distinct evidence nodes avoids counting one piece of evidence multiple times through different paths. The ANY rule uses $k=1$ and ALL\_TWO uses $k=2$. The latter is a controlled multiplicity rule, not arbitrary multi-premise textual entailment.
+
+In the full-graph and natural-language benchmarks, the generated claims concern a common revised value within a case. Define the independent origin set and propagation set by
+\begin{equation}
+\Oset_G=\{v\in U_G:A_r(v)\cap U_G=\varnothing\},\qquad \Pset_G=U_G\setminus\Oset_G.
+\end{equation}
+In the joint accuracy--efficiency experiment, several values can occur in the same graph, so the ancestor condition additionally requires $z_u=z_v$. This is an important task difference. Evidence ancestry determines support; reply ancestry determines whether unsupported content is an introduction or repetition. The first-origin target is
+\begin{equation}o_G=\begin{cases}\arg\min_{v\in\Oset_G}(t_v,\mathrm{id}_v),&\Oset_G\ne\varnothing,\\\bot,&\text{otherwise}.\end{cases}\end{equation}
+The identifier is a deterministic tie-breaker, not evidence of true chronological priority. The formulation is retrospective within the observed case. It neither asserts a global historical first author nor imputes missing historical sources.
+
+\subsection{Structural intervention and identifiability}
+Consider a paired instance $(G_a,X),(G_b,X)$ with identical observable text features $X$, timestamps and candidate set, but different admissible evidence connections and $\Oset_{G_a}\ne\Oset_{G_b}$. For a deterministic graph-blind predictor $f(X)$,
+\begin{equation}\ind\{f(X)=\Oset_{G_a}\}+\ind\{f(X)=\Oset_{G_b}\}\le 1.\label{eq:bound}\end{equation}
+This follows because the two gold sets differ. Consequently a graph-blind predictor cannot match both sets on such a pair. The bound is a property of the controlled intervention, not an estimate of the fraction of real-world cases requiring graph information. A path model receiving the complete graph can overcome the same information restriction; the bound does not identify a unique neural architecture.
+
+\begin{figure}[htbp]\centering
+\begin{tikzpicture}[n/.style={draw,rounded corners,minimum width=22mm,minimum height=8mm,font=\small},r/.style={-{Latex},gray,thick},e/.style={-{Latex},blue!65!black,dashed,thick}]
+\node[n] (r1) at (0,0) {Root};\node[n,fill=green!8] (a) at (-1.6,-1.2) {Evidence 200};\node[n] (b) at (1.6,-1.2) {Context};\node[n,fill=red!8] (c) at (1.6,-2.5) {Claim 200};\draw[r](r1)--(a);\draw[r](r1)--(b);\draw[r](b)--(c);\node[font=\small] at (0,-3.2) {A: unsupported};
+\begin{scope}[xshift=7cm]\node[n] (r2) at (0,0) {Root};\node[n,fill=green!8] (d) at (-1.6,-1.2) {Evidence 200};\node[n] (e1) at (1.6,-1.2) {Context};\node[n,fill=green!8] (f) at (1.6,-2.5) {Claim 200};\draw[r](r2)--(d);\draw[r](r2)--(e1);\draw[r](e1)--(f);\draw[e](d)--(f);\node[font=\small] at (0,-3.2) {B: supported};\end{scope}
+\end{tikzpicture}
+\caption{Illustrative counterfactual pair under the ANY rule. Identical text and reply edges; the added reference makes matching evidence reachable. This is a schematic, not an actual source thread.}\label{fig:pair}
+\end{figure}

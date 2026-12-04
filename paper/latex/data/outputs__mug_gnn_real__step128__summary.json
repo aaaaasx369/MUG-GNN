@@ -1,0 +1,24 @@
+{
+  "case_id": "544309275141885952",
+  "claim_id": "SYDNEY_HOSTAGE_COUNT_APPROX_50",
+  "real_nodes": 33,
+  "real_reply_edges": 32,
+  "original_tweet_json_recovered": 33,
+  "original_tweet_errors": 0,
+  "url_entity_records": 2,
+  "archive_urls_checked": 1,
+  "role_candidate_counts": {
+    "ROOT_REPORTED_ESTIMATE": 1,
+    "REJECTS_OR_CHALLENGES_50": 3,
+    "OTHER_OR_UNRELATED": 25,
+    "AMBIGUOUS_QUESTION_OR_SARCASM": 1,
+    "RELATED_WITHOUT_50": 1,
+    "EXPLICIT_QUOTATION_CANDIDATE": 2
+  },
+  "explicit_quote_candidates": 2,
+  "challenge_candidates": 3,
+  "verified_historical_source_support": 0,
+  "verified_claim_transmission_edges": 0,
+  "verified_first_unsupported_origin_gold": 0,
+  "important_limitation": "A quote can establish textual reuse but not first global origin. A later archived capture is not evidence of earlier source content. Historical unsupported status requires independent adjudication."
+}

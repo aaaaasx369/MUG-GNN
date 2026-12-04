@@ -1,0 +1,14 @@
+{
+  "inventory_threads": 330,
+  "structure_files_read": 330,
+  "eligible_threads": 95,
+  "selected_threads": 30,
+  "real_nodes": 1245,
+  "real_reply_edges": 1209,
+  "texts_recovered": 1245,
+  "node_stance_annotations": 30,
+  "thread_annotation_files": 30,
+  "download_errors": 0,
+  "verified_origin_gold": 0,
+  "verified_claim_transmission_edges": 0
+}

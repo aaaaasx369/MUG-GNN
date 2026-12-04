@@ -1,0 +1,39 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=27mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,booktabs,longtable,tabularx,array,graphicx,xcolor,caption,subcaption,tikz,enumitem,natbib}
+\usetikzlibrary{positioning,arrows.meta,fit}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+\setlength{\parindent}{1.2em}
+\setlength{\parskip}{3pt}
+\newcommand{\method}{\textsc{MUG-GNN}}
+\newcommand{\E}{\mathcal E}
+\newcommand{\V}{\mathcal V}
+\newcommand{\Oset}{\mathcal O}
+\newcommand{\Pset}{\mathcal P}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\pp}{\,\mathrm{pp}}
+\newcommand{\code}[1]{\texttt{\detokenize{#1}}}
+\newcommand{\fig}[3]{\begin{figure}[htbp]\centering\includegraphics[width=#1\linewidth]{figures/#2.pdf}\caption{#3}\label{fig:#2}\end{figure}}
+\title{\textbf{MUG-GNN: Graph-Based Localization of First Unsupported Semantic Mutations in Multi-Source Evidence Networks}}
+\author{Yun Jung Lin}
+\date{}
+\begin{document}
+\maketitle
+\input{sections/00_abstract}
+\input{sections/01_introduction}
+\input{sections/02_related_work}
+\input{sections/03_formulation}
+\input{sections/04_early}
+\input{sections/05_empirical}
+\input{sections/06_benchmark}
+\input{sections/07_methods}
+\input{sections/08_results}
+\input{sections/09_statistics}
+\input{sections/10_efficiency}
+\input{sections/11_discussion}
+\input{sections/12_conclusion}
+\clearpage
+\bibliographystyle{plainnat}
+\bibliography{references}
+\end{document}

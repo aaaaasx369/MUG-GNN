@@ -1,0 +1,34 @@
+{
+  "source_step150_cases": 704,
+  "source_families": 176,
+  "source_threads": 30,
+  "events": 7,
+  "generated_cases": 3992,
+  "conditions": {
+    "LOCAL": 1408,
+    "CROSS_ONE": 1408,
+    "CROSS_OTHER": 1176
+  },
+  "rules": {
+    "ANY": 1996,
+    "ALL_TWO": 1996
+  },
+  "origin_counts": {
+    "0": 822,
+    "2": 2172,
+    "1": 998
+  },
+  "gold_changing_counterfactual_pairs": 646,
+  "cases_with_propagation": 2153,
+  "reply_topology_preserved": true,
+  "reference_edges_controlled": true,
+  "natural_language_templates_controlled": true,
+  "natural_real_world_origin_gold": false,
+  "mutation_types": [
+    "NUMERIC",
+    "TEMPORAL",
+    "LOCATION",
+    "ENTITY",
+    "STATUS"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "selected_threads": 5,
+  "review_rows": 202,
+  "dependency_edges_to_review": 197,
+  "claim_statement_verified": 0,
+  "unsupported_origin_gold": 0,
+  "automatic_truth_labels": 0,
+  "reviewer_statuses": [
+    "CHALLENGES_CLAIM",
+    "INTRODUCES_UNSUPPORTED",
+    "NOT_CLAIM",
+    "REPEATS_UNSUPPORTED",
+    "SUPPORTED_CLAIM",
+    "UNKNOWN"
+  ],
+  "dependency_relations": [
+    "CHALLENGES_PARENT",
+    "EXPLICITLY_QUOTES_PARENT",
+    "RELATED_BUT_NOT_TRANSMISSION",
+    "REPEATS_PARENT_CLAIM",
+    "UNKNOWN",
+    "UNRELATED"
+  ]
+}

@@ -1,0 +1,182 @@
+\begin{thebibliography}{23}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Alon and Yahav(2021)]{alon2021}
+Uri Alon and Eran Yahav.
+\newblock On the bottleneck of graph neural networks and its practical
+  implications.
+\newblock ICLR, 2021.
+\newblock URL \url{https://arxiv.org/abs/2006.05205}.
+
+\bibitem[Cho et~al.(2014)Cho, van Merrienboer, Gulcehre, Bahdanau, Bougares,
+  Schwenk, and Bengio]{cho2014}
+Kyunghyun Cho, Bart van Merrienboer, Caglar Gulcehre, Dzmitry Bahdanau, Fethi
+  Bougares, Holger Schwenk, and Yoshua Bengio.
+\newblock Learning phrase representations using rnn encoder-decoder for
+  statistical machine translation.
+\newblock EMNLP, 2014.
+\newblock URL \url{https://aclanthology.org/D14-1179/}.
+
+\bibitem[Gilmer et~al.(2017)Gilmer, Schoenholz, Riley, Vinyals, and
+  Dahl]{gilmer2017}
+Justin Gilmer, Samuel~S. Schoenholz, Patrick~F. Riley, Oriol Vinyals, and
+  George~E. Dahl.
+\newblock Neural message passing for quantum chemistry.
+\newblock ICML, 2017.
+\newblock URL \url{https://proceedings.mlr.press/v70/gilmer17a.html}.
+
+\bibitem[Gorrell et~al.(2019)Gorrell, Kochkina, Liakata, Aker, Zubiaga,
+  Bontcheva, and Derczynski]{gorrell2019}
+Genevieve Gorrell, Elena Kochkina, Maria Liakata, Ahmet Aker, Arkaitz Zubiaga,
+  Kalina Bontcheva, and Leon Derczynski.
+\newblock {SemEval}-2019 task 7: {RumourEval}, determining rumour veracity and
+  support for rumours.
+\newblock Proceedings of the 13th International Workshop on Semantic
+  Evaluation, pp. 845--854, 2019.
+\newblock URL \url{https://aclanthology.org/S19-2147/}.
+
+\bibitem[Guo et~al.(2021)Guo, Chen, Li, Zhao, and Yan]{guo2021}
+Mingfei Guo, Xiuying Chen, Juntao Li, Dongyan Zhao, and Rui Yan.
+\newblock How does truth evolve into fake news? an empirical study of fake news
+  evolution.
+\newblock arXiv:2103.05944, 2021.
+\newblock URL \url{https://arxiv.org/abs/2103.05944}.
+
+\bibitem[Hamilton et~al.(2017)Hamilton, Ying, and Leskovec]{hamilton2017}
+William~L. Hamilton, Rex Ying, and Jure Leskovec.
+\newblock Inductive representation learning on large graphs.
+\newblock NeurIPS, 2017.
+\newblock URL \url{https://arxiv.org/abs/1706.02216}.
+
+\bibitem[Magomere et~al.(2025)Magomere, La~Malfa, Tonneau, Kazemi, and
+  Hale]{magomere2025}
+Jabez Magomere, Emanuele La~Malfa, Manuel Tonneau, Ashkan Kazemi, and Scott~A.
+  Hale.
+\newblock When claims evolve: Evaluating and enhancing the robustness of
+  embedding models against misinformation edits.
+\newblock Findings of ACL, pp. 22374--22404, 2025.
+\newblock URL \url{https://aclanthology.org/2025.findings-acl.1150/}.
+
+\bibitem[Marmerola et~al.(2016)Marmerola, Oikawa, Dias, Goldenstein, and
+  Rocha]{marmerola2016}
+Guilherme~D. Marmerola, Marina~A. Oikawa, Zanoni Dias, Siome Goldenstein, and
+  Anderson Rocha.
+\newblock On the reconstruction of text phylogeny trees: Evaluation and
+  analysis of textual relationships.
+\newblock PLOS ONE, 2016.
+\newblock URL \url{https://doi.org/10.1371/journal.pone.0167822}.
+
+\bibitem[Nielsen and McConville(2022)]{mumin2022}
+Dan~Saattrup Nielsen and Ryan McConville.
+\newblock {MuMiN}: A large-scale multilingual multimodal fact-checked
+  misinformation social network dataset.
+\newblock SIGIR, 2022.
+\newblock URL \url{https://arxiv.org/abs/2202.11684}.
+
+\bibitem[{PHEME Project}(2016)]{pheme2016}
+{PHEME Project}.
+\newblock {PHEME} rumour dataset: Support, certainty and evidentiality, 2016.
+\newblock URL
+  \url{https://www.pheme.eu/2016/06/13/pheme-rumour-dataset-support-certainty-and-evidentiality/}.
+
+\bibitem[Reimers and Gurevych(2019)]{reimers2019}
+Nils Reimers and Iryna Gurevych.
+\newblock Sentence-{BERT}: Sentence embeddings using siamese {BERT}-networks.
+\newblock EMNLP-IJCNLP, 2019.
+\newblock URL \url{https://aclanthology.org/D19-1410/}.
+
+\bibitem[Schlichtkrull et~al.(2018)Schlichtkrull, Kipf, Bloem, van~den Berg,
+  Titov, and Welling]{schlichtkrull2018}
+Michael Schlichtkrull, Thomas~N. Kipf, Peter Bloem, Rianne van~den Berg, Ivan
+  Titov, and Max Welling.
+\newblock Modeling relational data with graph convolutional networks.
+\newblock ESWC, 2018.
+\newblock URL \url{https://arxiv.org/abs/1703.06103}.
+
+\bibitem[Schlichtkrull et~al.(2023)Schlichtkrull, Guo, and
+  Vlachos]{schlichtkrull2023}
+Michael Schlichtkrull, Zhijiang Guo, and Andreas Vlachos.
+\newblock {AVeriTeC}: A dataset for real-world claim verification with evidence
+  from the web.
+\newblock NeurIPS, 2023.
+\newblock URL
+  \url{https://papers.neurips.cc/paper_files/paper/2023/hash/cd86a30526cd1aff61d6f89f107634e4-Abstract-Datasets_and_Benchmarks.html}.
+
+\bibitem[Schuster et~al.(2021)Schuster, Fisch, and Barzilay]{schuster2021}
+Tal Schuster, Adam Fisch, and Regina Barzilay.
+\newblock Get your vitamin c! robust fact verification with contrastive
+  evidence.
+\newblock In \emph{Proceedings of NAACL-HLT}, 2021.
+\newblock \doi{10.18653/v1/2021.naacl-main.52}.
+\newblock URL \url{https://aclanthology.org/2021.naacl-main.52/}.
+
+\bibitem[{Sentence Transformers}(n.d.)]{minilmcard}
+{Sentence Transformers}.
+\newblock {all-MiniLM-L6-v2} model card, n.d.
+\newblock URL
+  \url{https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2}.
+\newblock Accessed December 2026.
+
+\bibitem[Thorne et~al.(2018)Thorne, Vlachos, Christodoulopoulos, and
+  Mittal]{thorne2018}
+James Thorne, Andreas Vlachos, Christos Christodoulopoulos, and Arpit Mittal.
+\newblock {FEVER}: a large-scale dataset for fact extraction and verification.
+\newblock NAACL, 2018.
+\newblock URL \url{https://aclanthology.org/N18-1074/}.
+
+\bibitem[Vaswani et~al.(2017)Vaswani, Shazeer, Parmar, Uszkoreit, Jones, Gomez,
+  Kaiser, and Polosukhin]{vaswani2017}
+Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones,
+  Aidan~N. Gomez, Lukasz Kaiser, and Illia Polosukhin.
+\newblock Attention is all you need.
+\newblock NeurIPS, 2017.
+\newblock URL \url{https://arxiv.org/abs/1706.03762}.
+
+\bibitem[Wang et~al.(2020)Wang, Wei, Dong, Bao, Yang, and Zhou]{wang2020}
+Wenhui Wang, Furu Wei, Li~Dong, Hangbo Bao, Nan Yang, and Ming Zhou.
+\newblock {MiniLM}: Deep self-attention distillation for task-agnostic
+  compression of pre-trained transformers.
+\newblock NeurIPS, 2020.
+\newblock URL \url{https://arxiv.org/abs/2002.10957}.
+
+\bibitem[Wei et~al.(2026)Wei, Wang, Liao, Dong, Liu, Jia, Yu, and Zhu]{wei2026}
+Jingxuan Wei, Xingyue Wang, Yanghaoyu Liao, Jie Dong, Yuchen Liu, Caijun Jia,
+  Bihui Yu, and Junnan Zhu.
+\newblock {GenProve}: Learning to generate text with fine-grained provenance.
+\newblock Proceedings of ACL, pp. 5027--5048, 2026.
+\newblock URL \url{https://aclanthology.org/2026.acl-long.228/}.
+
+\bibitem[Zhang et~al.(2020)Zhang, Ives, and Roth]{zhang2020}
+Yi~Zhang, Zachary Ives, and Dan Roth.
+\newblock Who said it, and why? provenance for natural language claims.
+\newblock Proceedings of ACL, pp. 4416--4426, 2020.
+\newblock URL \url{https://aclanthology.org/2020.acl-main.406/}.
+
+\bibitem[Zhang et~al.(2021)Zhang, Ives, and Roth]{zhang2021}
+Yi~Zhang, Zachary Ives, and Dan Roth.
+\newblock What is your article based on? inferring fine-grained provenance.
+\newblock Proceedings of ACL-IJCNLP, pp. 5894--5903, 2021.
+\newblock URL \url{https://aclanthology.org/2021.acl-long.458/}.
+
+\bibitem[Zhu et~al.(2025)Zhu, Xiao, Wang, Zhai, Zhou, and Zong]{zhu2025}
+Junnan Zhu, Min Xiao, Yining Wang, Feifei Zhai, Yu~Zhou, and Chengqing Zong.
+\newblock {TROVE}: A challenge for fine-grained text provenance via source
+  sentence tracing and relationship classification.
+\newblock Proceedings of ACL, pp. 11755--11771, 2025.
+\newblock URL \url{https://aclanthology.org/2025.acl-long.577/}.
+
+\bibitem[Zubiaga et~al.(2016)Zubiaga, Liakata, Procter, Wong Sak~Hoi, and
+  Tolmie]{zubiaga2016}
+Arkaitz Zubiaga, Maria Liakata, Rob Procter, Geraldine Wong Sak~Hoi, and Peter
+  Tolmie.
+\newblock Analysing how people orient to and spread rumours in social media by
+  looking at conversational threads.
+\newblock \emph{PLOS ONE}, 11\penalty0 (3):\penalty0 e0150989, 2016.
+\newblock \doi{10.1371/journal.pone.0150989}.
+\newblock URL \url{https://doi.org/10.1371/journal.pone.0150989}.
+
+\end{thebibliography}

@@ -1,0 +1,135 @@
+{
+  "source_pool_threads": 184,
+  "usable_source_threads": 30,
+  "pairs": 266,
+  "cases": 532,
+  "events": 7,
+  "pairs_by_protocol": {
+    "EVIDENCE_SWAP": 176,
+    "TOPOLOGY_SWAP": 90
+  },
+  "pairs_by_hop": {
+    "2": 138,
+    "3": 82,
+    "4": 46
+  },
+  "pairs_by_event": {
+    "ferguson": 107,
+    "ebola-essien": 4,
+    "ottawashooting": 47,
+    "prince-toronto": 5,
+    "sydneysiege": 56,
+    "charliehebdo": 34,
+    "germanwings-crash": 13
+  },
+  "gold_flip_errors": 0,
+  "graph_validation_errors": 0,
+  "candidate_integrity_errors": 0,
+  "original_text_preserved_for_audit": true,
+  "input_scope": "STRUCTURED_CONTROLLED_ROLE_FEATURES",
+  "natural_unsupported_origin_labels": false,
+  "official_test_excluded": true,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "folds": 7,
+  "models": [
+    "NodeOnly",
+    "ParentOnly",
+    "GlobalBag",
+    "EdgeGNN_1",
+    "EdgeGNN_2",
+    "EdgeGNN_4"
+  ],
+  "training_epochs_fixed": 60,
+  "event_held_out": true,
+  "test_used_for_parameter_selection": false,
+  "source_thread_overlap": 0,
+  "counterfactual_pair_overlap": 0,
+  "original_stance_as_feature": false,
+  "gold_as_feature": false,
+  "event_id_as_feature": false,
+  "node_ids_as_feature": false,
+  "timestamps_as_gnn_feature": false,
+  "natural_language_extraction_tested": false,
+  "candidate_scope": "TWO_CONTROLLED_CLAIM_NODES",
+  "all_node_search_tested": false,
+  "no_event_cases_tested": false,
+  "single_unsupported_origin_per_case": true,
+  "graph_intervention_scope": "CONTROLLED",
+  "prediction_rows": 14904,
+  "fold_details": [
+    {
+      "fold": 0,
+      "test_event": "charliehebdo",
+      "train_cases": 464,
+      "test_cases": 68,
+      "train_threads": 26,
+      "test_threads": 4,
+      "pair_overlap": 0,
+      "thread_overlap": 0
+    },
+    {
+      "fold": 1,
+      "test_event": "ebola-essien",
+      "train_cases": 524,
+      "test_cases": 8,
+      "train_threads": 29,
+      "test_threads": 1,
+      "pair_overlap": 0,
+      "thread_overlap": 0
+    },
+    {
+      "fold": 2,
+      "test_event": "ferguson",
+      "train_cases": 318,
+      "test_cases": 214,
+      "train_threads": 19,
+      "test_threads": 11,
+      "pair_overlap": 0,
+      "thread_overlap": 0
+    },
+    {
+      "fold": 3,
+      "test_event": "germanwings-crash",
+      "train_cases": 506,
+      "test_cases": 26,
+      "train_threads": 29,
+      "test_threads": 1,
+      "pair_overlap": 0,
+      "thread_overlap": 0
+    },
+    {
+      "fold": 4,
+      "test_event": "ottawashooting",
+      "train_cases": 438,
+      "test_cases": 94,
+      "train_threads": 23,
+      "test_threads": 7,
+      "pair_overlap": 0,
+      "thread_overlap": 0
+    },
+    {
+      "fold": 5,
+      "test_event": "prince-toronto",
+      "train_cases": 522,
+      "test_cases": 10,
+      "train_threads": 29,
+      "test_threads": 1,
+      "pair_overlap": 0,
+      "thread_overlap": 0
+    },
+    {
+      "fold": 6,
+      "test_event": "sydneysiege",
+      "train_cases": 420,
+      "test_cases": 112,
+      "train_threads": 25,
+      "test_threads": 5,
+      "pair_overlap": 0,
+      "thread_overlap": 0
+    }
+  ]
+}

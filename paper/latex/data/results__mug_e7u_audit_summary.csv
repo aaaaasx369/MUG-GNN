@@ -1,0 +1,4 @@
+split,graphs,multi_origin_graphs,fully_observed_reachable,fully_true_reachable,target_query_available,unassigned_gold_facts
+test,75,36,0.6933333333333334,1.0,1.0,0
+train,350,160,0.6628571428571428,1.0,1.0,0
+val,75,29,0.76,1.0,1.0,0

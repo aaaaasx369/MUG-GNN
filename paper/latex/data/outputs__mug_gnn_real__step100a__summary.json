@@ -1,0 +1,15 @@
+{
+  "experiment": "MUG-GNN Step 100A",
+  "verified_revision_chains": 47,
+  "revision_nodes": 235,
+  "verified_revision_edges": 188,
+  "structural_candidate_cases": 10,
+  "candidate_status_distribution": {
+    "NO_AUTOMATIC_CANDIDATE": 37,
+    "STRUCTURAL_CANDIDATE_UNVERIFIED": 10
+  },
+  "verified_gold_origin_cases": 0,
+  "frozen_inference_completed": false,
+  "model_checkpoints_found": 32,
+  "model_source_files_found": 139
+}

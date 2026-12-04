@@ -1,0 +1,10 @@
+\begin{table}[htbp]\centering\small
+\caption{Path-complexity stress test: mean total CPU latency (ms); 200 nodes.}\label{tab:complexity}
+\begin{tabular}{lrrrr}\toprule
+Fan-in & GNN & GRU & Shared GRU & Transformer\\\midrule
+1 & 2.606 & 3.953 & 1.507 & 14.375\\
+2 & 3.193 & 15.122 & 2.111 & 48.576\\
+3 & 4.237 & 39.567 & 3.661 & 126.013\\
+4 & 4.728 & 84.918 & 6.242 & 273.521\\
+6 & 4.830 & 256.605 & 11.614 & 926.961\\
+8 & 5.914 & 659.623 & 28.549 & 2319.078\\\bottomrule\end{tabular}\end{table}

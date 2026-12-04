@@ -1,0 +1,6 @@
+condition,cases,forced_exact,answer_coverage,answer_risk,set_coverage,set_gold_recall,mean_set_size,abstention,aurc
+all,315,0.9142857142857143,0.8285714285714286,0.0,0.0,,,0.17142857142857143,0.007845400342836185
+informative,90,1.0,0.8,0.0,0.0,,,0.2,0.0
+uninformative,45,1.0,1.0,0.0,0.0,,,0.0,0.0
+missing,90,0.9,0.8,0.0,0.0,,,0.2,0.011361194636287732
+corrupted,90,0.8,0.8,0.0,0.0,,,0.2,0.022591640576558915

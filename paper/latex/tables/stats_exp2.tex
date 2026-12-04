@@ -1,0 +1,17 @@
+\begin{table}[htbp]\centering\footnotesize
+\caption{EXP2 paired effects (percentage points) from the full-precision paired evaluation. First = FirstExact; Set = OriginSetExact; Cross = CROSS\_NEEDED; EvGRU and EvTrans are full-evidence path models. CI concerns the thread-balanced estimate, and $p$ is raw event sign-flip.}\label{tab:stats2}
+\begin{tabular}{lllrrlr}\toprule Subset & Contrast & Metric & Case & Thread & 95\% CI & $p$\\\midrule
+ALL & GNN4 / PathGRU & First & -1.02 & -2.06 & [-5.29, 1.55] & 0.515625 \\
+ALL & GNN4 / PathGRU & Set & -2.45 & -4.14 & [-7.16, -0.96] & 0.359375 \\
+ALL & GNN4 / EvGRU & First & -2.62 & -3.32 & [-6.76, 0.68] & 0.328125 \\
+ALL & GNN4 / EvGRU & Set & -3.30 & -4.80 & [-8.22, -1.09] & 0.328125 \\
+ALL & GNN4 / EvTrans & First & -5.74 & -6.53 & [-10.39, -2.19] & 0.25000 \\
+ALL & GNN4 / EvTrans & Set & -6.47 & -7.37 & [-10.83, -3.68] & 0.21875 \\
+Cross & GNN4 / PathGRU & First & -0.93 & -2.31 & [-7.54, 2.29] & 0.265625 \\
+Cross & GNN4 / PathGRU & Set & 1.60 & 1.25 & [-3.82, 5.72] & 0.546875 \\
+Cross & GNN4 / EvGRU & First & -11.87 & -13.65 & [-19.12, -8.27] & 0.046875 \\
+Cross & GNN4 / EvGRU & Set & -12.69 & -15.42 & [-21.44, -9.80] & 0.031250 \\
+Cross & GNN4 / EvTrans & First & -7.48 & -8.87 & [-14.22, -3.97] & 0.046875 \\
+Cross & GNN4 / EvTrans & Set & -7.28 & -7.95 & [-13.70, -2.51] & 0.046875 \\
+Cross & GNN6 / No ref. & First & -1.08 & 0.13 & [-3.58, 3.75] & 0.62500 \\
+Cross & GNN6 / No ref. & Set & 0.15 & 2.42 & [-2.81, 8.25] & 0.937500 \\\bottomrule\end{tabular}\end{table}

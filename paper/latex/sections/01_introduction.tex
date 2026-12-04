@@ -1,0 +1,32 @@
+\section{Introduction}\label{sec:intro}
+A statement may be reproduced, summarized, translated, or combined with evidence from several documents. During this process, a seemingly minor numerical substitution, modality change, or altered entity may introduce a proposition that the preceding evidence does not justify. A downstream repetition may inherit the same unsupported content without independently introducing it. Consequently, a verification system that labels every unsupported statement does not necessarily identify the location at which the unsupported information entered the observed network.
+
+Consider a hypothetical revenue forecast. An original document states that revenue may grow by 10\%. A second document restates the forecast, while a third changes it into a guarantee. A fourth repeats the guarantee. If no accessible evidence licenses the stronger assertion, the third document is the first unsupported transformation within this example; the fourth is propagation. Conversely, a separate earlier source may supply the missing evidence. The support status then depends on the evidence network, not merely the surface similarity of the statements. In particular, \emph{unsupported} is an evidence-relative property and does not imply that the proposition is factually false.
+
+Claim provenance research formalizes the dependencies of natural-language claims \citep{zhang2020,zhang2021}; fact verification distinguishes supported, contradicted and insufficiently evidenced statements \citep{thorne2018,schlichtkrull2023}. Text phylogeny and news evolution investigate transformations across related documents \citep{marmerola2016,guo2021}. These tasks motivate, but do not by themselves solve, the localization of the earliest unsupported introduction across a multi-generation evidence network. The distinguishing objective here is to identify independent unsupported origins, distinguish their descendants, and determine whether the graph carries information necessary for those decisions.
+
+\subsection{Research objective and scope}
+The original research proposal introduced \method{} (Mutation-aware Uncertain Genealogy Graph Neural Network), an architecture intended to integrate uncertain genealogy reconstruction, semantic support and source attribution. This paper retains that research program while distinguishing its early synthetic implementations from the later fixed-graph EdgeGNN experiments. It is an empirical study of graph-based attribution rather than a claim that a single jointly optimized architecture has been validated in every setting. The term provenance is used with an explicit distinction between observed structural links, hypothesized semantic dependencies, and controlled evidence references.
+
+Five research questions organize the investigation. RQ1 asks how incomplete provenance and semantic evidence can be represented and audited. RQ2 asks whether graph information improves origin localization compared with node, temporal and path-based alternatives. RQ3 asks whether predictions respond correctly to changes in cross-branch evidence. RQ4 asks when message passing is computationally preferable to explicit path enumeration and optimized path reuse. RQ5 asks how linguistic novelty and graph complexity constrain learned localization. These questions organize the completed exploratory experiments retrospectively; they are not preregistered confirmatory hypotheses.
+
+\subsection{Contributions}
+\begin{enumerate}[leftmargin=*]
+\item An evidence-relative graph formulation separating unsupported introduction, independent origins, propagation and absence of an origin.
+\item A staged evaluation design spanning synthetic genealogies, real document and conversation structures, and topology-preserving controlled natural-language evidence networks with independently computable labels.
+\item Controlled graph interventions, event-held-out evaluation, complete-evidence baselines and paired statistical analyses that distinguish evidence availability from architecture-specific accuracy.
+\item A computational comparison of message passing, explicit recurrent and attention-based path reasoning, and shared-prefix recurrent computation, including a joint accuracy--latency experiment and a symbolic reference method.
+\end{enumerate}
+The paper does not claim universal superiority of GNNs, a globally earliest real-world source, or factual falsity from missing support. The experimental scope is specified with each result.
+\begin{figure}[htbp]\centering
+\begin{tikzpicture}[node distance=6mm, every node/.style={font=\small}, block/.style={draw=blue!50!black,fill=blue!3,rounded corners=2pt,text width=10.8cm,align=center,minimum height=9mm}, arr/.style={-{Latex[length=2mm]},thick}]
+\node[block] (a) {Synthetic genealogy, missing links and origin attribution};
+\node[block,below=of a] (b) {Empirical provenance characterization: revisions, PHEME, MuMiN};
+\node[block,below=of b] (c) {Natural conversation stance localization and graph audit};
+\node[block,below=of c] (d) {Controlled multi-hop and full-graph localization};
+\node[block,below=of d] (e) {Natural-language evidence, interventions and statistics};
+\node[block,below=of e] (f) {Graph size, path complexity and accuracy--efficiency};
+\foreach \i/\j in {a/b,b/c,c/d,d/e,e/f}{\draw[arr] (\i)--(\j);}
+\end{tikzpicture}
+\caption{Research program organized by the scientific question of each stage. The stages have different label definitions and must not be pooled as one test set.}\label{fig:pipeline}
+\end{figure}

@@ -1,0 +1,20 @@
+[
+  {
+    "case_id": "P002_GERMANWINGS",
+    "claim_id": "GW_COPILOT_MUSLIM_CONVERT",
+    "real_nodes": 21,
+    "real_reply_edges": 20,
+    "root_text": "GERMAN NEWS: Co-Pilot of Germanwings Airbus Was MUSLIM CONVERT. Can any muslim be trusted near an airplane now?",
+    "unverified_evidence_leads": 2,
+    "certified_origin_gold": 0
+  },
+  {
+    "case_id": "P003_BANKSY",
+    "claim_id": "BANKSY_CHARLIE_ARTWORK",
+    "real_nodes": 22,
+    "real_reply_edges": 21,
+    "root_text": "This widely shared cartoon about the #CharlieHebdo attack is actually by @LucilleClerc and not #Banksy http://t.co/HxKI8pefcU",
+    "unverified_evidence_leads": 2,
+    "certified_origin_gold": 0
+  }
+]

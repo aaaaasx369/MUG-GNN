@@ -1,0 +1,32 @@
+{
+  "source_pool_threads": 184,
+  "usable_source_threads": 30,
+  "pairs": 266,
+  "cases": 532,
+  "events": 7,
+  "pairs_by_protocol": {
+    "EVIDENCE_SWAP": 176,
+    "TOPOLOGY_SWAP": 90
+  },
+  "pairs_by_hop": {
+    "2": 138,
+    "3": 82,
+    "4": 46
+  },
+  "pairs_by_event": {
+    "ferguson": 107,
+    "ebola-essien": 4,
+    "ottawashooting": 47,
+    "prince-toronto": 5,
+    "sydneysiege": 56,
+    "charliehebdo": 34,
+    "germanwings-crash": 13
+  },
+  "gold_flip_errors": 0,
+  "graph_validation_errors": 0,
+  "candidate_integrity_errors": 0,
+  "original_text_preserved_for_audit": true,
+  "input_scope": "STRUCTURED_CONTROLLED_ROLE_FEATURES",
+  "natural_unsupported_origin_labels": false,
+  "official_test_excluded": true
+}

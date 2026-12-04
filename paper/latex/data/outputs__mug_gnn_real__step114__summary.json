@@ -1,0 +1,11 @@
+{
+  "input_local_candidates": 240,
+  "single_value_numeric_replacements": 50,
+  "claim_trajectories": 33,
+  "reversal_trajectories": 4,
+  "high_priority_reversal_queue": 4,
+  "volatile_trajectories": 3,
+  "verified_unsupported_gold": 0,
+  "verified_propagation_origin_gold": 0,
+  "limitations": "Semantic clustering is heuristic. Multiple edits to the same fact may remain in separate clusters, and related facts may be merged. Revision IDs are used as an ordering proxy; the sequence must be checked against revision timestamps. No factual support is established."
+}

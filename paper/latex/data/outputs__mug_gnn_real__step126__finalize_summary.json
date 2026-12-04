@@ -1,0 +1,13 @@
+{
+  "claim_tasks": 5,
+  "reviewer_attested_origin_candidates": 0,
+  "root_origin_candidates": 0,
+  "non_root_origin_candidates": 0,
+  "reviewed_dependency_candidates": 0,
+  "verified_claim_transmission_edges": 0,
+  "external_source_contents_machine_verified": false,
+  "global_origin_gold": 0,
+  "blocked_reasons": {
+    "CLAIM_NOT_CONFIRMED": 5
+  }
+}

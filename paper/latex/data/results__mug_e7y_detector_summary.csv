@@ -1,0 +1,4 @@
+method,test_graphs,threshold,fact_f1,fact_macro_f1,fact_set_exact
+tfidf_original,55,0.5,1.0,1.0,1.0
+tfidf_topic_masked_stress,55,0.5,0.883495145631068,0.8892592592592593,0.6181818181818182
+literal_topic,55,0.5,0.5625,0.42626887814241443,0.03636363636363636

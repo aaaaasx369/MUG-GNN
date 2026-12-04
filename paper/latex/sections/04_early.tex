@@ -1,0 +1,74 @@
+\section{Synthetic genealogy and structural attribution}\label{sec:early}
+\subsection{Original research framework}
+The original October 2026 proposal investigates a latent genealogy, rather than assuming that all historical dependencies are observable. Its conceptual encoder maps a temporally admissible candidate graph to node representations $H=\operatorname{GNN}_\theta(G_c,X)$. A candidate edge receives a score
+\begin{equation}p_{ij}=\sigma(f_\phi([h_i\Vert h_j\Vert r_{ij}])).\end{equation}
+Here $r_{ij}$ denotes observable pairwise features. A proposed posterior over admissible graphs permits attribution by marginalization,
+\begin{equation}a_i=\sum_{G\in\mathcal G}P_\theta(G\mid G_o,X)\ind[i\in F(G)],\end{equation}
+where $F$ denotes the first-origin set under a particular genealogy. For any normalized posterior this is the expected inclusion indicator, not a probability distribution that must sum to one across nodes. Multiple origins may coexist. The original proposed multi-task objective was $\lambda_e L_e+\lambda_m L_m+\lambda_o L_o+\lambda_c L_c$, corresponding to reconstruction, mutation, origin and calibration. This is a research design, not the loss used in every archived implementation. The later fixed-graph models instead use the classification loss in Section~\ref{sec:methods}.
+
+\subsection{From demonstration to incomplete-graph benchmarks}
+The first demonstration and oracle DAG baseline establish that source identification requires a distinction between introductions and inherited content. V1 generates controlled genealogies and evaluates the oracle on complete and incomplete observed structures. The missing-edge analysis retains labels from the complete graph while deleting edges from the observation; thus it measures sensitivity to missing ancestry, not the difficulty of a natural-language fact checker. Table~\ref{tab:missing} reports the held-out 15 graphs. The realized deletion fraction differs from the requested fraction because individual graphs have discrete numbers of edges. With a requested deletion rate of 0.3, F1 is 0.750 and ancestor recall is 0.718. At 0.7, F1 is 0.261 and ancestor recall is 0.195. The decline motivates explicitly modeling the evidence available to reconstruct dependencies.
+\input{tables/missing}
+\fig{0.87}{missing_edges}{V1 missing-edge sensitivity, from the archived test-split summary.}
+V2 extends the task to event-level origins. It contains 100 graphs (70/15/15 train/validation/test) and 128 target events (88/16/24). The test complete-graph oracle gives F1 1.000; the observed-graph oracle gives F1 0.531 and graph exact 0.533. Restoring increasing fractions of the removed edges using an oracle produces mean F1 0.531, 0.628, 0.711, 0.841 and 1.000 at restoration fractions 0, 0.25, 0.5, 0.75 and 1. These are controlled recovery interventions, not learned reconstruction accuracies. V3 introduces learned edge baselines, reconstructed-DAG evaluation and shortcut auditing. V4 examines identifiability and reliability under incomplete observations; V4.2 controls biases. V5 extends attribution and learned genealogy. These stages establish the methodological need to evaluate reconstructed graphs separately from attribution on those graphs. For example, the V3 test edge classifier has AP 0.2084, ROC-AUC 0.7090 and F1 0.2867 (738 candidate pairs, 78 positives). At the recorded threshold 0.58, the reconstruction adds 222 edges, 43 of which are correct, while the event F1 rises from 0.5306 to 0.8800. Top-three reconstruction gives perfect event F1 on these 24 test events even though only 56 of 383 added edges are true. This is not perfect genealogy recovery: dense candidate ancestry can enable a correct origin decision while introducing substantial structural error. Edge precision and attribution should therefore be evaluated independently.
+
+V4 directly studies structural identifiability. Its 60 test instances comprise 15 identifiable, 15 partially identifiable and 30 unidentifiable cases. The probabilistic method assigns uncertainty in the latter two strata and abstains under its recorded decision rule. On unidentifiable cases the probabilistic Brier score is 0.25 versus 0.50 for hard citation decisions, with forced accuracy 0.50 for both. If two latent graphs yield identical observations and opposite unique gold origins, a deterministic predictor cannot be correct in both. This gives a principled rationale for reporting uncertainty rather than forcing an answer when observation is insufficient.
+
+V5 has 500 graphs (350/75/75); on the 75 test graphs the observed-graph origin F1 is 0.7000 and earliest-carrier F1 is 0.7931. Learned threshold reconstruction reaches 0.8167, with added-edge precision 0.1327. Random-budget top-three reconstruction achieves mean F1 0.7823 over 20 runs. The oracle true-graph F1 is 1.0000. These figures reinforce the distinction between recovering plausible evidence and recovering all true edges.
+
+\subsection{External source-attribution benchmarks}
+AVeriTeC and TROVE provide complementary evidence retrieval and source attribution tasks. The archived pipeline imports evidence and constructs source candidates, then examines retrieval, semantic reranking, full-pool coverage, joint source selection, graph ablations, robustness and hard-negative sets. Cardinality and decoder controls distinguish the effect of knowing a source count from the ability to identify source content. These external tasks concern evidence or source selection rather than first unsupported origins. Their metrics are not merged with synthetic localization scores. For instance, the archived TROVE E7-S corrected comparison reports source-edge F1 0.4976 and all-set exact 0.1649 for the edge baseline, versus 0.5002 and 0.1858 for NLI-guided selection. Multi-source exact rises from 0.0724 to 0.1081, while inference-subset exact changes from 0.1055 to 0.0382. The metrics concern source selection, not unsupported mutation localization, and the different strata need not improve together. The subsequent V5 schema audit and DAG localization work connect the external source-selection investigation to the controlled genealogy task.
+
+\subsection{Fact-level origins, leakage controls and evidence-aware learning}
+The research program next represents mutations at fact level, examines single and multiple origins, and develops a joint decoder and soft-edge reasoning. Leakage audits examine whether structural characteristics such as candidate degree or position unintentionally identify the target. A model exploiting such characteristics may achieve high accuracy without using evidence. Consequently, the design compares matched graph variants, text or temporal alternatives and graph corruption conditions. In the E7-AJ evaluation of 135 cases, the correct-graph method achieves exact match 0.3852 and MRR 0.7122, versus 0.0667 and 0.4137 for shuffled graphs and 0.2222 and 0.6466 for the temporal method. Dropping 75\% of edges yields exact 0.1926; rewiring 75\% yields 0.1556. These comparisons motivate later label-changing counterfactuals, where the intended graph dependency can be defined explicitly rather than inferred from a difference between aggregate scores.
+
+E7-AR separates the evidential witness for an edge from the fact that an edge is observed. Its 1,080 balanced candidate-edge instances yield average precision 0.500 for observed-only, 0.8491 for evidence-only and 0.8586 for combined input. The evidence-only and combined F1 are both 0.8101; their Brier scores are approximately 0.149. On the 216 instances without a witness, AP is 0.500 for all three methods. Therefore the evidence advantage is conditional on informative observations. The associated origin summary reports forced exact 0.9143 on 315 cases and answer coverage 0.8286 with zero observed answer risk among answered cases. This is a descriptive selective-prediction result on a controlled benchmark, not a guarantee of zero risk on new data. A selective predictor trades coverage $c=|\{i:q_i\ge\tau\}|/n$ against risk $r=\sum_{i:q_i\ge\tau}\ind[\hat y_i\ne y_i]/|\{i:q_i\ge\tau\}|$. Calibration and reliability depend on the evaluation population and decision threshold.
+
+
+\subsection{Implemented early neural architectures and reliability objectives}
+The early final model family comprises the original, mixed-evidence, corruption-robust and evidence-validated variants. These implementations are distinct from the natural-language relation-aware network. The early input uses hashed text features, a target indicator, a normalized log token count and a constant feature. Let $B$ be the binary observed adjacency, $C$ the admissible candidate mask, $W$ the observed noisy witness rates, and $P_{ij}=\sigma(f([h_i^0\Vert h_j^0]))$ the learned edge score. Elementwise products are denoted by $\odot$. The M0--M3 adjacency definitions are
+\begin{align}
+ A_{\mathrm{M0}}&=0, & A_{\mathrm{M1}}&=B,\\
+ A_{\mathrm{M2}}&=0.65B+0.35(P\odot C),\\
+ A_{\mathrm{M3}}&=0.50B+0.30(P\odot C)+0.20(W\odot C).
+\end{align}
+M0 bypasses graph aggregation, whereas M1--M3 use bidirectional weighted message passing. For adjacency $A$ with source-row/destination-column convention, the update is
+\begin{align}
+ \mu_i^-&=\frac{\sum_j A_{ji}h_j}{1+\sum_j A_{ji}}, &
+ \mu_i^+&=\frac{\sum_j A_{ij}h_j}{1+\sum_j A_{ij}},\\
+ h_i'&=\operatorname{LN}\left(h_i+\operatorname{ReLU}(W_s h_i+W_-\mu_i^-+W_+\mu_i^++b)\right).
+\end{align}
+The origin head predicts a logit for each node. A separate count head consumes the concatenation of the mean node representation and target-node representation; even M0 has global pooled information in its count head. The base supervised objective is $L_{\mathrm{node}}+0.5L_{\mathrm{count}}+0.25L_{\mathrm{edge}}$, with the edge BCE active only for M2/M3. The edge targets and gold origins are used for supervision rather than inference. The base node BCE positive weight is clipped between 1 and 15 and the candidate-edge weight between 1 and 10. The count head is designed around positive origin counts in the early dataset; it should not be mistaken for the later explicit null-aware three-class decoder.
+
+M3R learns pairwise reliability $R_{ij}$ from node embeddings, their difference/product, observed and candidate indicators, witness score and log observed degrees. Its weighted adjacency is
+\begin{equation}
+ A_R=\sigma(\gamma)\operatorname{clip}_{[0,1]}\left[C\odot R\odot(0.35+0.65B)+0.20(C\odot W)\right].
+\end{equation}
+This design still gives an explicit observed-edge multiplier. Training combines supervised losses for original and perturbed views with node-probability and count-distribution consistency. The perturbations are views of the same training case, not new independent gold observations.
+
+M3E instead learns edge evidence from four pairwise hidden vectors and seven observable scalars: observed indicator, witness rate, cosine similarity, clipped two-hop observed connectivity, reciprocal connectivity, source log out-degree and destination log in-degree. With $Q$ its sigmoid edge score and $I$ the identity matrix,
+\begin{equation} A_E=\sigma(\gamma_E)(C\odot Q\odot(\mathbf{1}-I)).\end{equation}
+The learned reliability controls candidate-edge messages without an unconditional positive observed-edge multiplier. The auxiliary edge classifier is trained on candidate-edge ground truth from training graphs only. Let $L_s^{(v)}=L_{\mathrm{node}}^{(v)}+0.5L_{\mathrm{count}}^{(v)}+\lambda_e L_{\mathrm{edge}}^{(v)}$ for view $v\in\{0,1\}$. The M3E objective is
+\begin{equation}
+ L_E=L_s^{(0)}+\lambda_a L_s^{(1)}+\lambda_c\left(\operatorname{MSE}(p_0,p_1)+\tfrac12\operatorname{MSE}(k_0,k_1)\right),
+\end{equation}
+where $p_v$ denotes sigmoid node probabilities and $k_v$ softmax count probabilities. The node and edge BCE weights are bounded by 15. These equations describe the implemented model family rather than the proposed marginal posterior over all possible graphs: the learned soft adjacency is not itself a calibrated joint distribution over admissible genealogies. The frozen comparisons that follow are the relevant empirical assessment of these variants.
+\begin{figure}[htbp]\centering
+\begin{tikzpicture}[node distance=6mm,b/.style={draw,rounded corners,align=center,text width=10.5cm,minimum height=8mm,font=\small},arr/.style={-{Latex},thick}]
+\node[b](a){Observable hashed text, target marker, observed/candidate links, noisy witnesses};
+\node[b,below=of a](b){Node projection and pairwise edge scoring};
+\node[b,below=of b](c){M0: no aggregation; M1: observed; M2/M3: reconstructed mixtures; M3R/M3E: learned reliability};
+\node[b,below=of c](d){Bidirectional weighted node aggregation (except M0)};
+\node[b,below=of d](e){Node-origin logits and global count logits $\to$ decoded origin set};
+\foreach \i/\j in {a/b,b/c,c/d,d/e}{\draw[arr](\i)--(\j);}
+\end{tikzpicture}
+\caption{Implemented early MUG-GNN family. The base variants change the adjacency or aggregation; robustness and evidence variants additionally learn reliability and use perturbed training views.}\label{fig:earlyarchitecture}
+\end{figure}
+
+\subsection{Frozen-model comparison}
+The frozen synthetic report separates in-distribution, multi-origin held-out and single-origin out-of-distribution (OOD) settings. Table~\ref{tab:frozen} retains the archived method identifiers to avoid conflating them with later EdgeGNN architectures. M3E gives the highest exact match in all three columns, but the absolute scores are domain dependent. The ID, multi-origin and single-origin groups contain 1,575, 2,160 and 4,950 case instances derived from 45, 48 and 110 families respectively. The archive describes frozen predictions with no new training or test-based selection in the final audit. The table is not a cross-stage comparison to the natural-language benchmark. The real-claim candidate and dossier procedures extend the investigation to observable documents and motivate explicit evidence validation.
+\begin{table}[htbp]\centering\caption{Frozen synthetic exact match (archived frozen report).}\label{tab:frozen}
+\begin{tabular}{lrrr}\toprule Method & ID & Multi-origin held-out & Single-origin OOD\\\midrule
+M0&.57143&.33333&.33273\\M1&.57143&.40324&.37475\\M2&.57143&.40139&.37576\\M3&.61905&.50926&.42889\\M3E&.70032&.55370&.44929\\M3R&.62730&.53981&.43818\\\bottomrule\end{tabular}\end{table}
+
+The selected tables summarize the research evidence most directly relevant to the final questions; the accompanying machine-readable aggregate data preserve additional recorded comparisons without assuming that all intermediate variants are independent replications.

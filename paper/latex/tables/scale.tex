@@ -1,0 +1,10 @@
+\begin{table}[htbp]\centering\small
+\caption{Graph-size stress test: mean total CPU latency (ms); reference inclusion probability 1.}\label{tab:scale}
+\begin{tabular}{lrrrr}\toprule
+Nodes & GNN & GRU & Shared GRU & Transformer\\\midrule
+25 & 1.564 & 2.160 & 0.961 & 6.899\\
+50 & 1.917 & 3.833 & 1.126 & 12.643\\
+100 & 2.303 & 7.250 & 1.462 & 24.978\\
+200 & 3.207 & 14.090 & 2.126 & 50.120\\
+500 & 5.791 & 34.432 & 4.641 & 128.787\\
+1000 & 9.560 & 73.281 & 7.153 & 267.430\\\bottomrule\end{tabular}\end{table}

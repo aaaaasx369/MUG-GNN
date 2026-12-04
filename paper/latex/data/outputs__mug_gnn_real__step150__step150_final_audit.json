@@ -1,0 +1,96 @@
+{
+  "base_motifs": 176,
+  "cases": 704,
+  "source_threads": 30,
+  "events": 7,
+  "scenarios": {
+    "NONE": 176,
+    "ONE_A": 176,
+    "ONE_B": 176,
+    "TWO": 176
+  },
+  "cases_with_propagation": 309,
+  "total_candidate_instances": 30604,
+  "mean_candidates": 43.47159090909091,
+  "max_candidates": 102,
+  "all_graphs_original": true,
+  "scope": "CONTROLLED_STRUCTURED_INPUT",
+  "natural_language_extraction": false,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "event_held_out": true,
+  "folds": 7,
+  "training_epochs_fixed": 100,
+  "all_nonroot_candidates": true,
+  "no_event_cases": true,
+  "multiple_origin_cases": true,
+  "propagation_labels": true,
+  "path_gru_baseline": true,
+  "gold_as_feature": false,
+  "scenario_as_feature": false,
+  "original_text_as_model_input": false,
+  "test_parameter_selection": false,
+  "case_prediction_rows": 19008,
+  "node_prediction_rows": 826308,
+  "fold_details": [
+    {
+      "fold": 0,
+      "test_event": "charliehebdo",
+      "train_cases": 624,
+      "test_cases": 80,
+      "thread_overlap": 0,
+      "family_overlap": 0
+    },
+    {
+      "fold": 1,
+      "test_event": "ebola-essien",
+      "train_cases": 692,
+      "test_cases": 12,
+      "thread_overlap": 0,
+      "family_overlap": 0
+    },
+    {
+      "fold": 2,
+      "test_event": "ferguson",
+      "train_cases": 428,
+      "test_cases": 276,
+      "thread_overlap": 0,
+      "family_overlap": 0
+    },
+    {
+      "fold": 3,
+      "test_event": "germanwings-crash",
+      "train_cases": 656,
+      "test_cases": 48,
+      "thread_overlap": 0,
+      "family_overlap": 0
+    },
+    {
+      "fold": 4,
+      "test_event": "ottawashooting",
+      "train_cases": 576,
+      "test_cases": 128,
+      "thread_overlap": 0,
+      "family_overlap": 0
+    },
+    {
+      "fold": 5,
+      "test_event": "prince-toronto",
+      "train_cases": 684,
+      "test_cases": 20,
+      "thread_overlap": 0,
+      "family_overlap": 0
+    },
+    {
+      "fold": 6,
+      "test_event": "sydneysiege",
+      "train_cases": 564,
+      "test_cases": 140,
+      "thread_overlap": 0,
+      "family_overlap": 0
+    }
+  ]
+}

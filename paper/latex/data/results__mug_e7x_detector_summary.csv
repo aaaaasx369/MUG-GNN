@@ -1,0 +1,3 @@
+method,fact_precision,fact_recall,fact_f1,fact_set_exact
+literal_topic,0.47058823529411764,0.6990291262135923,0.5625,0.03636363636363636
+text_classifier,1.0,1.0,1.0,1.0

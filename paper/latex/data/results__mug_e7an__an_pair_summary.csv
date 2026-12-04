@@ -1,0 +1,11 @@
+split,method,pairs,both_correct_rate,prediction_flip_rate
+val,TextTemporal,45,0,0
+val,DegreeOnly,45,0,0
+val,GraphSearch,45,1,1
+val,GraphSearchShuffled,45,0,1
+val,GraphSearchTrustGate,45,1,1
+test,TextTemporal,45,0,0
+test,DegreeOnly,45,0,0
+test,GraphSearch,45,1,1
+test,GraphSearchShuffled,45,0,1
+test,GraphSearchTrustGate,45,1,1

@@ -1,0 +1,4 @@
+split,fact_instances,literal_topic_match,literal_match_rate,multi_origin_fact_instances,unseen_fact_instances
+train,515,335,0.6504854368932039,24,0
+val,102,68,0.6666666666666666,3,0
+test,114,76,0.6666666666666666,4,0

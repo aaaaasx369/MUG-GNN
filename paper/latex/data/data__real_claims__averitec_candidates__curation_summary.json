@@ -1,0 +1,17 @@
+{
+  "dataset": "AVeriTeC",
+  "source_url": "https://raw.githubusercontent.com/MichSchli/AVeriTeC/main/data/dev.json",
+  "seed": 20261116,
+  "selected": 30,
+  "available_after_filter": 312,
+  "label_distribution": {
+    "Conflicting Evidence/Cherrypicking": 8,
+    "Not Enough Evidence": 8,
+    "Refuted": 7,
+    "Supported": 7
+  },
+  "evidence_rows": 109,
+  "mutation_origins_annotated": 0,
+  "verified_provenance_chains": 0,
+  "warning": "Verdict labels do not identify first mutation origins. The evidence URLs are not verified transmission edges."
+}

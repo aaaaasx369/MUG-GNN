@@ -1,0 +1,63 @@
+{
+  "experiment": "MUG-GNN Step 99",
+  "dataset": "VitaminC",
+  "benchmark_type": "Real Contrastive Evidence Revision",
+  "source_splits": [
+    "dev",
+    "test"
+  ],
+  "rows_by_split": {
+    "dev": 63054,
+    "test": 55197
+  },
+  "total_rows": 118251,
+  "total_cases": 35323,
+  "total_candidate_nodes": 118251,
+  "total_contrastive_pairs": 154765,
+  "eligible_real_contrastive_pairs": 38127,
+  "eligible_real_cases": 24627,
+  "cases_with_3plus_rows": 23947,
+  "label_changed_pairs": 106924,
+  "real_pairs": 92545,
+  "verified_contrastive_edges": 38127,
+  "verified_temporal_edges": 0,
+  "verified_provenance_edges": 0,
+  "verified_first_unsupported_origins": 0,
+  "origin_unknown_cases": 35323,
+  "label_distribution": {
+    "NOT ENOUGH INFO": 16310,
+    "REFUTES": 42793,
+    "SUPPORTS": 59148
+  },
+  "revision_type_distribution": {
+    "real": 76771,
+    "synthetic": 41480
+  },
+  "eligible_pair_label_combinations": {
+    "REFUTES | SUPPORTS": 21856,
+    "NOT ENOUGH INFO | SUPPORTS": 16101,
+    "NOT ENOUGH INFO | REFUTES": 170
+  },
+  "cross_split_case_overlap_count": 0,
+  "cross_split_case_overlap_examples": [],
+  "cross_split_page_overlap_count": 2,
+  "cross_split_page_overlap_examples": [
+    "John Frusciante",
+    "Linkin Park"
+  ],
+  "unknown_reasons": {
+    "CHRONOLOGY_AND_ORIGIN_UNVERIFIED": 24627,
+    "NO_ELIGIBLE_CONTRASTIVE_PAIR": 326,
+    "NOT_ALL_REAL": 10370
+  },
+  "methodological_warning": [
+    "Contrastive evidence is not provenance.",
+    "Unique ID suffix is not chronology.",
+    "Wiki revision ID alone is not an edge.",
+    "REFUTES is not an origin label.",
+    "NEI is not automatically false.",
+    "No verified origin is produced here.",
+    "Gold support labels must not be used as model input features.",
+    "The pair graph is not a propagation DAG."
+  ]
+}

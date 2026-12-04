@@ -1,0 +1,8 @@
+dataset,condition,cases,agreement,gnn_only,world_only,delta_exact
+ood,corrupted,675,0.9111111111111111,26,34,-0.011851851851851851
+ood,informative,675,0.9111111111111111,0,0,0.0
+ood,missing,675,0.9822222222222222,4,4,0.0
+test,corrupted,450,1.0,0,0,0.0
+test,informative,450,1.0,0,0,0.0
+test,missing,450,0.9688888888888889,7,7,0.0
+test,uninformative,225,1.0,0,0,0.0

@@ -1,0 +1,13 @@
+{
+  "pages": 37,
+  "compiler": "PDFLaTeX (existing unchanged BibTeX-generated main.bbl reused)",
+  "compile_success": true,
+  "undefined_references": false,
+  "overfull_boxes": false,
+  "event_level_contrasts_verified": 24,
+  "paired_contrasts_reported": 28,
+  "minimum_holm_adjusted_p": 0.4375,
+  "new_training_performed": false,
+  "pdf_sha256": "9e3b42b7cf1402ca34a323f5ceb54990789dc1251661cdf514333a7c5c959b35",
+  "format_revision": "Removed internal numbered research stages throughout manuscript; descriptive experiment names retained."
+}

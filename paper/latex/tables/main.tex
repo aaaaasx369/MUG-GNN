@@ -1,0 +1,12 @@
+\begin{table}[htbp]\centering\small
+\caption{Natural-language evaluation: mean across three seeds; both protocols hold out events. Joint OOD additionally holds out mutation type and templates.}\label{tab:main}
+\begin{tabular}{lrrrr}\toprule
+Model & Event first & Event set & Joint OOD first & Joint OOD set\\\midrule
+NodeText & 0.4086 & 0.1208 & 0.2424 & 0.1779\\
+ParentText & 0.6425 & 0.5047 & 0.4022 & 0.2291\\
+PathGRU & 0.8142 & 0.7662 & 0.3865 & 0.2584\\
+EvidenceGRU & 0.9152 & 0.9047 & 0.4026 & 0.2669\\
+EvidenceTransformer & 0.8961 & 0.8646 & 0.4337 & 0.2986\\
+EdgeGNN\_2 & 0.8355 & 0.7690 & 0.4309 & 0.2538\\
+EdgeGNN\_4 & 0.9512 & 0.9365 & 0.3763 & 0.2339\\
+EdgeGNN\_6 & 0.9087 & 0.8812 & 0.3778 & 0.2293\\\bottomrule\end{tabular}\end{table}

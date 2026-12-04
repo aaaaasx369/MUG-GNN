@@ -1,0 +1,13 @@
+{
+  "selected_cases": 10,
+  "total_source_rows": 65,
+  "unique_urls": 46,
+  "source_status": {
+    "ACCESSIBLE": 51,
+    "HTTP_ERROR": 11,
+    "NOT_CONFIRMED": 3
+  },
+  "verified_provenance_dags": 0,
+  "annotated_mutation_origins": 0,
+  "warning": "Network accessibility is not provenance verification. Gold remains unannotated."
+}

@@ -1,0 +1,8 @@
+{
+  "input_assertive_nonroot_candidates": 353,
+  "challenge_pair_candidates": 8,
+  "distinct_candidate_nodes": 6,
+  "distinct_threads": 2,
+  "verified_unsupported_origin_gold": 0,
+  "warning": "A reply containing denial words is NOT proof of falsity or actual contradiction."
+}

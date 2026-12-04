@@ -1,0 +1,22 @@
+{
+  "case_id": "P001_RAHIM_REDCAR",
+  "target_revision": "906862816",
+  "target_timestamp": "2019-07-18T19:43:19Z",
+  "revision_count": 5,
+  "target_lead_years": "1973 | 2012 | 2014 | 2016 | 2018",
+  "target_all_birth_related_years": "1973 | 1988 | 2012 | 2014 | 2016 | 2018",
+  "target_lead_extraction_status": "MULTIPLE_YEARS",
+  "source_leads": 2,
+  "verified_historical_source_snapshots": 0,
+  "verified_source_independence": 0,
+  "verified_unsupported_revision_gold": 0,
+  "verified_cross_source_origin_gold": 0,
+  "research_status": "REAL_REVISION_CANDIDATE_SOURCE_REVIEW_PENDING",
+  "limitations": [
+    "Birth-year extraction is heuristic.",
+    "Current page text is not necessarily a historical snapshot.",
+    "A publication date alone does not prove archived content is unchanged.",
+    "No independent reviewer adjudication is recorded.",
+    "Wikipedia parent edges do not establish cross-source propagation."
+  ]
+}

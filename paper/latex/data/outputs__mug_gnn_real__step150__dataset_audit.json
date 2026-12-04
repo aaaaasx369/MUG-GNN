@@ -1,0 +1,19 @@
+{
+  "base_motifs": 176,
+  "cases": 704,
+  "source_threads": 30,
+  "events": 7,
+  "scenarios": {
+    "NONE": 176,
+    "ONE_A": 176,
+    "ONE_B": 176,
+    "TWO": 176
+  },
+  "cases_with_propagation": 309,
+  "total_candidate_instances": 30604,
+  "mean_candidates": 43.47159090909091,
+  "max_candidates": 102,
+  "all_graphs_original": true,
+  "scope": "CONTROLLED_STRUCTURED_INPUT",
+  "natural_language_extraction": false
+}

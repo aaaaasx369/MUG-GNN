@@ -1,0 +1,20 @@
+{
+  "experiment": "Step 107",
+  "trained_checkpoints_reused": true,
+  "model_retraining": false,
+  "real_provenance_audit": false,
+  "synthetic_external_audit": true,
+  "real_origin_gold": false,
+  "synthetic_gold_used_to_generate_audit": true,
+  "gold_used_as_policy_input": false,
+  "attack_A_seen_in_step105_training": true,
+  "attack_B_unseen_in_step105_training": true,
+  "full_spoof_unseen_in_step105_training": true,
+  "audit_availability": 0.8,
+  "audit_accuracies": [
+    0.3333333333333333,
+    0.65,
+    0.85
+  ],
+  "interpretation": "Tests whether adding an independently generated audit signal can improve decisions under coordinated corruption. It does not establish that such independent provenance is accessible in real-world datasets."
+}

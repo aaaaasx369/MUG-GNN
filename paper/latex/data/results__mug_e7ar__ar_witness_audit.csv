@@ -1,0 +1,5 @@
+condition,cases,witness_coverage,forced_exact_with_witness,forced_exact_without_witness
+informative,90,0.8,1.0,1.0
+missing,90,0.8,1.0,0.5
+corrupted,90,0.8,1.0,0.0
+uninformative,45,0.0,,1.0

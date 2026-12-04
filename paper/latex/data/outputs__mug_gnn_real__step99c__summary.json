@@ -1,0 +1,11 @@
+{
+  "cases_attempted": 48,
+  "chains_built": 47,
+  "verified_3plus_revision_chains": 47,
+  "total_revision_nodes": 235,
+  "total_revision_edges": 188,
+  "verified_parent_edges": 188,
+  "verified_propagation_dags": 0,
+  "verified_first_unsupported_origins": 0,
+  "failed_cases": 1
+}

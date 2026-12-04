@@ -1,0 +1,6 @@
+{
+  "latex-workshop.latex.autoBuild.run": "onSave",
+  "latex-workshop.latex.tools": [{"name": "latexmk", "command": "latexmk", "args": ["-pdf", "-interaction=nonstopmode", "-synctex=1", "-halt-on-error", "%DOC%"]}],
+  "latex-workshop.latex.recipes": [{"name": "latexmk (PDFLaTeX + BibTeX)", "tools": ["latexmk"]}],
+  "latex-workshop.view.pdf.viewer": "tab"
+}

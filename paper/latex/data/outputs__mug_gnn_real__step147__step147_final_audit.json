@@ -1,0 +1,30 @@
+{
+  "seed": 42,
+  "eligible_threads": 240,
+  "gold_tasks": 480,
+  "resolved_event_ids": 240,
+  "event_mapping_conflicts": 0,
+  "archive_event_group_overlap": 0,
+  "official_test_preserved": true,
+  "excluded_threads": 0,
+  "train_threads": 147,
+  "dev_threads": 37,
+  "test_threads": 56,
+  "tfidf_fit": "TRAIN_ONLY",
+  "graph_cross_split_message_passing": false,
+  "gold_node_as_feature": false,
+  "stance_label_as_feature": false,
+  "model_selection": "DEV_LISTWISE_LOSS",
+  "test_used_for_model_selection": false,
+  "task_scope": "RETROSPECTIVE_OBSERVED_THREAD",
+  "candidate_scope": "NON_ROOT_REPLIES",
+  "no_event_handling": "LEARNED_NULL_CANDIDATE",
+  "models": [
+    "B0_Random",
+    "B1_Earliest",
+    "B2_Text",
+    "B3_TextTime",
+    "B4_TextTimeParent",
+    "B5_GraphSAGE"
+  ]
+}

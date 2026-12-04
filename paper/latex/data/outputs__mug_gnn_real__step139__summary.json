@@ -1,0 +1,9 @@
+{
+  "local_graph_nodes": 1366,
+  "F4_original_tweets_found_in_graph": 0,
+  "F4_keyword_mentions": 0,
+  "F4_nonroot_mentions": 0,
+  "fallback_candidates": 20,
+  "verified_gold": 0,
+  "warning": "Keyword matches and historical reports do not establish first unsupported origin."
+}

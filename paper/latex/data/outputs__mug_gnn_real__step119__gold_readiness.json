@@ -1,0 +1,28 @@
+{
+  "case_id": "P001_RAHIM_REDCAR",
+  "real_claim_nodes": 15,
+  "real_observed_relations": 6,
+  "verified_revision_parent_edges": 4,
+  "within_revision_contradictions": 2,
+  "target_revision": "906862816",
+  "target_claims": [
+    {
+      "field": "INFOBOX_BIRTH_DATE",
+      "year": "1973"
+    },
+    {
+      "field": "LEAD_BIRTH_YEAR",
+      "year": "1973"
+    },
+    {
+      "field": "EARLY_LIFE_BIRTH_YEAR",
+      "year": "1988"
+    }
+  ],
+  "target_contradictions": 2,
+  "verified_historical_external_support": false,
+  "first_unsupported_revision_gold": false,
+  "cross_source_transmission_edges": 0,
+  "first_unsupported_propagation_origin_gold": false,
+  "note": "Revision-parent and contradiction relations are evidence structure, not verified transmission edges. Gold is not assigned."
+}

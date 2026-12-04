@@ -1,0 +1,55 @@
+{
+  "train_cases": 36,
+  "test_cases": 108,
+  "train_base_graph_seeds": 6,
+  "test_base_graph_seeds": 18,
+  "train_test_seed_overlap": 0,
+  "train_sizes": [
+    33,
+    49
+  ],
+  "test_sizes": [
+    49,
+    100,
+    200
+  ],
+  "fan_in_levels": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    8
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "epochs": 12,
+  "learned_models": [
+    "EdgeGNN_4",
+    "EvidenceGRU_Shared"
+  ],
+  "completed_model_training_runs": 6,
+  "completed_prediction_rows": 972,
+  "expected_prediction_rows": 972,
+  "same_graphs_for_all_models": true,
+  "structured_semantic_features": true,
+  "natural_language_evaluation": false,
+  "gold_origin_as_feature": false,
+  "gold_propagation_as_feature": false,
+  "scenario_as_feature": false,
+  "same_features_across_fan_in": true,
+  "nested_reference_edges": true,
+  "symbolic_gold_agreement": true,
+  "trained_shared_gru_equivalence": true,
+  "accuracy_and_latency_same_cases": true,
+  "includes_input_preparation": true,
+  "includes_language_encoding": false,
+  "peak_memory_evaluated": false,
+  "test_based_parameter_selection": false,
+  "synthetic_labeled_graphs": true,
+  "comparable_accuracy_margin_pp": 2,
+  "margin_is_exploratory": true
+}

@@ -1,0 +1,346 @@
+{
+  "outer_files": [
+    {
+      "name": "rumoureval2019/final-eval-key.json",
+      "bytes": 61429
+    },
+    {
+      "name": "rumoureval2019/LICENSE",
+      "bytes": 17006
+    },
+    {
+      "name": "rumoureval2019/home_scorer_macro.py",
+      "bytes": 9096
+    },
+    {
+      "name": "rumoureval2019/README",
+      "bytes": 2692
+    },
+    {
+      "name": "rumoureval2019/rumoureval-2019-training-data.zip",
+      "bytes": 16692247
+    },
+    {
+      "name": "rumoureval2019/rumoureval-2019-test-data.zip",
+      "bytes": 2973541
+    }
+  ],
+  "nested_zip_files": [
+    {
+      "name": "rumoureval2019/rumoureval-2019-training-data.zip",
+      "file_count": 7725
+    },
+    {
+      "name": "rumoureval2019/rumoureval-2019-test-data.zip",
+      "file_count": 1933
+    }
+  ],
+  "inner_file_counts": {
+    "rumoureval2019/rumoureval-2019-training-data.zip": {
+      "KEY": 2,
+      "OTHER_JSON": 40,
+      "REPLY": 6337,
+      "SOURCE": 365,
+      "STRUCTURE": 365,
+      "OTHER": 616
+    },
+    "rumoureval2019/rumoureval-2019-test-data.zip": {
+      "STRUCTURE": 81,
+      "SOURCE": 81,
+      "REPLY": 1746,
+      "OTHER_JSON": 25
+    }
+  },
+  "samples": [
+    {
+      "path": "rumoureval2019/rumoureval-2019-training-data.zip::rumoureval-2019-training-data/dev-key.json",
+      "status": "OK",
+      "schema": {
+        "type": "dict",
+        "keys": [
+          "subtaskaenglish",
+          "subtaskbenglish"
+        ],
+        "items": 2
+      },
+      "category": "KEY"
+    },
+    {
+      "path": "rumoureval2019/rumoureval-2019-training-data.zip::rumoureval-2019-training-data/reddit-dev-data/1jvbd8/raw.json",
+      "status": "OK",
+      "schema": {
+        "type": "list",
+        "length": 2,
+        "first": "{\"kind\": \"Listing\", \"data\": {\"modhash\": \"\", \"dist\": 1, \"children\": [{\"kind\": \"t3\", \"data\": {\"approved_at_utc\": null, \"subreddit\": \"DebunkThis\", \"selftext\": \"\", \"user_reports\": [], \"saved\": false, \"mod_reason_title\": null, \"gilded\": 0, \"clicked\": false, \"title\": \"Fukushima spewing equivalent of 112 Hiroshima-type nuclear bombs worth of radiation eve"
+      },
+      "category": "OTHER_JSON"
+    },
+    {
+      "path": "rumoureval2019/rumoureval-2019-training-data.zip::rumoureval-2019-training-data/reddit-dev-data/1jvbd8/replies/cbiol38.json",
+      "status": "OK",
+      "schema": {
+        "type": "dict",
+        "keys": [
+          "kind",
+          "data"
+        ],
+        "items": 2
+      },
+      "category": "REPLY"
+    },
+    {
+      "path": "rumoureval2019/rumoureval-2019-training-data.zip::rumoureval-2019-training-data/reddit-dev-data/1jvbd8/replies/cbiwlli.json",
+      "status": "OK",
+      "schema": {
+        "type": "dict",
+        "keys": [
+          "kind",
+          "data"
+        ],
+        "items": 2
+      },
+      "category": "REPLY"
+    },
+    {
+      "path": "rumoureval2019/rumoureval-2019-training-data.zip::rumoureval-2019-training-data/reddit-dev-data/1jvbd8/source-tweet/1jvbd8.json",
+      "status": "OK",
+      "schema": {
+        "type": "dict",
+        "keys": [
+          "kind",
+          "data"
+        ],
+        "items": 2
+      },
+      "category": "SOURCE"
+    },
+    {
+      "path": "rumoureval2019/rumoureval-2019-training-data.zip::rumoureval-2019-training-data/reddit-dev-data/1jvbd8/structure.json",
+      "status": "OK",
+      "schema": {
+        "type": "dict",
+        "keys": [
+          "1jvbd8"
+        ],
+        "items": 1
+      },
+      "category": "STRUCTURE"
+    },
+    {
+      "path": "rumoureval2019/rumoureval-2019-training-data.zip::rumoureval-2019-training-data/reddit-dev-data/31xv6u/source-tweet/31xv6u.json",
+      "status": "OK",
+      "schema": {
+        "type": "dict",
+        "keys": [
+          "kind",
+          "data"
+        ],
+        "items": 2
+      },
+      "category": "SOURCE"
+    },
+    {
+      "path": "rumoureval2019/rumoureval-2019-training-data.zip::rumoureval-2019-training-data/reddit-dev-data/31xv6u/structure.json",
+      "status": "OK",
+      "schema": {
+        "type": "dict",
+        "keys": [
+          "31xv6u"
+        ],
+        "items": 1
+      },
+      "category": "STRUCTURE"
+    },
+    {
+      "path": "rumoureval2019/rumoureval-2019-training-data.zip::rumoureval-2019-training-data/train-key.json",
+      "status": "OK",
+      "schema": {
+        "type": "dict",
+        "keys": [
+          "subtaskaenglish",
+          "subtaskbenglish"
+        ],
+        "items": 2
+      },
+      "category": "KEY"
+    },
+    {
+      "path": "rumoureval2019/rumoureval-2019-test-data.zip::rumoureval-2019-test-data/twitter-en-test-data/barbara-bush/986801053168488449/structure.json",
+      "status": "OK",
+      "schema": {
+        "type": "dict",
+        "keys": [
+          "986801053168488449"
+        ],
+        "items": 1
+      },
+      "category": "STRUCTURE"
+    },
+    {
+      "path": "rumoureval2019/rumoureval-2019-test-data.zip::rumoureval-2019-test-data/twitter-en-test-data/barbara-bush/986801053168488449/source-tweet/986801053168488449.json",
+      "status": "OK",
+      "schema": {
+        "type": "dict",
+        "keys": [
+          "contributors",
+          "truncated",
+          "text",
+          "is_quote_status",
+          "in_reply_to_status_id",
+          "id",
+          "favorite_count",
+          "source",
+          "retweeted",
+          "coordinates",
+          "entities",
+          "in_reply_to_screen_name",
+          "in_reply_to_user_id",
+          "retweet_count",
+          "id_str",
+          "favorited",
+          "user",
+          "geo",
+          "in_reply_to_user_id_str",
+          "lang"
+        ],
+        "items": 23,
+        "id": "986801053168488449",
+        "id_str": "\"986801053168488449\"",
+        "text": "\"@carridea @Darph_Nader \\\"And so many of the people in the arena here, you know, were underprivileged anyway, so this… https://t.co/UDFqbwtDyF\"",
+        "created_at": "\"Thu Apr 19 02:57:59 +0000 2018\"",
+        "in_reply_to_status_id_str": "\"986800951406268416\""
+      },
+      "category": "SOURCE"
+    },
+    {
+      "path": "rumoureval2019/rumoureval-2019-test-data.zip::rumoureval-2019-test-data/twitter-en-test-data/barbara-bush/986801053168488449/replies/986803257409499136.json",
+      "status": "OK",
+      "schema": {
+        "type": "dict",
+        "keys": [
+          "contributors",
+          "truncated",
+          "text",
+          "is_quote_status",
+          "in_reply_to_status_id",
+          "id",
+          "favorite_count",
+          "source",
+          "retweeted",
+          "coordinates",
+          "entities",
+          "in_reply_to_screen_name",
+          "in_reply_to_user_id",
+          "retweet_count",
+          "id_str",
+          "favorited",
+          "user",
+          "geo",
+          "in_reply_to_user_id_str",
+          "lang"
+        ],
+        "items": 23,
+        "id": "986803257409499136",
+        "id_str": "\"986803257409499136\"",
+        "text": "\"@l0n3rw1thA8onEr @Darph_Nader Ok loner with a boner.\"",
+        "created_at": "\"Thu Apr 19 03:06:45 +0000 2018\"",
+        "in_reply_to_status_id_str": "\"986803094741831680\""
+      },
+      "category": "REPLY"
+    },
+    {
+      "path": "rumoureval2019/rumoureval-2019-test-data.zip::rumoureval-2019-test-data/twitter-en-test-data/barbara-bush/986801053168488449/replies/986805122993926149.json",
+      "status": "OK",
+      "schema": {
+        "type": "dict",
+        "keys": [
+          "contributors",
+          "truncated",
+          "text",
+          "is_quote_status",
+          "in_reply_to_status_id",
+          "id",
+          "favorite_count",
+          "source",
+          "retweeted",
+          "coordinates",
+          "entities",
+          "in_reply_to_screen_name",
+          "in_reply_to_user_id",
+          "retweet_count",
+          "id_str",
+          "favorited",
+          "user",
+          "geo",
+          "in_reply_to_user_id_str",
+          "lang"
+        ],
+        "items": 23,
+        "id": "986805122993926149",
+        "id_str": "\"986805122993926149\"",
+        "text": "\"@l0n3rw1thA8onEr @Darph_Nader And you are right, that was very insensitive\"",
+        "created_at": "\"Thu Apr 19 03:14:09 +0000 2018\"",
+        "in_reply_to_status_id_str": "\"986804308837634050\""
+      },
+      "category": "REPLY"
+    },
+    {
+      "path": "rumoureval2019/rumoureval-2019-test-data.zip::rumoureval-2019-test-data/twitter-en-test-data/barbara-bush/987323105524768769/structure.json",
+      "status": "OK",
+      "schema": {
+        "type": "dict",
+        "keys": [
+          "987323105524768769"
+        ],
+        "items": 1
+      },
+      "category": "STRUCTURE"
+    },
+    {
+      "path": "rumoureval2019/rumoureval-2019-test-data.zip::rumoureval-2019-test-data/twitter-en-test-data/barbara-bush/987323105524768769/source-tweet/987323105524768769.json",
+      "status": "OK",
+      "schema": {
+        "type": "dict",
+        "keys": [
+          "contributors",
+          "truncated",
+          "text",
+          "is_quote_status",
+          "in_reply_to_status_id",
+          "id",
+          "favorite_count",
+          "source",
+          "retweeted",
+          "coordinates",
+          "entities",
+          "in_reply_to_screen_name",
+          "in_reply_to_user_id",
+          "retweet_count",
+          "id_str",
+          "favorited",
+          "user",
+          "geo",
+          "in_reply_to_user_id_str",
+          "possibly_sensitive"
+        ],
+        "items": 25,
+        "id": "987323105524768769",
+        "id_str": "\"987323105524768769\"",
+        "text": "\"My lasting impression of Barbara Bush was the comment she made about Katrina victims. \\\"And so many of the people in… https://t.co/1tQMk7dKCQ\"",
+        "created_at": "\"Fri Apr 20 13:32:26 +0000 2018\"",
+        "in_reply_to_status_id_str": "null"
+      },
+      "category": "SOURCE"
+    },
+    {
+      "path": "rumoureval2019/rumoureval-2019-test-data.zip::rumoureval-2019-test-data/reddit-test-data/879j1c/raw.json",
+      "status": "OK",
+      "schema": {
+        "type": "list",
+        "length": 2,
+        "first": "{\"kind\": \"Listing\", \"data\": {\"modhash\": \"\", \"dist\": 1, \"children\": [{\"kind\": \"t3\", \"data\": {\"approved_at_utc\": null, \"subreddit\": \"AskReddit\", \"selftext\": \"\", \"user_reports\": [], \"saved\": false, \"mod_reason_title\": null, \"gilded\": 0, \"clicked\": false, \"title\": \"To everyone outside of U.S. Is it true that it's considered polite in your respective co"
+      },
+      "category": "OTHER_JSON"
+    }
+  ]
+}

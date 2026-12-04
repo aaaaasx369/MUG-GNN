@@ -1,0 +1,19 @@
+{
+  "chains": 47,
+  "revision_occurrences": 235,
+  "unique_revisions_requested": 235,
+  "unique_revisions_recovered": 190,
+  "total_transitions": 188,
+  "transition_status": {
+    "TEXT_CHANGED": 152,
+    "CONTENT_UNAVAILABLE": 36
+  },
+  "hash_status": {
+    "MATCH": 190,
+    "CONTENT_UNAVAILABLE": 45
+  },
+  "verified_unsupported_gold": 0,
+  "verified_propagation_origin_gold": 0,
+  "automatic_gold_assignment": false,
+  "note": "Observed textual differences do not establish unsupported claims or information propagation origins."
+}

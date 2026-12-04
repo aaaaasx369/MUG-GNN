@@ -1,0 +1,31 @@
+{
+  "eligible_threads": 240,
+  "total_gold_tasks": 480,
+  "gold_integrity_errors": 0,
+  "errors": [],
+  "max_depth_distribution": {
+    "1": 124,
+    "2": 39,
+    "3": 28,
+    "4": 13,
+    "5": 13,
+    "6": 6,
+    "7": 2,
+    "9": 4,
+    "10": 4,
+    "11": 2,
+    "13": 2,
+    "15": 1,
+    "18": 1,
+    "19": 1
+  },
+  "threads_with_depth_ge_2": 116,
+  "threads_with_depth_ge_3": 77,
+  "model_splits": {
+    "test": 56,
+    "dev_internal": 37,
+    "train_internal": 147
+  },
+  "cross_split_thread_overlaps": 0,
+  "warning": "Root-text grouping is not a full event-level leakage guarantee. True event IDs should be recovered from original archive paths."
+}

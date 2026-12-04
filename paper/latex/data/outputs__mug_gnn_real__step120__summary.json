@@ -1,0 +1,21 @@
+{
+  "case_id": "P001_RAHIM_REDCAR",
+  "cutoff": "2019-07-18T19:43:19Z",
+  "historical_local_observations": 9164,
+  "remote_pages_checked": 0,
+  "unique_historical_citation_edges": 9164,
+  "shared_source_citation_branches": 2,
+  "target_relevant_citation_branches": 0,
+  "verified_claim_support_edges": 0,
+  "verified_claim_transmission_edges": 0,
+  "verified_first_unsupported_origin_gold": 0,
+  "api_errors": 10,
+  "limitations": [
+    "A citation is not proof of claim support.",
+    "Shared citations do not prove information transmission.",
+    "URL discovery from a current index is not historically exhaustive.",
+    "Historical URL references are only verified by historical Wikitext.",
+    "Exact URL matching may miss redirects and archive variants.",
+    "No unsupported-origin gold is created automatically."
+  ]
+}

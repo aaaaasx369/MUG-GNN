@@ -1,0 +1,77 @@
+\section{Learning and inference methods}\label{sec:methods}
+\subsection{Input encoding and shared classifier}
+For the natural-language benchmark, a frozen sentence-transformers all-MiniLM-L6-v2 encoder returns a normalized vector $x_v\in\mathbb R^{384}$. The learned projection is $h_v^0=\operatorname{GELU}(\operatorname{LN}(W_xx_v+b_x))\in\mathbb R^{64}$. The initial root encoding $h_0^0$ represents the reporting rule and is concatenated to every candidate representation $g_v$. All learned models use the same classifier form,
+\begin{equation}\ell_v=W_2\operatorname{Dropout}_{.1}(\operatorname{GELU}(W_1[\operatorname{Dropout}_{.1}(g_v)\Vert h_0^0]+b_1))+b_2.\end{equation}
+The predicted label is the largest logit among normal, origin and propagation. Dropout is disabled at inference. The NodeText baseline uses $g_v=h_v^0$ (and the root through the common classifier); ParentText uses a learned linear projection of $[h_v^0\Vert h_p^0\Vert |h_v^0-h_p^0|\Vert h_v^0\odot h_p^0]$. These provide local evidence comparators, not full graph reasoners.
+
+\subsection{Relation-aware EdgeGNN}
+Each layer has a learned relation embedding $e_r^{(l)}\in\mathbb R^{64}$ for reply and reference. For $u\to v$ of type $r$,
+\begin{align}
+z_{uv}^{(l)}&=[h_u^{(l)}\Vert h_v^{(l)}\Vert |h_u^{(l)}-h_v^{(l)}|\Vert h_u^{(l)}\odot h_v^{(l)}\Vert e_r^{(l)}],\\
+m_{uv}^{(l)}&=W_{m2}^{(l)}\operatorname{GELU}(W_{m1}^{(l)}z_{uv}^{(l)}+b_{m1}^{(l)})+b_{m2}^{(l)},\\
+a_{v,r}^{(l)}&=\frac{\sum_{u\in N_r^-(v)}m_{uv}^{(l)}}{\max(1,|N_r^-(v)|)},\\
+h_v^{(l+1)}&=\operatorname{LN}\left(h_v^{(l)}+\operatorname{GELU}(W_u^{(l)}[h_v^{(l)}\Vert a_{v,0}^{(l)}\Vert a_{v,1}^{(l)}]+b_u^{(l)})\right).
+\end{align}
+The message MLP has dimensions $320\to64\to64$; the update projects $192\to64$. Aggregation uses only incoming directed edges; empty neighborhoods have zero aggregate. The residual and normalization preserve a trainable node state. The final candidate representation is $h_v^{(L)}$ with $L\in\{2,4,6\}$. Inductively, after $L$ layers it depends on nodes at directed distance at most $L$ (plus the separate root input). This locality is a structural property, not a guarantee of successful reasoning for all evidence within that distance. Distinct reachable evidence may be compressed into the same aggregate.
+\begin{figure}[htbp]\centering
+\begin{tikzpicture}[node distance=5mm, b/.style={draw,rounded corners,align=center,text width=9cm,minimum height=9mm,font=\small}, arr/.style={-{Latex},thick}]
+\node[b] (x) {Frozen text vector (384) $\to$ learned projection (64)};
+\node[b,below=of x] (msg) {Directed edge features: source, destination, absolute difference, product, relation};
+\node[b,below=of msg] (agg) {Message MLP $320\to64\to64$; separate reply/reference means};
+\node[b,below=of agg] (upd) {Update $192\to64$, residual and layer normalization; repeat $L$ times};
+\node[b,below=of upd] (c) {Candidate state + initial root state; classifier $128\to64\to3$};
+\node[b,below=of c] (out) {Normal / origin / propagation $\to$ origin set and first origin};
+\foreach \i/\j in {x/msg,msg/agg,agg/upd,upd/c,c/out}{\draw[arr](\i)--(\j);}
+\end{tikzpicture}
+\caption{Implemented relation-aware EdgeGNN, not the proposed latent-genealogy end-to-end model.}\label{fig:architecture}\end{figure}
+
+\subsection{Path-based comparators}
+For each candidate $v$, let $\Pi(v)$ be directed paths from the root. PathGRU enumerates reply paths only; EvidenceGRU and EvidenceTransformer use reply plus reference paths. Each token is $h_u^0+e_r$, where a third relation ID represents the root token. For a GRU, the standard gated recurrence \citep{cho2014} can be expressed as
+\begin{align}r_t&=\sigma(W_rx_t+U_rs_{t-1}+b_r),\\z_t&=\sigma(W_zx_t+U_zs_{t-1}+b_z),\\\tilde s_t&=\tanh(W_nx_t+b_n+r_t\odot(U_ns_{t-1}+c_n)),\\s_t&=(1-z_t)\odot\tilde s_t+z_t\odot s_{t-1}.\end{align}
+Biases for the reset and update gates are combined for notation. Packed sequences avoid updating on padding. The final state represents a path. EvidenceTransformer instead uses two encoder layers, four heads, a 128-dimensional feed-forward sublayer, learned positions and a padding mask; the final valid token represents the path. Both use mean pooling $g_v=|\Pi(v)|^{-1}\sum_{\pi\in\Pi(v)}s_\pi$ before the shared classifier. These baselines receive the same reachable evidence graph as EdgeGNN, which separates graph information access from the aggregation architecture.
+
+\subsection{Shared-prefix GRU and equivalence}
+Explicit path enumeration duplicates many prefixes. A deterministic GRU at evaluation time satisfies $s(\pi\Vert u)=\operatorname{GRU}(x_u+e_r,s(\pi))$. Two paths sharing an identical prefix (including relation IDs) have the same prefix state by induction on prefix length. Therefore computing each unique prefix state once and gathering it for extensions yields identical final states and identical mean-pooled outputs up to floating-point arithmetic. This optimization does not merge different prefixes that reconverge at a node. The stress-test implementation uses layerwise batched recurrent updates and accumulates candidate states with index addition. The graph-size and path-complexity stress tests verify equivalence with the ordinary EvidenceGRU; the joint accuracy--efficiency experiment checks equivalence again after training. This provides a stronger efficiency comparator than naive repeated path computation.
+
+\subsection{Training and decoding}
+The natural-language experiment uses AdamW (learning rate $10^{-3}$, weight decay $10^{-4}$), batch size 12, 40 epochs, hidden size 64 and seeds 42, 43, 44. The encoder is frozen. Class-weighted cross entropy corrects the imbalance of normal, origin and propagation labels:
+\begin{equation}\mathcal L=-\frac{\sum_{v\in C}w_{y_v}\log\operatorname{softmax}(\ell_v)_{y_v}}{\sum_{v\in C}w_{y_v}},\quad w_c\propto 1/n_c.\end{equation}
+Specifically, for training candidate counts $n_c$ and total $N=\sum_c n_c$, the code sets $w_c=\min(30,N/[3\max(n_c,1)])$. Gradients are clipped to global norm 5. The batch consists of disjoint case graphs, and each weighted loss is normalized by the sum of observed class weights in the batch. The predicted origin set consists of nodes whose argmax label is origin. The earliest prediction is selected by timestamp (ID tie-break), with null if the set is empty. Timestamps are used in generation and decoding, not supplied as direct learned natural-language features. The rule-based oracle applies the generator-defined support and ancestry logic; its accuracy checks label consistency, not learned language understanding.
+
+\subsection{Implementation details}
+The recorded experimental environment comprises Linux kernel 5.15.0-144-generic, AMD Ryzen 9 3900X (12 physical cores, 24 logical threads), 62 GiB RAM, Python 3.11.18, PyTorch 2.15.0+cpu, NumPy 1.26.4, pandas 3.0.6, scikit-learn 1.9.1, transformers 4.48.3, sentence-transformers 3.4.1, NetworkX 3.6.1 and SciPy 1.17.1. CUDA is unavailable to this PyTorch build despite two installed 8 GiB RTX 2070-series GPUs. The timing benchmarks use four CPU threads. The environment inventory is a snapshot; identical versions are not established for every earlier experiment. 
+
+\begin{table}[htbp]\centering\caption{Reported settings of the principal late-stage experiments.}\begin{tabular}{lrrrr}\toprule Experiment & Hidden & Epochs & Seeds & Learning rate\\\midrule
+Two-candidate multi-hop&32&60&3& --\\Full-graph localization&32&100&3&0.003\\Natural-language evidence&64&40&3&0.001\\Joint accuracy--efficiency&64&12&3&0.003\\\bottomrule\end{tabular}\end{table}
+The dash indicates that the two-candidate experiment learning rate is not reported in this summary. The size and path stress tests do not train weights. The natural-language experiment uses batch size 12; the joint accuracy--efficiency experiment performs updates per graph. Training and evaluation of different source events use distinct partitions; the reported EXP2 results are from the completed evaluation.
+
+\subsection{Evaluation metrics}
+Let $n$ denote evaluated cases. FirstExact and OriginSetExact are respectively $n^{-1}\sum_i\ind[\hat o_i=o_i]$ and $n^{-1}\sum_i\ind[\hat{\mathcal O}_i=\mathcal O_i]$, including null cases. PositiveFirstExact and NoEventAccuracy condition on nonempty and empty gold sets respectively. Origin micro-F1 is $2TP/(2TP+FP+FN)$ after aggregating origin-node predictions; propagation F1 uses the analogous label. Mean reciprocal rank evaluates the position of the gold first origin in the candidate ranking for the relevant positive cases (see each archived metric implementation for null conventions). PairSetExact requires both members of a label-changing pair to have the correct set. Accuracy on a complete set is stricter than merely detecting one correct node. All results are reported at their own evaluation unit and not pooled across different tasks.
+
+
+\subsection{Information access, identifiability and computational equivalence}
+\begin{table}[htbp]\centering\small\caption{Input access in the natural-language learned-model comparison. All rows additionally receive the initial root representation.}\label{tab:access}
+\begin{tabularx}{\linewidth}{lXXX}\toprule Model & Candidate context & Reply structure & Reference structure\\\midrule
+NodeText & own text & none & none\\
+ParentText & own and parent text & immediate parent & none\\
+PathGRU & path tokens & full root-to-node reply path & none\\
+EvidenceGRU & path tokens & all reachable paths & all reachable paths\\
+EvidenceTransformer & path tokens & all reachable paths & all reachable paths\\
+EdgeGNN & node and edge messages & $L$ directed hops & $L$ directed hops\\\bottomrule\end{tabularx}\end{table}
+Table~\ref{tab:access} shows that access to evidence and aggregation architecture are separate experimental factors. A finite-depth GNN does not in general receive information from every reachable nonroot ancestor. The same graph is provided to the graph-informed models, but their receptive fields and encodings differ. For a node $v$, the $L$-hop locality statement follows by induction: at depth zero the representation depends only on its own input; every update uses the previous state and one incoming edge's source state, extending the directed dependency radius by at most one. The separately supplied root vector is an explicit exception. This result establishes a necessary information-access condition, not sufficient accuracy or injective encoding of distinct evidence sets. In particular, averaging identical evidence vectors can erase multiplicity, so the ALL\_TWO support rule can be challenging for mean aggregation unless other context distinguishes the sources.
+
+For the path model, let $\mathcal{Q}$ denote the set of distinct relation-labeled root prefixes ending at candidates or their ancestors. Store state $s(q)$ for each $q\in\mathcal{Q}$, with root state computed once and extensions evaluated from their parent prefix. The deterministic recurrence establishes $s_{\mathrm{shared}}(q)=s_{\mathrm{explicit}}(q)$ by induction on prefix length. Since both pool exactly the same multiset of final path states, $g_v$ and classifier logits agree in exact arithmetic. The floating-point audit tests this equivalence rather than claiming bitwise equality. Different prefixes ending at the same node remain distinct; merging them would generally change a nonlinear recurrent model.
+\begin{figure}[htbp]\centering
+\begin{tikzpicture}[x=1cm,y=1cm, n/.style={draw,rounded corners,minimum width=1.7cm,minimum height=.7cm,font=\small,align=center},arr/.style={-{Latex},thick}]
+\node[n] (r) at (0,0) {Root state};
+\node[n] (a) at (2.8,0) {Prefix A};
+\node[n] (b) at (5.6,0) {Prefix A,B};
+\node[n] (c) at (8.6,.8) {A,B,C};
+\node[n] (d) at (8.6,-.8) {A,B,D};
+\draw[arr] (r)--(a);\draw[arr](a)--(b);\draw[arr](b)--(c);\draw[arr](b)--(d);
+\node[font=\small,align=center] at (4.1,-1.1) {Shared recurrent states};
+\node[font=\small,align=center] at (8.6,-1.75) {Distinct extensions};
+\end{tikzpicture}
+\caption{Shared-prefix GRU computation. A common root-to-node prefix is evaluated once; subsequent extensions retain separate recurrent states. This optimization does not collapse reconvergent histories.}\label{fig:sharedprefix}
+\end{figure}
+

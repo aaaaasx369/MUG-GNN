@@ -1,0 +1,16 @@
+{
+  "chains": 47,
+  "transitions": 188,
+  "claim_candidates": 240,
+  "review_priority": 156,
+  "categories": {
+    "NUMERIC_REPLACEMENT": 84,
+    "NUMBER_ADDED_OR_REMOVED": 18,
+    "TEXT_CLAIM_CANDIDATE": 138
+  },
+  "transitions_missing_content": 8,
+  "unmatched_lines_requiring_manual_review": 164,
+  "verified_unsupported_gold": 0,
+  "verified_propagation_origin_gold": 0,
+  "note": "Local text alignment and source URLs are candidates only. No external source support has been verified."
+}
